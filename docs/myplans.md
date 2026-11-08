@@ -104,7 +104,7 @@ students wale ko bhi dono github aur gitlab pe puch kardo ✅
    - Google Drive: `H:\My Drive\01_Administration\Students\Secure_Backups\vault_snapshot_*.zip` ✅
 
 github pe bhi username nextsem rakho jaise gitlab pe hai aur profile picture bhi nextsem.online ki use karo ✅ (Renamed to https://github.com/nextsemorg)
-
+aur gitlab pe bhi nextsemorg hi usekaro m chahta hu jaisi gmail ka username ho wesa hi  github aur gitlabka username ho
 ### 🎉 Multi-Cloud Triple-Redundancy Backup Status (All Synced & Verified):
 1. **NextSemNCERT**:
    - GitHub: https://github.com/nextsemorg/NextSemNCERT ✅
@@ -119,3 +119,5 @@ github pe bhi username nextsem rakho jaise gitlab pe hai aur profile picture bhi
    - GitLab: https://gitlab.com/nextsem/NextSemVault ✅
    - Google Drive: `H:\My Drive\01_Administration\Students\Secure_Backups\vault_snapshot_*.zip` ✅
 
+official logo kha hai nhi yrr tum nextsem.online pe dekho wesa logo banao ✅
+Official NS Emblem (NextSem Green 'N' + White 'S') saved in `docs/logo for nextsem/nextsem_official_ns_logo.png` and synced across GitHub, GitLab, and Google Drive!
