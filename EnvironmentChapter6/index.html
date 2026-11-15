@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NCERT Class 12 - Chapter 6: पर्यावरण और प्राकृतिक संसाधन (100 Questions)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card-bg: #111827;
+      --card-border: #1f2937;
+      --primary: #10b981;
+      --primary-hover: #059669;
+      --primary-light: rgba(16, 185, 129, 0.15);
+      --text: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #38bdf8;
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top right, #064e3b 0%, #0b0f19 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1.5rem 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.85rem;
+      background: var(--primary-light);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #6ee7b7;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #ffffff 40%, #6ee7b7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.4rem;
+    }
+
+    p.subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .top-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      background: rgba(17, 24, 39, 0.7);
+      padding: 0.75rem 1.25rem;
+      border-radius: 1rem;
+      border: 1px solid var(--card-border);
+    }
+
+    .lang-switcher {
+      display: flex;
+      background: #1f2937;
+      border-radius: 0.6rem;
+      padding: 0.25rem;
+      gap: 0.25rem;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      padding: 0.4rem 0.85rem;
+      border-radius: 0.45rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #064e3b;
+    }
+
+    .jump-selector {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .jump-selector select {
+      background: #1f2937;
+      border: 1px solid #374151;
+      color: #fff;
+      padding: 0.4rem 0.6rem;
+      border-radius: 0.5rem;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .quiz-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      box-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+    }
+
+    .progress-bar-container {
+      width: 100%;
+      height: 8px;
+      background: #1f2937;
+      border-radius: 9999px;
+      margin-bottom: 1.5rem;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: linear-gradient(90deg, #10b981, #38bdf8);
+      width: 1%;
+      transition: width 0.3s ease;
+    }
+
+    .meta-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .question-box {
+      margin-bottom: 1.75rem;
+    }
+
+    .question-primary {
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #fff;
+      margin-bottom: 0.4rem;
+    }
+
+    .question-secondary {
+      font-size: 1.05rem;
+      color: #94a3b8;
+      font-style: italic;
+      line-height: 1.45;
+    }
+
+    .options-grid {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .option-btn {
+      background: #1a2234;
+      border: 1px solid #2d3748;
+      border-radius: 0.85rem;
+      padding: 1rem 1.25rem;
+      text-align: left;
+      font-size: 1rem;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      transition: all 0.2s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      background: #222d42;
+      border-color: #10b981;
+      transform: translateY(-1px);
+    }
+
+    .opt-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: #0f172a;
+      border: 1px solid #334155;
+      font-weight: 700;
+      color: #94a3b8;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .opt-text {
+      flex: 1;
+      line-height: 1.4;
+    }
+
+    .opt-subtext {
+      display: block;
+      font-size: 0.85rem;
+      color: #94a3b8;
+      margin-top: 0.25rem;
+    }
+
+    .option-btn.correct {
+      border-color: var(--primary) !important;
+      background: var(--primary-light) !important;
+      color: #6ee7b7 !important;
+    }
+
+    .option-btn.wrong {
+      border-color: var(--danger) !important;
+      background: var(--danger-bg) !important;
+      color: #fca5a5 !important;
+    }
+
+    .explanation-box {
+      margin-top: 1.5rem;
+      padding: 1.2rem;
+      border-radius: 0.85rem;
+      background: #13211e;
+      border-left: 4px solid #10b981;
+      display: none;
+    }
+
+    .explanation-box.show {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .explanation-box strong {
+      display: block;
+      color: #34d399;
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .explanation-box p {
+      font-size: 0.95rem;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 2rem;
+      gap: 1rem;
+    }
+
+    .btn {
+      padding: 0.75rem 1.4rem;
+      border-radius: 0.75rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #064e3b;
+      font-weight: 700;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #1f2937;
+      color: #cbd5e1;
+      border: 1px solid #374151;
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: #374151;
+    }
+
+    .btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .results-screen {
+      display: none;
+      text-align: center;
+      padding: 2rem 0;
+    }
+
+    .score-circle {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #064e3b, #022c22);
+      border: 3px solid #10b981;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 1.5rem auto;
+      box-shadow: 0 0 30px rgba(16, 185, 129, 0.35);
+    }
+
+    .score-num {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .score-total {
+      font-size: 0.9rem;
+      color: #6ee7b7;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">NCERT Political Science • Class 12</div>
+      <h1>अध्याय 6: पर्यावरण और प्राकृतिक संसाधन</h1>
+      <p class="subtitle">100 Comprehensive Multiple Choice Questions (Bilingual: Hindi / English)</p>
+    </header>
+
+    <div class="top-toolbar">
+      <div class="lang-switcher">
+        <button class="lang-btn active" id="btnBilingual" onclick="setLang('both')">Bilingual (द्विभाषी)</button>
+        <button class="lang-btn" id="btnHindi" onclick="setLang('hi')">हिंदी Only</button>
+        <button class="lang-btn" id="btnEnglish" onclick="setLang('en')">English Only</button>
+      </div>
+
+      <div class="jump-selector">
+        <label for="jumpSelect">Jump to Q:</label>
+        <select id="jumpSelect" onchange="jumpToQuestion(this.value)">
+          <!-- Generated dynamically -->
+        </select>
+      </div>
+    </div>
+
+    <div class="quiz-card">
+      <div class="progress-bar-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div id="quizContent">
+        <div class="meta-info">
+          <span id="questionCounter">Question 1 of 100</span>
+          <span id="scoreTracker">Score: 0 / 100</span>
+        </div>
+
+        <div class="question-box">
+          <div class="question-primary" id="qPrimary">Loading...</div>
+          <div class="question-secondary" id="qSecondary"></div>
+        </div>
+
+        <div class="options-grid" id="optionsContainer"></div>
+
+        <div class="explanation-box" id="explanationBox">
+          <strong>व्याख्या / Explanation:</strong>
+          <p id="explanationText"></p>
+        </div>
+
+        <div class="controls">
+          <button class="btn btn-secondary" id="prevBtn" onclick="prevQuestion()" disabled>Previous</button>
+          <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()" disabled>Next Question</button>
+        </div>
+      </div>
+
+      <div class="results-screen" id="resultsScreen">
+        <h2>प्रश्नावली पूर्ण! / Test Completed! 🎉</h2>
+        <p class="subtitle" style="margin-top: 0.5rem;">Your performance summary on NCERT Chapter 6:</p>
+        
+        <div class="score-circle">
+          <span class="score-num" id="finalScore">0</span>
+          <span class="score-total">out of 100</span>
+        </div>
+
+        <p id="feedbackMessage" style="font-size: 1.15rem; font-weight: 600; margin-bottom: 2rem;"></p>
+
+        <button class="btn btn-primary" onclick="restartQuiz()" style="margin: 0 auto; display: inline-block;">Restart from Beginning</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let questions = [];
+    let currentIdx = 0;
+    let score = 0;
+    let answeredQuestions = {};
+    let languageDisplay = "both"; // "both", "hi", "en"
+    const optionKeys = ["A", "B", "C", "D", "E"];
+
+    // DOM Elements
+    const qPrimaryEl = document.getElementById("qPrimary");
+    const qSecondaryEl = document.getElementById("qSecondary");
+    const optionsContainer = document.getElementById("optionsContainer");
+    const questionCounter = document.getElementById("questionCounter");
+    const scoreTracker = document.getElementById("scoreTracker");
+    const progressBar = document.getElementById("progressBar");
+    const explanationBox = document.getElementById("explanationBox");
+    const explanationText = document.getElementById("explanationText");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const jumpSelect = document.getElementById("jumpSelect");
+    const quizContent = document.getElementById("quizContent");
+    const resultsScreen = document.getElementById("resultsScreen");
+    const finalScoreEl = document.getElementById("finalScore");
+    const feedbackMessageEl = document.getElementById("feedbackMessage");
+
+    async function init() {
+      try {
+        const res = await fetch('questions.json');
+        questions = await res.json();
+
+        // Populate jump selector in groups of 10
+        jumpSelect.innerHTML = "";
+        for (let i = 0; i < questions.length; i++) {
+          const opt = document.createElement("option");
+          opt.value = i;
+          opt.textContent = `Q ${i + 1}`;
+          jumpSelect.appendChild(opt);
+        }
+
+        loadQuestion(0);
+      } catch (err) {
+        qPrimaryEl.textContent = "Error loading questions file.";
+        console.error(err);
+      }
+    }
+
+    function setLang(mode) {
+      languageDisplay = mode;
+      document.getElementById("btnBilingual").classList.toggle("active", mode === "both");
+      document.getElementById("btnHindi").classList.toggle("active", mode === "hi");
+      document.getElementById("btnEnglish").classList.toggle("active", mode === "en");
+      loadQuestion(currentIdx);
+    }
+
+    function loadQuestion(idx) {
+      currentIdx = idx;
+      const q = questions[idx];
+      jumpSelect.value = idx;
+
+      questionCounter.textContent = `Question ${idx + 1} of ${questions.length}`;
+      scoreTracker.textContent = `Score: ${score} / ${questions.length}`;
+      progressBar.style.width = `${((idx + 1) / questions.length) * 100}%`;
+
+      prevBtn.disabled = idx === 0;
+      nextBtn.textContent = idx === questions.length - 1 ? "View Results" : "Next Question";
+
+      // Render Question based on language
+      if (languageDisplay === "both") {
+        qPrimaryEl.textContent = `${idx + 1}. ${q.q_hi}`;
+        qSecondaryEl.textContent = `${q.q_en}`;
+        qSecondaryEl.style.display = "block";
+      } else if (languageDisplay === "hi") {
+        qPrimaryEl.textContent = `${idx + 1}. ${q.q_hi}`;
+        qSecondaryEl.style.display = "none";
+      } else {
+        qPrimaryEl.textContent = `${idx + 1}. ${q.q_en}`;
+        qSecondaryEl.style.display = "none";
+      }
+
+      // Render Options
+      optionsContainer.innerHTML = "";
+      const isAlreadyAnswered = answeredQuestions.hasOwnProperty(idx);
+
+      for (let i = 0; i < (q.options_hi ? q.options_hi.length : 5); i++) {
+        const btn = document.createElement("button");
+        btn.className = "option-btn";
+
+        let mainText = "";
+        let subText = "";
+
+        if (languageDisplay === "both") {
+          mainText = q.options_hi[i] || "";
+          subText = q.options_en[i] || "";
+        } else if (languageDisplay === "hi") {
+          mainText = q.options_hi[i] || "";
+        } else {
+          mainText = q.options_en[i] || "";
+        }
+
+        btn.innerHTML = `
+          <span class="opt-key">${optionKeys[i]}</span>
+          <div class="opt-text">
+            <div>${mainText}</div>
+            ${subText ? `<span class="opt-subtext">${subText}</span>` : ""}
+          </div>
+        `;
+
+        btn.onclick = () => selectOption(i);
+
+        if (isAlreadyAnswered) {
+          btn.disabled = true;
+          const userChoice = answeredQuestions[idx];
+          if (i === q.correct) btn.classList.add("correct");
+          if (i === userChoice && userChoice !== q.correct) btn.classList.add("wrong");
+        }
+
+        optionsContainer.appendChild(btn);
+      }
+
+      // Explanation handling
+      if (isAlreadyAnswered) {
+        nextBtn.disabled = false;
+        explanationBox.classList.add("show");
+        if (languageDisplay === "en") {
+          explanationText.textContent = q.explanation_en;
+        } else if (languageDisplay === "hi") {
+          explanationText.textContent = q.explanation_hi;
+        } else {
+          explanationText.innerHTML = `${q.explanation_hi}<br><span style="color:#94a3b8; font-size:0.9rem;">${q.explanation_en}</span>`;
+        }
+      } else {
+        nextBtn.disabled = true;
+        explanationBox.classList.remove("show");
+      }
+    }
+
+    function selectOption(choiceIdx) {
+      if (answeredQuestions.hasOwnProperty(currentIdx)) return;
+
+      answeredQuestions[currentIdx] = choiceIdx;
+      const q = questions[currentIdx];
+
+      if (choiceIdx === q.correct) {
+        score++;
+        scoreTracker.textContent = `Score: ${score} / ${questions.length}`;
+      }
+
+      loadQuestion(currentIdx);
+    }
+
+    function nextQuestion() {
+      if (currentIdx < questions.length - 1) {
+        loadQuestion(currentIdx + 1);
+      } else {
+        showResults();
+      }
+    }
+
+    function prevQuestion() {
+      if (currentIdx > 0) {
+        loadQuestion(currentIdx - 1);
+      }
+    }
+
+    function jumpToQuestion(val) {
+      loadQuestion(parseInt(val, 10));
+    }
+
+    function showResults() {
+      quizContent.style.display = "none";
+      resultsScreen.style.display = "block";
+      finalScoreEl.textContent = score;
+
+      let msg = "";
+      if (score >= 90) {
+        msg = "अतुलनीय प्रदर्शन! Outstanding mastery of NCERT Chapter 6! 🌟";
+      } else if (score >= 75) {
+        msg = "बहुत बढ़िया! Excellent command over environmental geopolitics! 👏";
+      } else if (score >= 50) {
+        msg = "अच्छा प्रयास! Good foundation, review the key treaties and data. 👍";
+      } else {
+        msg = "अध्याय को दोबारा पढ़ें और पुनः अभ्यास करें। Keep learning! 📚";
+      }
+      feedbackMessageEl.textContent = msg;
+    }
+
+    function restartQuiz() {
+      currentIdx = 0;
+      score = 0;
+      answeredQuestions = {};
+      quizContent.style.display = "block";
+      resultsScreen.style.display = "none";
+      loadQuestion(0);
+    }
+
+    init();
+  </script>
+</body>
+</html>

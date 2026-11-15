@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>NextSem Official Logo Exporter (nextsem.online)</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0b0f0e; color: #f1f5f9; padding: 30px; }
+  .grid { display: flex; gap: 30px; flex-wrap: wrap; margin-top: 20px; }
+  .card { background: #151d1a; border: 1px solid rgba(4,170,109,0.3); border-radius: 16px; padding: 20px; text-align: center; width: 340px; }
+  canvas { border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+  button { margin-top: 15px; background: #04AA6D; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 14px; }
+  button:hover { background: #038a58; }
+  h1 { color: #04AA6D; }
+</style>
+</head>
+<body>
+<h1>NextSem Official Logo & Avatar (from nextsem.online)</h1>
+<p>Inhe aap direct click karke download kar sakte hain aur GitHub / GitLab profile par laga sakte hain:</p>
+
+<div class="grid">
+  <!-- Card 1: Emerald Neon N Avatar -->
+  <div class="card">
+    <h3>1. Emerald Neon "N" Avatar</h3>
+    <p style="font-size: 12px; color: #94a3b8;">Dark Background + Glowing #04AA6D geometric N</p>
+    <canvas id="c1" width="512" height="512" style="width:220px; height:220px;"></canvas><br>
+    <button onclick="download('c1', 'nextsem-avatar-dark-512.png')">📥 Download PNG (512x512)</button>
+  </div>
+
+  <!-- Card 2: Full NEXTSEM Logo Badge -->
+  <div class="card">
+    <h3>2. Full NEXTSEM Badge</h3>
+    <p style="font-size: 12px; color: #94a3b8;">Iconic N + NEXTSEM typography</p>
+    <canvas id="c2" width="512" height="512" style="width:220px; height:220px;"></canvas><br>
+    <button onclick="download('c2', 'nextsem-badge-512.png')">📥 Download PNG (512x512)</button>
+  </div>
+
+  <!-- Card 3: Minimalist White "N" Avatar -->
+  <div class="card">
+    <h3>3. Clean White "N" Avatar</h3>
+    <p style="font-size: 12px; color: #94a3b8;">Crisp White Background + Emerald #04AA6D N</p>
+    <canvas id="c3" width="512" height="512" style="width:220px; height:220px;"></canvas><br>
+    <button onclick="download('c3', 'nextsem-avatar-white-512.png')">📥 Download PNG (512x512)</button>
+  </div>
+</div>
+
+<script>
+function drawN(ctx, ox, oy, scale, color, lw) {
+  ctx.save();
+  ctx.translate(ox, oy);
+  ctx.scale(scale, scale);
+  ctx.beginPath();
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.lineWidth = lw;
+  ctx.strokeStyle = color;
+  ctx.moveTo(20, 115);
+  ctx.lineTo(20, 15);
+  ctx.lineTo(75, 115);
+  ctx.lineTo(75, 15);
+  ctx.stroke();
+  ctx.restore();
+}
+
+// 1. Dark Neon
+const c1 = document.getElementById('c1');
+const ctx1 = c1.getContext('2d');
+const g1 = ctx1.createRadialGradient(256, 256, 50, 256, 256, 256);
+g1.addColorStop(0, '#0a231b');
+g1.addColorStop(1, '#050706');
+ctx1.fillStyle = g1;
+ctx1.beginPath();
+ctx1.roundRect(0, 0, 512, 512, 100);
+ctx1.fill();
+
+// Glow
+ctx1.shadowColor = '#04AA6D';
+ctx1.shadowBlur = 40;
+drawN(ctx1, 141, 106, 2.4, '#04AA6D', 20);
+drawN(ctx1, 141, 106, 2.4, '#04AA6D', 20);
+ctx1.shadowBlur = 0;
+
+// Border
+ctx1.strokeStyle = 'rgba(4, 170, 109, 0.4)';
+ctx1.lineWidth = 4;
+ctx1.beginPath();
+ctx1.roundRect(4, 4, 504, 504, 98);
+ctx1.stroke();
+
+// 2. Full Badge
+const c2 = document.getElementById('c2');
+const ctx2 = c2.getContext('2d');
+ctx2.fillStyle = '#060908';
+ctx2.beginPath();
+ctx2.roundRect(0, 0, 512, 512, 100);
+ctx2.fill();
+
+// Glow Top N
+ctx2.shadowColor = 'rgba(4, 170, 109, 0.7)';
+ctx2.shadowBlur = 25;
+drawN(ctx2, 185, 75, 1.5, '#04AA6D', 22);
+ctx2.shadowBlur = 0;
+
+// Draw NEXTSEM text vectors
+function drawWord(ctx, ox, oy, scale) {
+  ctx.save();
+  ctx.translate(ox, oy);
+  ctx.scale(scale, scale);
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+
+  // N
+  drawN(ctx, 0, 0, 1, '#04AA6D', 18);
+
+  // E
+  ctx.strokeStyle = '#FFFFFF';
+  ctx.lineWidth = 14;
+  ctx.beginPath();
+  ctx.moveTo(100, 78); ctx.lineTo(145, 78);
+  ctx.bezierCurveTo(145, 48, 100, 48, 100, 78);
+  ctx.bezierCurveTo(100, 115, 145, 115, 150, 98);
+  ctx.stroke();
+
+  // X
+  ctx.beginPath();
+  ctx.moveTo(175, 50); ctx.lineTo(220, 115);
+  ctx.moveTo(220, 50); ctx.lineTo(175, 115);
+  ctx.stroke();
+
+  // T
+  ctx.beginPath();
+  ctx.moveTo(245, 62); ctx.lineTo(290, 62);
+  ctx.moveTo(267, 35); ctx.lineTo(267, 102);
+  ctx.bezierCurveTo(267, 115, 285, 115, 292, 110);
+  ctx.stroke();
+
+  // S
+  ctx.strokeStyle = '#04AA6D';
+  ctx.beginPath();
+  ctx.moveTo(350, 62);
+  ctx.bezierCurveTo(350, 50, 310, 50, 310, 66);
+  ctx.bezierCurveTo(310, 84, 350, 84, 350, 100);
+  ctx.bezierCurveTo(350, 115, 310, 115, 310, 102);
+  ctx.stroke();
+
+  // E
+  ctx.beginPath();
+  ctx.moveTo(375, 78); ctx.lineTo(420, 78);
+  ctx.bezierCurveTo(420, 48, 375, 48, 375, 78);
+  ctx.bezierCurveTo(375, 115, 420, 115, 425, 98);
+  ctx.stroke();
+
+  // M
+  ctx.beginPath();
+  ctx.moveTo(450, 115); ctx.lineTo(450, 50);
+  ctx.moveTo(450, 70); ctx.bezierCurveTo(450, 50, 480, 50, 480, 70); ctx.lineTo(480, 115);
+  ctx.moveTo(480, 70); ctx.bezierCurveTo(480, 50, 510, 50, 510, 70); ctx.lineTo(510, 115);
+  ctx.stroke();
+
+  ctx.restore();
+}
+drawWord(ctx2, 35, 330, 0.82);
+
+// Border
+ctx2.strokeStyle = 'rgba(4, 170, 109, 0.4)';
+ctx2.lineWidth = 4;
+ctx2.beginPath();
+ctx2.roundRect(4, 4, 504, 504, 98);
+ctx2.stroke();
+
+// 3. White Avatar
+const c3 = document.getElementById('c3');
+const ctx3 = c3.getContext('2d');
+ctx3.fillStyle = '#FFFFFF';
+ctx3.beginPath();
+ctx3.roundRect(0, 0, 512, 512, 100);
+ctx3.fill();
+drawN(ctx3, 141, 106, 2.4, '#04AA6D', 22);
+ctx3.strokeStyle = '#E2E8F0';
+ctx3.lineWidth = 6;
+ctx3.beginPath();
+ctx3.roundRect(4, 4, 504, 504, 98);
+ctx3.stroke();
+
+function download(canvasId, filename) {
+  const c = document.getElementById(canvasId);
+  const a = document.createElement('a');
+  a.download = filename;
+  a.href = c.toDataURL('image/png');
+  a.click();
+}
+</script>
+</body>
+</html>
+
