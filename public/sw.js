@@ -1,5 +1,5 @@
 // Auto-generated build stamp for cache busting
-const BUILD_VERSION = 'sg-1794083000238';
+const BUILD_VERSION = 'sg-1794845760963';
 const CACHE_NAME = 'nextsem-ncert-' + BUILD_VERSION;
 
 const CORE_ASSETS = [
