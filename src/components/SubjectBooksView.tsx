@@ -105,9 +105,10 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
     }
 
     // Class 9 NCERT Authentic Covers
-    if (subjId === 'c9-maths') {
+    if (subjId === 'c9-maths' || subjId === 'c9-maths-part2') {
       if (partId === 'part-1') return '/book-covers/class9-maths-ganita-manjari.png';
-      return '/book-covers/class9-maths.png';
+      if (partId === 'part-2') return '/book-covers/class9-maths-ganita-manjari.png';
+      return '/book-covers/class9-maths-ganita-manjari.png';
     }
     if (subjId === 'c9-science') {
       return '/book-covers/class9-science-exploration.png';
@@ -384,15 +385,36 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
       ];
     }
 
+    if (subjId === 'c9-maths-part2') {
+      return [
+        {
+          id: 'part-2',
+          title: `GANITA MANJARI PART-II (गणित मंजरी भाग-2 • CLASS IX)`,
+          bookCode: 'iemh2',
+          coverBg: 'linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)',
+          textColor: '#ffffff',
+          tag: 'NCERT NEP 2026 Textbook • iemh2 (Chapters 9–14 & Solutions)'
+        }
+      ];
+    }
+
     if (subjId === 'c9-maths') {
       return [
         {
           id: 'part-1',
-          title: `GANITA MANJARI (गणित मंजरी - CLASS IX)`,
+          title: `GANITA MANJARI PART-I (गणित मंजरी भाग-1 • CLASS IX)`,
           bookCode: 'iemh1',
           coverBg: 'linear-gradient(135deg, #4f46e5 0%, #312e81 100%)',
           textColor: '#ffffff',
-          tag: 'NCERT Rationalised Textbook • iemh1 (12 Chapters)'
+          tag: 'NCERT Rationalised Textbook • iemh1 (Chapters 1–8)'
+        },
+        {
+          id: 'part-2',
+          title: `GANITA MANJARI PART-II (गणित मंजरी भाग-2 • CLASS IX)`,
+          bookCode: 'iemh2',
+          coverBg: 'linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)',
+          textColor: '#ffffff',
+          tag: 'NCERT NEP 2026 Edition • iemh2 (Chapters 9–14 & Solutions)'
         },
         {
           id: 'class9-maths-40marks',

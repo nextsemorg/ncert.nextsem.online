@@ -51,6 +51,7 @@ export const Class9PageView: React.FC<Class9PageViewProps> = ({
 
   // Map subject ID to clean URL slug
   const getSubjectSlug = (subjId: string): string => {
+    if (subjId === 'c9-maths-part2') return 'maths-part2';
     if (subjId === 'c9-maths') return 'maths';
     if (subjId === 'c9-science') return 'science';
     if (subjId === 'c9-english') return 'english';
@@ -62,6 +63,7 @@ export const Class9PageView: React.FC<Class9PageViewProps> = ({
 
   // Dedicated authentic book cover mapping
   const getSubjectCover = (subjId: string): string => {
+    if (subjId === 'c9-maths-part2') return '/book-covers/class9-maths-ganita-manjari.png';
     if (subjId === 'c9-maths') return '/book-covers/class9-maths-ganita-manjari.png';
     if (subjId === 'c9-science') return '/book-covers/class9-science-exploration.png';
     if (subjId === 'c9-english') return '/book-covers/class9-english-kaveri.png';
@@ -73,6 +75,7 @@ export const Class9PageView: React.FC<Class9PageViewProps> = ({
 
   // Official NCERT book code per subject
   const getOfficialBookCode = (subjId: string): string => {
+    if (subjId === 'c9-maths-part2') return 'iemh2';
     if (subjId === 'c9-maths') return 'iemh1';
     if (subjId === 'c9-science') return 'iesc1';
     if (subjId === 'c9-english') return 'iebe1';

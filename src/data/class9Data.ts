@@ -295,6 +295,158 @@ export const CLASS_9_DATA: ClassStageInfo = {
       ]
     },
     {
+      id: 'c9-maths-part2',
+      name: 'Mathematics (Ganita Manjari Part II - 2026)',
+      iconName: 'Calculator',
+      color: '#7c3aed',
+      description: 'NEP 2026 Rationalized Curriculum: Propositions & Converses, Understanding Data, Algorithms, Quadrilaterals, Two Variables One Line, Surface Area & Volume.',
+      totalChapters: 6,
+      coverImageUrl: '/book-covers/class9-maths-ganita-manjari.png',
+      chapters: [
+        {
+          id: 'c9-m2-ch9',
+          chapterNumber: 9,
+          title: 'Propositions and their Converses (प्रतिज्ञप्ति और उनके विलोम)',
+          officialBookCode: 'iemh2',
+          officialPdfUrl: '/pdf/Class 09/Ganita manjaro part 2/iemh2dd/iemh201.pdf',
+          nepHighlights: 'Mathematical logic, Propositions (P implies Q), Converses (Q implies P), Counterexamples, Baudhayana-Pythagoras converse.',
+          summaryTextbook: 'Chapter 9 introduces mathematical reasoning and proofs. A proposition is a statement that is either true or false. If a proposition is If X then Y (P), its converse is If Y then X (Q). Explores truth values, justification, and counterexamples where P is true but Q is false, or both are true.',
+          exerciseSolutions: [
+            {
+              id: 'c9-m2-ch9-q1',
+              questionNo: 'Exercise 9.1 - Q1',
+              questionText: 'If two lines are parallel, then the corresponding angles formed by a transversal are equal.',
+              difficulty: 'Easy',
+              type: 'Exercise',
+              stepByStepSolution: [
+                'Proposition P: If two lines are parallel, then corresponding angles formed by a transversal are equal. This is the fundamental Corresponding Angles Axiom / Theorem in Euclidean geometry. It is TRUE.',
+                'Converse Q: If corresponding angles formed by a transversal with two lines are equal, then the two lines are parallel. This is the Converse of Corresponding Angles Axiom. It is TRUE.'
+              ],
+              finalAnswer: 'Both Proposition and its Converse are TRUE.',
+              keyTakeaway: 'In Euclidean geometry, parallel lines and equal corresponding angles are logically biconditional (P <=> Q).'
+            },
+            {
+              id: 'c9-m2-ch9-q2',
+              questionNo: 'Exercise 9.1 - Q2',
+              questionText: 'If a quadrilateral is a square, then all its angles are equal.',
+              difficulty: 'Medium',
+              type: 'Exercise',
+              stepByStepSolution: [
+                'Proposition P: By definition of a square, each of its four internal angles measures 90 degrees. Therefore, all angles are equal. Proposition is TRUE.',
+                'Converse Q: If all angles of a quadrilateral are equal, then it is a square. Converse is FALSE.',
+                'Counterexample: A rectangle with length 6 cm and breadth 4 cm has all angles equal to 90 degrees, but its adjacent sides are unequal, so it is not a square.'
+              ],
+              finalAnswer: 'Proposition is TRUE; Converse is FALSE (Counterexample: Non-square Rectangle).',
+              keyTakeaway: 'A proposition can be true while its converse is false.'
+            },
+            {
+              id: 'c9-m2-ch9-q17',
+              questionNo: 'Exercise 9.1 - Q17',
+              questionText: 'Constructing Quadrilateral Q using sticks as diagonals: (i) If Q then equal diagonals (ii) If equal diagonals then Q.',
+              difficulty: 'Hard',
+              type: 'Competency',
+              stepByStepSolution: [
+                'Part (i) [Necessary condition]: (a) Yes, sticks must be equal length. (b) Yes, it matters how sticks are joined because equal diagonals alone is not sufficient (e.g. rectangles require diagonals to also bisect each other).',
+                'Part (ii) [Sufficient condition]: (a) Yes, sticks must be equal length. (b) No, it does NOT matter how they are joined, because ANY quadrilateral with equal diagonals belongs to category Q by definition!'
+              ],
+              finalAnswer: '(i) Sticks equal: Yes, Arrangement matters: Yes. (ii) Sticks equal: Yes, Arrangement matters: No.',
+              keyTakeaway: 'Distinguishes necessary conditions (P implies Q) from sufficient conditions (Q implies P).'
+            }
+          ],
+          competencyQuestions: [
+            {
+              id: 'c9-m2-ch9-comp1',
+              questionNo: 'Competency Case Study',
+              questionText: 'Euler disproved Fermat conjecture that all numbers 2^(2^n) + 1 are prime. Explain the power of counterexamples.',
+              difficulty: 'Medium',
+              type: 'Competency',
+              stepByStepSolution: [
+                'Fermat stated that 2^(2^n) + 1 produces primes for all non-negative integers n.',
+                'Euler calculated for n = 5: 2^(2^5) + 1 = 2^32 + 1 = 4,294,967,297 = 641 * 6,700,417, which is composite.',
+                'In formal logic, a universal claim For all x, P(x) is disproved by exhibiting even a single counterexample.'
+              ],
+              finalAnswer: 'A single valid counterexample definitively disproves a universal proposition.',
+              keyTakeaway: 'Counterexamples are powerful proof tools to establish that a statement is not universally true.'
+            }
+          ],
+          quiz: [
+            {
+              id: 'c9-m2-ch9-qz1',
+              question: 'What is the converse of: If a number is divisible by 6, then it is a multiple of 3?',
+              options: [
+                'If a number is a multiple of 3, then it is divisible by 6',
+                'If a number is not a multiple of 3, it is not divisible by 6',
+                'If a number is divisible by 6, it is not divisible by 3',
+                'All multiples of 3 are divisible by 12'
+              ],
+              correctIndex: 0,
+              explanation: 'The converse of If P then Q is formed by interchanging hypothesis and conclusion: If Q then P.'
+            }
+          ]
+        },
+        {
+          id: 'c9-m2-ch10',
+          chapterNumber: 10,
+          title: 'How Quantities Combine: Understanding Data (डेटा का संयोजन)',
+          officialBookCode: 'iemh2',
+          officialPdfUrl: '/pdf/Class 09/Ganita manjaro part 2/iemh2dd/iemh202.pdf',
+          nepHighlights: 'Data aggregation, statistical centres, combining averages, weighted means & variance.',
+          summaryTextbook: 'Chapter 10 explores statistical thinking, understanding centres of data distributions, combining samples, and analyzing variability.',
+          exerciseSolutions: [],
+          competencyQuestions: [],
+          quiz: []
+        },
+        {
+          id: 'c9-m2-ch11',
+          chapterNumber: 11,
+          title: 'The World of Algorithms (एल्गोरिद्म की दुनिया)',
+          officialBookCode: 'iemh2',
+          officialPdfUrl: '/pdf/Class 09/Ganita manjaro part 2/iemh2dd/iemh203.pdf',
+          nepHighlights: 'Algorithmic reasoning, addition and multiplication steps, Euclid remainder algorithm & computational thinking.',
+          summaryTextbook: 'Chapter 11 connects mathematics and computational thinking, analyzing step-by-step algorithms, complexity, and formal proof of termination.',
+          exerciseSolutions: [],
+          competencyQuestions: [],
+          quiz: []
+        },
+        {
+          id: 'c9-m2-ch12',
+          chapterNumber: 12,
+          title: 'Quadrilaterals (चतुर्भुज और टाइलिंग)',
+          officialBookCode: 'iemh2',
+          officialPdfUrl: '/pdf/Class 09/Ganita manjaro part 2/iemh2dd/iemh204.pdf',
+          nepHighlights: 'Varignon theorem, mid-point theorem, 4-gon plane tilings & spatial transformations.',
+          summaryTextbook: 'Chapter 12 covers properties of parallelograms, mid-point theorem, median properties, Varignon parallelogram, and proving any 4-gon tiles the plane.',
+          exerciseSolutions: [],
+          competencyQuestions: [],
+          quiz: []
+        },
+        {
+          id: 'c9-m2-ch13',
+          chapterNumber: 13,
+          title: 'Two Variables, One Line (दो चर, एक रेखा)',
+          officialBookCode: 'iemh2',
+          officialPdfUrl: '/pdf/Class 09/Ganita manjaro part 2/iemh2dd/iemh205.pdf',
+          nepHighlights: 'Linear equations in two variables, slope-intercept form, graphical solutions & consistency.',
+          summaryTextbook: 'Chapter 13 explores algebraic and geometric representations of linear systems in two variables: unique, infinite, and no-solution configurations.',
+          exerciseSolutions: [],
+          competencyQuestions: [],
+          quiz: []
+        },
+        {
+          id: 'c9-m2-ch14',
+          chapterNumber: 14,
+          title: 'Math of Space: Surface Area and Volume (स्थान का गणित)',
+          officialBookCode: 'iemh2',
+          officialPdfUrl: '/pdf/Class 09/Ganita manjaro part 2/iemh2dd/iemh206.pdf',
+          nepHighlights: 'Solids, 3D nets, curved surface areas, volume invariance & Cavalieri principle.',
+          summaryTextbook: 'Chapter 14 explores 3D geometric intuition, nets of solids, surface areas, and volume formulas for prisms, cylinders, pyramids, cones, and spheres.',
+          exerciseSolutions: [],
+          competencyQuestions: [],
+          quiz: []
+        }
+      ]
+    },
+    {
       id: 'c9-science',
       name: 'Science (Exploration)',
       iconName: 'Atom',

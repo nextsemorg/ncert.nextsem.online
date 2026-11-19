@@ -116,6 +116,13 @@ function getInitialStateFromUrl() {
     initialViewMode = 'CLASS_9_HUB';
     initialClass = 9;
     initialSubject = null;
+  } else if (normalizedPath === '/class9/maths-part2' || normalizedPath === '/class9/maths2' || (classParam === '9' && (subjectParam === 'c9-maths-part2' || subjectParam === 'maths-part2' || subjectParam === 'maths2' || (subjectParam === 'c9-maths' && bookParam === 'part-2')))) {
+    initialClass = 9;
+    const c9Info = classesData.find(c => c.classNumber === 9);
+    initialSubject = c9Info?.subjects.find((s: Subject) => s.id === 'c9-maths-part2') || c9Info?.subjects.find((s: Subject) => s.id === 'c9-maths') || null;
+    initialBookPartId = 'part-2';
+    initialBookTitle = 'Ganita Manjari Part II (Class IX)';
+    initialViewMode = initialChapter ? 'PDF_READER' : 'BOOK_CHAPTERS';
   } else if (normalizedPath === '/class9/maths' || normalizedPath === '/class9/math' || (classParam === '9' && (subjectParam === 'c9-maths' || subjectParam === 'maths' || subjectParam === 'math'))) {
     initialClass = 9;
     const c9Info = classesData.find(c => c.classNumber === 9);
@@ -1223,6 +1230,9 @@ export function App() {
                   if (selectedBookPartId === 'part-1') return ch.officialBookCode === 'lehs1' || ch.officialBookCode === 'lhhs1' || ch.chapterNumber <= 4;
                   if (selectedBookPartId === 'part-2') return ch.officialBookCode === 'lehs2' || ch.officialBookCode === 'lhhs2' || (ch.chapterNumber >= 5 && ch.chapterNumber <= 8);
                   if (selectedBookPartId === 'part-3') return ch.officialBookCode === 'lehs3' || ch.officialBookCode === 'lhhs3' || ch.chapterNumber >= 9;
+                }
+                if (selectedSubject.id === 'c9-maths-part2') {
+                  return true;
                 }
                 if (selectedSubject.id === 'c9-social-science') {
                   if (selectedBookPartId === 'part-1') return ch.officialBookCode === 'iess1' || ch.id.includes('his');
