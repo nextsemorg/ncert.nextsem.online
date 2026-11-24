@@ -295,7 +295,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
   })();
 
   const prelimsPdfUrl = `https://ncert.nic.in/textbook/pdf/${activeBookCode}ps.pdf`;
-  const officialPortalUrl = `https://ncert.nic.in/textbook.php?${activeBookCode}=0-${chapters.length}`;
+  const officialPortalUrl = `https://ncert.nic.in/textbook.php?${activeBookCode}=1-${chapters.length || 9}`;
   
   const isPrimaryKidMode = (() => {
     const t = (bookTitle || '').toUpperCase();
