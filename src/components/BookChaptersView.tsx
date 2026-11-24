@@ -644,6 +644,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
           const isChemistry12Ch7 = (isChemistry && ch.chapterNumber === 7) || ch.id.includes('lech202') || ch.id === 'c12-chem-ch7';
           const isExploring7Ch2 = ch.id === 'c7-soc-ch2' || ch.id.includes('gees102') || (ch.officialBookCode === 'gees1' && ch.chapterNumber === 2) || (titleUpper.includes('EXPLORING') && ch.chapterNumber === 2) || ch.title.toLowerCase().includes('weather');
           const isExploring7Part2Ch1 = ch.id === 'c7-soc-part2-ch1' || ch.id.includes('gees201') || (ch.officialBookCode === 'gees2' && ch.chapterNumber === 1) || ch.title.toLowerCase().includes('farming') || ch.title.includes('कृषि');
+          const isMaths9Ch13 = ch.id === 'c9-m2-ch13' || ch.id.includes('iemh205') || (ch.officialBookCode === 'iemh2' && ch.chapterNumber === 13) || (ch.officialPdfUrl?.includes('iemh205')) || (titleUpper.includes('GANITA') && ch.chapterNumber === 13) || ch.title.toLowerCase().includes('two variables') || ch.title.includes('दो चर');
           const isExploring7Part2Ch2 = ch.id === 'c7-soc-part2-ch2' || ch.id.includes('gees202') || (ch.officialBookCode === 'gees2' && ch.chapterNumber === 2) || ch.title.toLowerCase().includes('neighbour') || ch.title.toLowerCase().includes('neighbor') || ch.title.includes('पड़ोसी');
           const isPoorvi7Unit1 = ch.id === 'c7-eng-u1' || ch.id.includes('gepr101') || (ch.officialBookCode === 'gepr1' && ch.chapterNumber === 1) || ch.title.toLowerCase().includes('learning together') || ch.title.toLowerCase().includes('river spoke');
           const isScience9Ch6 = ch.id === 'c9-s-ch6' || ch.id.includes('iesc106') || (ch.officialBookCode === 'iesc1' && ch.chapterNumber === 6) || ch.title.toLowerCase().includes('forces affect motion') || (isScience && ch.chapterNumber === 6 && (titleUpper.includes('9') || titleUpper.includes('IX')));
@@ -2544,15 +2545,118 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                     <span>📖 Open Inbuilt Chapter PDF Viewer</span>
                   </button>
                 </div>
+              ) : isMaths9Ch13 ? (
+                <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  {/* Primary 76-page Interleaved Workbook Button */}
+                  <a
+                    href="/class9_maths_ch13_workbook.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(79, 70, 229, 0.15) 100%)',
+                      border: '1.5px solid #6366f1',
+                      color: '#818cf8',
+                      borderRadius: '10px',
+                      padding: '10px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.84rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      textDecoration: 'none',
+                      boxShadow: '0 4px 14px rgba(99, 102, 241, 0.25)'
+                    }}
+                  >
+                    <span>📐 Part 2 Ch 13: 76-Page In-Situ Interleaved Workbook (Text + Space)</span>
+                  </a>
+
+                  {/* Student Worksheet & Teacher Reference Buttons */}
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                    <a
+                      href="/class9_maths_ch13_worksheet.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(16, 185, 129, 0.12)',
+                        border: '1.5px solid #10b981',
+                        color: '#34d399',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>📝 Student Worksheet (38p)</span>
+                    </a>
+
+                    <a
+                      href="/class9_maths_ch13_teacher_reference.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(245, 158, 11, 0.12)',
+                        border: '1.5px solid #f59e0b',
+                        color: '#fbbf24',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>🔑 Teacher Key (Solutions)</span>
+                    </a>
+                  </div>
+
+                  <button
+                    onClick={() => {
+                      if (onOpenPdfReader) onOpenPdfReader(ch);
+                    }}
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'rgba(99, 102, 241, 0.1)',
+                      border: '1px solid rgba(99, 102, 241, 0.35)',
+                      color: '#818cf8',
+                      borderRadius: '8px',
+                      padding: '8px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.82rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <span>📖 Open Inbuilt Chapter PDF Viewer</span>
+                  </button>
+                </div>
               ) : isExploring7Part2Ch2 ? (
                 <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                  {/* Interactive Split Studio */}
+                  {/* Original Interactive Workbook Button */}
                   <a
                     href="/class7-sst-part2-ch2-india-and-her-neighbours-insitu-workbook.html"
                     className="btn"
                     style={{
                       width: '100%',
-                      background: 'linear-gradient(135deg, rgba(14, 165, 233, 0.22) 0%, rgba(2, 132, 199, 0.15) 100%)',
+                      background: 'linear-gradient(135deg, rgba(14, 165, 233, 0.18) 0%, rgba(2, 132, 199, 0.12) 100%)',
                       border: '1.5px solid #0284c7',
                       color: '#0284c7',
                       borderRadius: '10px',
@@ -2567,10 +2671,10 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                       boxShadow: '0 4px 14px rgba(2, 132, 199, 0.25)'
                     }}
                   >
-                    <span>🌏 Open Split-Screen Interactive Studio (Bilingual)</span>
+                    <span>🌏 Part 2 Ch 2: India &amp; Her Neighbours 32-Page Interactive Workbook</span>
                   </a>
 
-                  {/* Dual Grid: English Medium & Hindi Medium 64-Page Interleaved Workbooks */}
+                  {/* English & Hindi Worksheets (Direct PDF) */}
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
                     <a
                       href="/worksheet_ch-2.pdf"
@@ -2584,7 +2688,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         borderRadius: '8px',
                         padding: '9px 10px',
                         fontWeight: 800,
-                        fontSize: '0.78rem',
+                        fontSize: '0.8rem',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -2593,7 +2697,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         textAlign: 'center'
                       }}
                     >
-                      <span>🇬🇧 English Full Workbook (64P)</span>
+                      <span>🇬🇧 English Worksheet (PDF)</span>
                     </a>
 
                     <a
@@ -2608,7 +2712,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         borderRadius: '8px',
                         padding: '9px 10px',
                         fontWeight: 800,
-                        fontSize: '0.78rem',
+                        fontSize: '0.8rem',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -2617,83 +2721,8 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         textAlign: 'center'
                       }}
                     >
-                      <span>🇮🇳 हिन्दी संपूर्ण वर्कबुक (64P)</span>
+                      <span>🇮🇳 हिन्दी अभ्यास पत्र (PDF)</span>
                     </a>
-                  </div>
-
-                  {/* 🖨️ LASER PRINTER FRIENDLY WORKSHEETS (PURE B&W OPTIMIZED FOR LASER PRINTING) */}
-                  <div style={{
-                    background: 'rgba(255, 255, 255, 0.05)',
-                    border: '1.5px dashed rgba(255, 255, 255, 0.25)',
-                    borderRadius: '10px',
-                    padding: '8px 10px'
-                  }}>
-                    <div style={{
-                      fontSize: '0.74rem',
-                      fontWeight: 800,
-                      color: '#e2e8f0',
-                      marginBottom: '6px',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between'
-                    }}>
-                      <span>🖨️ लेज़र प्रिंटर रेडी वर्कशीट्स (Zero Toner Waste • Pure B&amp;W A4):</span>
-                      <span style={{ fontSize: '0.68rem', color: '#a3e635', fontWeight: 900 }}>32 Worksheets Ready</span>
-                    </div>
-
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
-                      <a
-                        href="/class7_sst_part2_ch2_laser_worksheet_english.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        download="Class7_SST_Part2_Ch2_Laser_Worksheet_English.pdf"
-                        className="btn"
-                        style={{
-                          background: '#ffffff',
-                          color: '#000000',
-                          border: '1.5px solid #000000',
-                          borderRadius: '6px',
-                          padding: '7px 8px',
-                          fontWeight: 900,
-                          fontSize: '0.74rem',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          gap: '6px',
-                          textDecoration: 'none',
-                          textAlign: 'center',
-                          boxShadow: '0 2px 6px rgba(0,0,0,0.25)'
-                        }}
-                      >
-                        <span>🖨️ Print English Worksheets</span>
-                      </a>
-
-                      <a
-                        href="/class7_sst_part2_ch2_laser_worksheet_hindi.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        download="Class7_SST_Part2_Ch2_Laser_Worksheet_Hindi.pdf"
-                        className="btn"
-                        style={{
-                          background: '#ffffff',
-                          color: '#000000',
-                          border: '1.5px solid #000000',
-                          borderRadius: '6px',
-                          padding: '7px 8px',
-                          fontWeight: 900,
-                          fontSize: '0.74rem',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          gap: '6px',
-                          textDecoration: 'none',
-                          textAlign: 'center',
-                          boxShadow: '0 2px 6px rgba(0,0,0,0.25)'
-                        }}
-                      >
-                        <span>🖨️ Print हिन्दी अभ्यास पत्र</span>
-                      </a>
-                    </div>
                   </div>
 
                   <button
@@ -2703,8 +2732,8 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                     className="btn"
                     style={{
                       width: '100%',
-                      background: 'rgba(2, 132, 199, 0.08)',
-                      border: '1px solid rgba(2, 132, 199, 0.3)',
+                      background: 'rgba(2, 132, 199, 0.1)',
+                      border: '1px solid rgba(2, 132, 199, 0.35)',
                       color: '#0284c7',
                       borderRadius: '8px',
                       padding: '8px 14px',
