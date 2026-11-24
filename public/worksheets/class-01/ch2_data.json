@@ -1,0 +1,834 @@
+[
+  {
+    "page": 1,
+    "tbPage": 15,
+    "topic": "Morning Greetings & Namaste",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 2,
+    "tbPage": 16,
+    "topic": "Polite Words in Classroom",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 3,
+    "tbPage": 17,
+    "topic": "Saying Hello to Friends",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 4,
+    "tbPage": 18,
+    "topic": "Good Afternoon Routine",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 5,
+    "tbPage": 19,
+    "topic": "Good Evening with Family",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 6,
+    "tbPage": 20,
+    "topic": "Good Night and Bedtime",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 7,
+    "tbPage": 21,
+    "topic": "Thank You - Expressing Gratitude",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 8,
+    "tbPage": 22,
+    "topic": "Please - Polite Requests",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 9,
+    "tbPage": 23,
+    "topic": "Sorry - Admitting Mistakes",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 10,
+    "tbPage": 24,
+    "topic": "Welcome - Hospitality Habits",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 11,
+    "tbPage": 25,
+    "topic": "Family Members: Grandparents",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 12,
+    "tbPage": 26,
+    "topic": "Sharing Toys and Books",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 13,
+    "tbPage": 27,
+    "topic": "Teacher Student Dialogue",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 14,
+    "tbPage": 28,
+    "topic": "School Assembly Greetings",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 15,
+    "tbPage": 29,
+    "topic": "Visiting Neighbours",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 16,
+    "tbPage": 30,
+    "topic": "Helping Elders at Home",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 17,
+    "tbPage": 31,
+    "topic": "Festivals and Special Wishes",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 18,
+    "tbPage": 32,
+    "topic": "Birthday Greetings",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 19,
+    "tbPage": 33,
+    "topic": "Body Language in Greetings",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 20,
+    "tbPage": 34,
+    "topic": "Handshake and Folded Hands",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 21,
+    "tbPage": 35,
+    "topic": "Table Manners and Meals",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 22,
+    "tbPage": 36,
+    "topic": "Saying Goodbye / Bye-Bye",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 23,
+    "tbPage": 37,
+    "topic": "Listening Attentively",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 24,
+    "tbPage": 38,
+    "topic": "Speaking with Kindness",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 25,
+    "tbPage": 39,
+    "topic": "Phonics: Greeting Sounds",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 26,
+    "tbPage": 40,
+    "topic": "Trace and Write Polite Words",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 27,
+    "tbPage": 41,
+    "topic": "Drawing a Greeting Card",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 28,
+    "tbPage": 42,
+    "topic": "Role Play: At the School Gate",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 29,
+    "tbPage": 43,
+    "topic": "Rhyme: Good Morning Sun",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 30,
+    "tbPage": 44,
+    "topic": "Cultural Diversity in Indian Greetings",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 31,
+    "tbPage": 45,
+    "topic": "Summary of Social Etiquette",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  },
+  {
+    "page": 32,
+    "tbPage": 46,
+    "topic": "Chapter 2 Mastery Assessment",
+    "summary": "Focuses on courteous habits, respectful interactions, and everyday greetings like Namaste and Good Morning.",
+    "mcq": {
+      "q": "What is the polite greeting when meeting someone in the morning?",
+      "options": [
+        "Good morning",
+        "Good night",
+        "Bye bye",
+        "Sleep well"
+      ],
+      "ans": "A) Good morning",
+      "exp": "We greet teachers and elders with Good Morning in the morning."
+    },
+    "fill": {
+      "q": "When someone helps us, we should always say _____________.",
+      "ans": "Thank you",
+      "hint": "A polite word showing gratitude"
+    },
+    "descriptive": {
+      "q": "Why are polite greetings like Namaste and Thank You important in daily life?",
+      "ans": "Greetings show respect, spread kindness, and make friendships stronger."
+    }
+  }
+]

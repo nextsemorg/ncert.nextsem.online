@@ -1,0 +1,366 @@
+[
+  {
+    "page": 1,
+    "tbPage": 1,
+    "topic": "Two Little Hands - Action Rhyme",
+    "summary": "Introduction to the rhyme with clapping hands and tapping feet.",
+    "mcq": {
+      "q": "What do two little hands do?",
+      "options": [
+        "Clap, clap, clap",
+        "Tap, tap, tap",
+        "Run, run, run",
+        "Hop, hop, hop"
+      ],
+      "ans": "A) Clap, clap, clap",
+      "exp": "Introduction to the rhyme with clapping hands and tapping feet."
+    },
+    "fill": {
+      "q": "Two little hands go _____________.",
+      "ans": "clap, clap, clap",
+      "hint": "Look at textbook page 1"
+    },
+    "descriptive": {
+      "q": "Recite and write what body parts are mentioned on this page.",
+      "ans": "Hands, feet/legs, eyes and head are mentioned."
+    }
+  },
+  {
+    "page": 2,
+    "tbPage": 2,
+    "topic": "Action Rhyme Movements",
+    "summary": "Movement coordination with eyes open wide and head going side to side.",
+    "mcq": {
+      "q": "Which body part goes side to side?",
+      "options": [
+        "One little head",
+        "Two little hands",
+        "Two little eyes",
+        "Two little feet"
+      ],
+      "ans": "A) One little head",
+      "exp": "Movement coordination with eyes open wide and head going side to side."
+    },
+    "fill": {
+      "q": "One little head goes _____________.",
+      "ans": "side to side",
+      "hint": "Look at textbook page 2"
+    },
+    "descriptive": {
+      "q": "Why do we do actions while singing rhymes?",
+      "ans": "Actions help children remember words and improve physical balance."
+    }
+  },
+  {
+    "page": 3,
+    "tbPage": 3,
+    "topic": "Vocabulary: Body Parts",
+    "summary": "Identifying hands, eyes, ears, nose, and mouth in pictures.",
+    "mcq": {
+      "q": "How many eyes do we have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "ans": "B) Two",
+      "exp": "Identifying hands, eyes, ears, nose, and mouth in pictures."
+    },
+    "fill": {
+      "q": "We have _____________ eyes to see the world.",
+      "ans": "two",
+      "hint": "Look at textbook page 3"
+    },
+    "descriptive": {
+      "q": "List four body parts you use daily.",
+      "ans": "Hands to hold things, eyes to see, legs to walk, and mouth to speak."
+    }
+  },
+  {
+    "page": 4,
+    "tbPage": 4,
+    "topic": "Picture Matching & Action Words",
+    "summary": "Matching actions with illustrations: Clap, Tap, Wink, Nod.",
+    "mcq": {
+      "q": "What action do we do with feet?",
+      "options": [
+        "Clap",
+        "Tap",
+        "Blink",
+        "Chew"
+      ],
+      "ans": "B) Tap",
+      "exp": "Matching actions with illustrations: Clap, Tap, Wink, Nod."
+    },
+    "fill": {
+      "q": "Two little legs go _____________.",
+      "ans": "tap, tap, tap",
+      "hint": "Look at textbook page 4"
+    },
+    "descriptive": {
+      "q": "What sound do hands make when clapped together?",
+      "ans": "Clapping produces a sharp, rhythmic sound (clap clap)."
+    }
+  },
+  {
+    "page": 5,
+    "tbPage": 5,
+    "topic": "Let Us Talk: My Family",
+    "summary": "Sharing about family members and who lives at home.",
+    "mcq": {
+      "q": "Who are family members?",
+      "options": [
+        "Parents, brother, sister",
+        "Tree and birds",
+        "Car and bus",
+        "Pen and pencil"
+      ],
+      "ans": "A) Parents, brother, sister",
+      "exp": "Sharing about family members and who lives at home."
+    },
+    "fill": {
+      "q": "A family lives together with _____________ and care.",
+      "ans": "love",
+      "hint": "Look at textbook page 5"
+    },
+    "descriptive": {
+      "q": "Write two lines about your family.",
+      "ans": "My family has my parents and siblings. We love and help each other."
+    }
+  },
+  {
+    "page": 6,
+    "tbPage": 6,
+    "topic": "Trace and Write Letters",
+    "summary": "Tracing lowercase and uppercase letters related to body words.",
+    "mcq": {
+      "q": "Which letter starts the word Hand?",
+      "options": [
+        "H",
+        "L",
+        "E",
+        "N"
+      ],
+      "ans": "A) H",
+      "exp": "Tracing lowercase and uppercase letters related to body words."
+    },
+    "fill": {
+      "q": "The word Head starts with letter _____________.",
+      "ans": "H",
+      "hint": "Look at textbook page 6"
+    },
+    "descriptive": {
+      "q": "Write three words starting with letter H.",
+      "ans": "Hand, Head, Home."
+    }
+  },
+  {
+    "page": 7,
+    "tbPage": 7,
+    "topic": "Counting Body Parts",
+    "summary": "Number awareness: 2 hands, 2 legs, 2 eyes, 1 nose, 1 mouth.",
+    "mcq": {
+      "q": "How many noses do we have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "ans": "A) One",
+      "exp": "Number awareness: 2 hands, 2 legs, 2 eyes, 1 nose, 1 mouth."
+    },
+    "fill": {
+      "q": "We have _____________ nose to smell flowers.",
+      "ans": "one",
+      "hint": "Look at textbook page 7"
+    },
+    "descriptive": {
+      "q": "Name two body parts of which we have two each.",
+      "ans": "We have two eyes, two ears, two hands, and two legs."
+    }
+  },
+  {
+    "page": 8,
+    "tbPage": 8,
+    "topic": "Fun with Rhythm",
+    "summary": "Singing with friends and clapping along in classroom circles.",
+    "mcq": {
+      "q": "Singing rhymes in class promotes:",
+      "options": [
+        "Teamwork and joy",
+        "Silence",
+        "Fighting",
+        "Sleeping"
+      ],
+      "ans": "A) Teamwork and joy",
+      "exp": "Singing with friends and clapping along in classroom circles."
+    },
+    "fill": {
+      "q": "Children enjoy singing rhymes with _____________.",
+      "ans": "friends",
+      "hint": "Look at textbook page 8"
+    },
+    "descriptive": {
+      "q": "How do you feel when you sing action rhymes?",
+      "ans": "I feel happy and full of energy."
+    }
+  },
+  {
+    "page": 9,
+    "tbPage": 9,
+    "topic": "Look and Say: Facial Expressions",
+    "summary": "Observing happy, smiling, surprised faces in illustrations.",
+    "mcq": {
+      "q": "A smiling face shows:",
+      "options": [
+        "Happiness",
+        "Anger",
+        "Sadness",
+        "Fear"
+      ],
+      "ans": "A) Happiness",
+      "exp": "Observing happy, smiling, surprised faces in illustrations."
+    },
+    "fill": {
+      "q": "When we are joyful, we wear a bright _____________.",
+      "ans": "smile",
+      "hint": "Look at textbook page 9"
+    },
+    "descriptive": {
+      "q": "Draw or describe a happy face.",
+      "ans": "A happy face has smiling lips and bright open eyes."
+    }
+  },
+  {
+    "page": 10,
+    "tbPage": 10,
+    "topic": "Sound and Phonics: /h/ and /l/",
+    "summary": "Listening and repeating sounds: Hand, Hat, Leg, Lip.",
+    "mcq": {
+      "q": "Which word has the sound of /l/?",
+      "options": [
+        "Leg",
+        "Hat",
+        "Sun",
+        "Dog"
+      ],
+      "ans": "A) Leg",
+      "exp": "Listening and repeating sounds: Hand, Hat, Leg, Lip."
+    },
+    "fill": {
+      "q": "The word Lip starts with the letter _____________.",
+      "ans": "L",
+      "hint": "Look at textbook page 10"
+    },
+    "descriptive": {
+      "q": "Give two words that rhyme with Tap.",
+      "ans": "Clap and Map rhyme with Tap."
+    }
+  },
+  {
+    "page": 11,
+    "tbPage": 11,
+    "topic": "Creative Coloring: My Hands",
+    "summary": "Coloring handprints and palm tracing activity.",
+    "mcq": {
+      "q": "What shape does palm tracing make?",
+      "options": [
+        "Handprint",
+        "Circle",
+        "Triangle",
+        "Square"
+      ],
+      "ans": "A) Handprint",
+      "exp": "Coloring handprints and palm tracing activity."
+    },
+    "fill": {
+      "q": "We can make art by tracing our _____________ on paper.",
+      "ans": "palm",
+      "hint": "Look at textbook page 11"
+    },
+    "descriptive": {
+      "q": "How can you keep your hands clean before eating?",
+      "ans": "Wash hands with soap and clean water for twenty seconds."
+    }
+  },
+  {
+    "page": 12,
+    "tbPage": 12,
+    "topic": "Story Connection: Helping Hands",
+    "summary": "Using hands to help parents and grandparents at home.",
+    "mcq": {
+      "q": "Good use of our hands is:",
+      "options": [
+        "Helping elders and picking toys",
+        "Pinching",
+        "Tearing books",
+        "Pushing"
+      ],
+      "ans": "A) Helping elders and picking toys",
+      "exp": "Using hands to help parents and grandparents at home."
+    },
+    "fill": {
+      "q": "Kind hands always _____________ others.",
+      "ans": "help",
+      "hint": "Look at textbook page 12"
+    },
+    "descriptive": {
+      "q": "Mention one helpful task you do with your hands.",
+      "ans": "I help water plants and arrange my books."
+    }
+  },
+  {
+    "page": 13,
+    "tbPage": 13,
+    "topic": "Let Us Do: Self Portrait",
+    "summary": "Drawing own face with two eyes, nose, ears, and smile.",
+    "mcq": {
+      "q": "Which organ helps us hear music?",
+      "options": [
+        "Ears",
+        "Eyes",
+        "Nose",
+        "Fingers"
+      ],
+      "ans": "A) Ears",
+      "exp": "Drawing own face with two eyes, nose, ears, and smile."
+    },
+    "fill": {
+      "q": "Our _____________ help us hear sounds.",
+      "ans": "ears",
+      "hint": "Look at textbook page 13"
+    },
+    "descriptive": {
+      "q": "Why is every child unique and special?",
+      "ans": "Every child has unique talents, smiles, and kind thoughts."
+    }
+  },
+  {
+    "page": 14,
+    "tbPage": 14,
+    "topic": "Chapter 1 Review & Competency Check",
+    "summary": "Comprehensive review of Unit 1 action rhyme and body concepts.",
+    "mcq": {
+      "q": "What is the title of Chapter 1?",
+      "options": [
+        "Two Little Hands",
+        "Greetings",
+        "A Farm",
+        "Rainbow"
+      ],
+      "ans": "A) Two Little Hands",
+      "exp": "Comprehensive review of Unit 1 action rhyme and body concepts."
+    },
+    "fill": {
+      "q": "Two little eyes are open _____________.",
+      "ans": "wide",
+      "hint": "Look at textbook page 14"
+    },
+    "descriptive": {
+      "q": "Write the complete 4 lines of Two Little Hands poem.",
+      "ans": "Two little hands go clap, clap, clap. Two little legs go tap, tap, tap. Two little eyes are open wide. One little head goes side to side."
+    }
+  }
+]

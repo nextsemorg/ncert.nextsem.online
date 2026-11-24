@@ -17,6 +17,16 @@ export function getChapterWorksheetOrPaperUrl(ch: Chapter, bookTitle?: string): 
   const id = ch.id.toLowerCase();
   const num = ch.chapterNumber;
 
+  // Class 1 English (Mridang) Ch 1: Two Little Hands (28-page Interleaved Worksheet)
+  if (id === 'c1-eng-ch1' || id.includes('aemr101') || (num === 1 && (titleUpper.includes('MRIDANG') || (titleUpper.includes('ENGLISH') && titleUpper.includes('CLASS 1'))))) {
+    return '/worksheets/class-01/worksheet_aemr101.pdf';
+  }
+
+  // Class 1 English (Mridang) Ch 2: Greetings (64-page Interleaved Worksheet)
+  if (id === 'c1-eng-ch2' || id.includes('aemr102') || (num === 2 && (titleUpper.includes('MRIDANG') || (titleUpper.includes('ENGLISH') && titleUpper.includes('CLASS 1'))))) {
+    return '/worksheets/class-01/worksheet_aemr102.pdf';
+  }
+
   // Class 11 History Ch 1 Pages 11-12
   if (id === 'c11-hist-ch1' || id.includes('kehs101') || (num === 1 && titleUpper.includes('HIST') && (titleUpper.includes('11') || titleUpper.includes('XI')))) {
     return '/history-class11-ch1-writing-and-city-life-pages11-12-worksheet.html';
@@ -483,8 +493,113 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
         </button>
       </div>
 
-        /* Chapters Rows List */
+        {/* Chapters Rows List */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '2rem' }}>
+          {/* Preliminary Pages & Preface Card */}
+          <div
+            className="glass-card"
+            style={{
+              padding: '16px 18px',
+              borderRadius: '14px',
+              background: 'var(--bg-card)',
+              border: '1px solid var(--border-color)',
+              boxShadow: 'var(--shadow-card)'
+            }}
+          >
+            <div style={{ fontWeight: 800, fontSize: isPrimaryKidMode ? '1.14rem' : '0.98rem', color: 'var(--text-primary)', marginBottom: '12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+              <span style={{ display: 'flex', flexDirection: 'column', gap: isPrimaryKidMode ? '6px' : '4px', flex: 1, minWidth: 0 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                  <span style={{
+                    fontSize: isPrimaryKidMode ? '0.78rem' : '0.72rem',
+                    fontWeight: 900,
+                    color: '#60a5fa',
+                    letterSpacing: '0.04em',
+                    textTransform: 'uppercase',
+                    background: 'rgba(59, 130, 246, 0.12)',
+                    border: '1px solid rgba(59, 130, 246, 0.35)',
+                    padding: '3px 10px',
+                    borderRadius: '8px',
+                    display: 'inline-block',
+                    width: 'fit-content'
+                  }}>
+                    PRELIMINARY PAGES
+                  </span>
+                </div>
+                <span style={{ fontSize: isPrimaryKidMode ? '1.14rem' : '1rem', fontWeight: 900, color: 'var(--text-primary)', wordBreak: 'break-word' }}>
+                  Preface, Foreword &amp; Textbook Guide
+                </span>
+              </span>
+            </div>
+
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px' }}>
+              <a
+                href={prelimsPdfUrl}
+                download={`${activeBookCode}-preface.pdf`}
+                className="btn"
+                style={{
+                  background: 'rgba(79, 70, 229, 0.12)',
+                  border: '1px solid rgba(79, 70, 229, 0.4)',
+                  color: '#4f46e5',
+                  padding: '8px 8px',
+                  fontWeight: 800,
+                  fontSize: '0.78rem',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '5px',
+                  textDecoration: 'none',
+                  borderRadius: '8px'
+                }}
+              >
+                <Download size={14} /> <span>Download</span>
+              </a>
+
+              <a
+                href={prelimsPdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline"
+                style={{
+                  padding: '8px 8px',
+                  fontSize: '0.78rem',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '5px',
+                  cursor: 'pointer',
+                  textDecoration: 'none',
+                  borderRadius: '8px'
+                }}
+              >
+                <Eye size={14} /> <span>Online</span>
+              </a>
+
+              <a
+                href={officialPortalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn"
+                style={{
+                  background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(6, 182, 212, 0.1) 100%)',
+                  border: '1px solid #10b981',
+                  color: '#10b981',
+                  padding: '8px 8px',
+                  fontWeight: 800,
+                  fontSize: '0.78rem',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '5px',
+                  borderRadius: '8px',
+                  textDecoration: 'none'
+                }}
+              >
+                <FileText size={14} /> <span>NCERT Portal</span>
+              </a>
+            </div>
+          </div>
           {chapters.map((ch) => {
           const _pdfUrl = getOfficialNcertPdfUrl(ch, bookTitle);
           void _pdfUrl;
