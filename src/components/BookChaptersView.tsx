@@ -644,6 +644,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
           const isChemistry12Ch7 = (isChemistry && ch.chapterNumber === 7) || ch.id.includes('lech202') || ch.id === 'c12-chem-ch7';
           const isExploring7Ch2 = ch.id === 'c7-soc-ch2' || ch.id.includes('gees102') || (ch.officialBookCode === 'gees1' && ch.chapterNumber === 2) || (titleUpper.includes('EXPLORING') && ch.chapterNumber === 2) || ch.title.toLowerCase().includes('weather');
           const isExploring7Part2Ch1 = ch.id === 'c7-soc-part2-ch1' || ch.id.includes('gees201') || (ch.officialBookCode === 'gees2' && ch.chapterNumber === 1) || ch.title.toLowerCase().includes('farming') || ch.title.includes('कृषि');
+          const isExploring7Part2Ch2 = ch.id === 'c7-soc-part2-ch2' || ch.id.includes('gees202') || (ch.officialBookCode === 'gees2' && ch.chapterNumber === 2) || ch.title.toLowerCase().includes('neighbour') || ch.title.toLowerCase().includes('neighbor') || ch.title.includes('पड़ोसी');
           const isPoorvi7Unit1 = ch.id === 'c7-eng-u1' || ch.id.includes('gepr101') || (ch.officialBookCode === 'gepr1' && ch.chapterNumber === 1) || ch.title.toLowerCase().includes('learning together') || ch.title.toLowerCase().includes('river spoke');
           const isScience9Ch6 = ch.id === 'c9-s-ch6' || ch.id.includes('iesc106') || (ch.officialBookCode === 'iesc1' && ch.chapterNumber === 6) || ch.title.toLowerCase().includes('forces affect motion') || (isScience && ch.chapterNumber === 6 && (titleUpper.includes('9') || titleUpper.includes('IX')));
           const isScience9Ch7 = ch.id === 'c9-s-ch7' || ch.id.includes('iesc107') || (ch.officialBookCode === 'iesc1' && ch.chapterNumber === 7) || (isScience && ch.chapterNumber === 7 && (titleUpper.includes('9') || titleUpper.includes('IX'))) || ch.title.toLowerCase() === 'motion';
@@ -2529,6 +2530,54 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                       background: 'rgba(16, 185, 129, 0.1)',
                       border: '1px solid rgba(16, 185, 129, 0.35)',
                       color: '#10b981',
+                      borderRadius: '8px',
+                      padding: '8px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.82rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <span>📖 Open Inbuilt Chapter PDF Viewer</span>
+                  </button>
+                </div>
+              ) : isExploring7Part2Ch2 ? (
+                <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  <a
+                    href="/class7-sst-part2-ch2-india-and-her-neighbours-insitu-workbook.html"
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'linear-gradient(135deg, rgba(14, 165, 233, 0.18) 0%, rgba(2, 132, 199, 0.12) 100%)',
+                      border: '1.5px solid #0284c7',
+                      color: '#0284c7',
+                      borderRadius: '10px',
+                      padding: '10px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.84rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      textDecoration: 'none',
+                      boxShadow: '0 4px 14px rgba(2, 132, 199, 0.25)'
+                    }}
+                  >
+                    <span>🌏 Part 2 Ch 2: India &amp; Her Neighbours 32-Page Interactive Workbook</span>
+                  </a>
+                  <button
+                    onClick={() => {
+                      if (onOpenPdfReader) onOpenPdfReader(ch);
+                    }}
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'rgba(2, 132, 199, 0.1)',
+                      border: '1px solid rgba(2, 132, 199, 0.35)',
+                      color: '#0284c7',
                       borderRadius: '8px',
                       padding: '8px 14px',
                       fontWeight: 800,

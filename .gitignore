@@ -49,3 +49,6 @@ android/.gradle/
 *.aab
 *.apk
 *.jks
+
+.vercel
+.env*

@@ -605,6 +605,36 @@ export const CLASS_7_DATA: ClassStageInfo = {
             }
           ]
         }
+      ,
+        {
+          id: 'c7-soc-part2-ch2',
+          chapterNumber: 4,
+          title: 'Part 2 - Ch 2: India and Her Neighbours (भारत और उसके पड़ोसी)',
+          nepHighlights: 'India and her land neighbours (Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar, Afghanistan) & maritime neighbours (Sri Lanka, Maldives). Historic Silk Routes, cultural exchanges (Buddhism, trade), Indian Ocean strategic choke-points, shared river systems, SAARC, BIMSTEC and regional cooperation.',
+          summaryTextbook: 'New NCERT 2026-27 Exploring Society Grade 7 Part 2 Chapter 2 (gees202): Deep exploration of India and her neighbours sharing inextricably linked destinies. Traces ancient connectivity via the Silk Road, Nalanda scholars (Xuanzang), and Indian Ocean spice routes. Detailed breakdown of land and maritime borders, shared river basins, diplomatic cooperation, and modern economic integration.',
+          officialBookCode: 'gees2',
+          officialPdfUrl: '/pdf/Class 07/7th SST part-2/gees202.pdf',
+          coverImageUrl: '/book-covers/class7-social-science-part2-gees2.jpg',
+          exerciseSolutions: [
+            {
+              id: 'c7-soc-p2-ch2-q1',
+              questionNo: 'NCERT Textbook Q1',
+              questionText: 'Why are the destinies of India and her neighbours inextricably tied together?',
+              difficulty: 'Medium',
+              type: 'Exercise',
+              givenData: 'Geographical and cultural interconnectedness in South Asia',
+              stepByStepSolution: [
+                '1. Shared Geography: India shares mountain barriers, perennial river basins (Indus, Ganga, Brahmaputra), and oceanic waters with its neighbouring countries.',
+                '2. Historical and Cultural Ties: Millennia of shared traditions, languages, spiritual exchanges (Buddhism, Hinduism, Sufism), and historic trade routes.',
+                '3. Economic & Ecological Interdependence: Regional peace, monsoon weather systems, trade transit, and disaster management require mutual cooperation.'
+              ],
+              finalAnswer: 'Due to millennia of shared geography, river basins, cultures, trade routes, and ecology, regional peace and shared growth are deeply interdependent.',
+              keyTakeaway: 'Physical proximity and historical civilizational links make peace, security, and trade mutually interdependent in the neighbourhood.'
+            }
+          ],
+          competencyQuestions: [],
+          quiz: []
+        }
       ]
     },
     {

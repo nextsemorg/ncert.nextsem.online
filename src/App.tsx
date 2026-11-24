@@ -1076,6 +1076,10 @@ export function App() {
               <AppDashboard 
                 selectedClass={selectedClass}
                 classesData={activeClassesData}
+                onOpenKgHub={(lvl) => {
+                  setSelectedKgLevel(lvl || 'all');
+                  navigateTo({ viewMode: 'KIDS_FOUNDATIONAL_HUB' });
+                }}
                 onSelectClass={(clsNum) => {
                   navigateTo({ viewMode: 'CLASS_SUBJECTS', selectedClass: clsNum, selectedSubject: null });
                 }}
@@ -1097,7 +1101,10 @@ export function App() {
                   }
                 }}
                 onSelectCategory={(cat) => {
-                  if (cat === 'ncert-books') {
+                  if (cat === 'kids-foundational-hub' || cat === 'buniyaad' || cat === 'balvatika') {
+                    setSelectedKgLevel('all');
+                    navigateTo({ viewMode: 'KIDS_FOUNDATIONAL_HUB' });
+                  } else if (cat === 'ncert-books') {
                     navigateTo({ viewMode: 'CLASSES' });
                   } else if (cat === 'ncert-notes') {
                     navigateTo({ viewMode: 'NCERT_NOTES' });
@@ -1233,6 +1240,10 @@ export function App() {
                 }
                 if (selectedSubject.id === 'c9-maths-part2') {
                   return true;
+                }
+                if (selectedSubject.id === 'c7-social-science') {
+                  if (selectedBookPartId === 'part-1') return ch.officialBookCode === 'gees1' || ch.chapterNumber <= 2;
+                  if (selectedBookPartId === 'part-2') return ch.officialBookCode === 'gees2' || ch.id.includes('part2');
                 }
                 if (selectedSubject.id === 'c9-social-science') {
                   if (selectedBookPartId === 'part-1') return ch.officialBookCode === 'iess1' || ch.id.includes('his');
