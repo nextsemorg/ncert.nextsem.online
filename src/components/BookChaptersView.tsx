@@ -8,7 +8,8 @@ import { savePdfBlobToDB } from '../utils/pdfStorage';
 import { 
   SHARED_NCERT_DRIVE_FOLDER_ID, 
   SHARED_NCERT_DRIVE_FOLDER_URL, 
-  getDriveDownloadUrl 
+  getDriveDownloadUrl,
+  getChapterDirectDrivePdfUrl 
 } from '../utils/googleDriveHelper';
 
 
@@ -869,7 +870,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                     </button>
 
                     <a
-                      href={ch.googleDriveUrl || SHARED_NCERT_DRIVE_FOLDER_URL}
+                      href={getChapterDirectDrivePdfUrl(ch, activeBookCode)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn"
@@ -888,7 +889,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         borderRadius: '8px',
                         textDecoration: 'none'
                       }}
-                      title="Direct Google Drive Cloud PDF Mirror (Always 100% Online & Fast)"
+                      title="Direct Google Drive Cloud PDF Preview (100% Online & Fast)"
                     >
                       <FolderOpen size={13} /> <span>Drive</span>
                     </a>

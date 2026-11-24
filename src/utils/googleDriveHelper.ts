@@ -29,6 +29,44 @@ export function getDriveMappedPdf(filenameOrCode: string): DriveMapFileEntry | n
 }
 
 /**
+ * Resolves direct Google Drive PDF preview URL for any Chapter
+ */
+export function getChapterDirectDrivePdfUrl(ch: { id: string; chapterNumber: number; officialBookCode?: string; officialPdfUrl?: string; googleDriveUrl?: string; googleDriveFileId?: string }, bookCode?: string): string {
+  // 1. If explicit file ID exists and is not the shared folder
+  if (ch.googleDriveFileId && ch.googleDriveFileId !== SHARED_NCERT_DRIVE_FOLDER_ID) {
+    return `https://drive.google.com/file/d/${ch.googleDriveFileId}/preview`;
+  }
+
+  // 2. If googleDriveUrl is a specific file URL
+  if (ch.googleDriveUrl && ch.googleDriveUrl.includes('/file/d/')) {
+    const fid = extractDriveId(ch.googleDriveUrl);
+    if (fid) return `https://drive.google.com/file/d/${fid}/preview`;
+  }
+
+  // 3. Try officialBookCode + chapterNumber (e.g. aemr101, aemr102)
+  const code = ch.officialBookCode || bookCode || '';
+  if (code && ch.chapterNumber) {
+    const pad = ch.chapterNumber < 10 ? `0${ch.chapterNumber}` : `${ch.chapterNumber}`;
+    const mapped = getDriveMappedPdf(`${code}${pad}`);
+    if (mapped) return mapped.previewUrl;
+  }
+
+  // 4. Try from officialPdfUrl filename (e.g. aemr101.pdf)
+  if (ch.officialPdfUrl) {
+    const fname = ch.officialPdfUrl.split('/').pop()?.replace('.pdf', '') || '';
+    const mapped = getDriveMappedPdf(fname);
+    if (mapped) return mapped.previewUrl;
+  }
+
+  // 5. Try by chapter id (e.g. c1-eng-ch1)
+  const byId = getDriveMappedPdf(ch.id);
+  if (byId) return byId.previewUrl;
+
+  // Fallback to shared drive folder
+  return SHARED_NCERT_DRIVE_FOLDER_URL;
+}
+
+/**
  * Extracts the Google Drive File or Folder ID from various URL patterns
  */
 export function extractDriveId(input: string): string | null {
