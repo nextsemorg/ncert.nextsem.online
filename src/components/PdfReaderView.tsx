@@ -95,6 +95,7 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
   const isChemistry12Ch6 = (isChemistry && (chapter.chapterNumber === 6 || chapter.chapterNumber === 1)) || chapter.id.includes('lech201') || chapter.id === 'c12-chem-ch6' || filename.includes('lech201') || rawPdfUrl.includes('lech201') || chapter.title.toLowerCase().includes('haloalkane');
   const isExploring7Ch2 = chapter.id === 'c7-soc-ch2' || chapter.id.includes('gees102') || filename.includes('gees102') || (chapter.officialBookCode === 'gees1' && chapter.chapterNumber === 2) || (titleUpper.includes('EXPLORING') && chapter.chapterNumber === 2) || chapter.title.toLowerCase().includes('weather');
   const isExploring7Part2Ch1 = chapter.id === 'c7-soc-part2-ch1' || chapter.id.includes('gees201') || filename.includes('gees201') || rawPdfUrl.includes('gees201') || (chapter.officialBookCode === 'gees2' && chapter.chapterNumber === 1) || chapter.title.toLowerCase().includes('farming') || chapter.title.includes('कृषि');
+  const isExploring7Part2Ch2 = chapter.id === 'c7-soc-part2-ch2' || chapter.id.includes('gees202') || filename.includes('gees202') || rawPdfUrl.includes('gees202') || (chapter.officialBookCode === 'gees2' && chapter.chapterNumber === 2) || chapter.title.toLowerCase().includes('neighbour') || chapter.title.toLowerCase().includes('neighbor') || chapter.title.includes('पड़ोसी');
   const isPoorvi7Unit1 = chapter.id === 'c7-eng-u1' || chapter.id.includes('gepr101') || filename.includes('gepr101') || (chapter.officialBookCode === 'gepr1' && chapter.chapterNumber === 1) || chapter.title.toLowerCase().includes('learning together') || chapter.title.toLowerCase().includes('river spoke');
   const isScience9Ch6 = chapter.id === 'c9-s-ch6' || chapter.id.includes('iesc106') || filename.includes('iesc106') || rawPdfUrl.includes('iesc106') || (chapter.officialBookCode === 'iesc1' && chapter.chapterNumber === 6) || chapter.title.toLowerCase().includes('forces affect motion') || (isScience && chapter.chapterNumber === 6 && (titleUpper.includes('9') || titleUpper.includes('IX')));
   const isScience9Ch7 = chapter.id === 'c9-s-ch7' || chapter.id.includes('iesc107') || filename.includes('iesc107') || rawPdfUrl.includes('iesc107') || (chapter.officialBookCode === 'iesc1' && chapter.chapterNumber === 7) || (isScience && chapter.chapterNumber === 7 && (titleUpper.includes('9') || titleUpper.includes('IX'))) || chapter.title.toLowerCase() === 'motion';
@@ -1056,15 +1057,46 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
                 maxWidth: '92%'
               }}
               onClick={() => {
-                window.location.href = '/class7-social-science-ch1-the-story-of-indian-farming-notes-quiz.html';
+                window.location.href = '/class7-sst-part2-ch1-the-story-of-indian-farming-workbook.html';
               }}
             >
               <Sparkles size={16} color="#34d399" />
               <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.84rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                🌾 Ch 1: The Story of Indian Farming — Notes &amp; 25 Bilingual MCQs
+                🌾 Ch 1: Indian Farming — Complete 28-Page Interactive Workbook (Bilingual)
               </span>
               <span style={{ background: '#10b981', color: '#041f14', padding: '3px 10px', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: '4px', flexShrink: 0 }}>
-                Open Studio <ArrowRight size={12} />
+                Open Workbook <ArrowRight size={12} />
+              </span>
+            </div>
+          ) : isExploring7Part2Ch2 ? (
+            <div
+              style={{
+                position: 'absolute',
+                bottom: '16px',
+                left: '50%',
+                transform: 'translateX(-50%)',
+                zIndex: 300,
+                background: 'linear-gradient(135deg, #06182c 0%, #0b223c 100%)',
+                border: '1.5px solid #38bdf8',
+                borderRadius: '9999px',
+                padding: '8px 18px',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '12px',
+                boxShadow: '0 8px 32px rgba(56, 189, 248, 0.45)',
+                cursor: 'pointer',
+                maxWidth: '92%'
+              }}
+              onClick={() => {
+                window.location.href = '/worksheet_ch-2.pdf';
+              }}
+            >
+              <Sparkles size={16} color="#38bdf8" />
+              <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.84rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                📄 Open 64-Page Interleaved Worksheet PDF (worksheet_ch-2.pdf)
+              </span>
+              <span style={{ background: '#0284c7', color: '#ffffff', padding: '3px 10px', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: '4px', flexShrink: 0 }}>
+                Open Worksheet PDF <ArrowRight size={12} />
               </span>
             </div>
           ) : isPoorvi7Unit1 ? (
@@ -3328,11 +3360,11 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
             {isExploring7Part2Ch1 && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                 <a
-                  href="/class7-social-science-ch1-the-story-of-indian-farming-notes-quiz.html"
+                  href="/class7-sst-part2-ch1-the-story-of-indian-farming-workbook.html"
                   className="btn"
                   style={{
                     width: '100%',
-                    background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(5, 150, 105, 0.12) 100%)',
+                    background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, rgba(5, 150, 105, 0.18) 100%)',
                     border: '1.5px solid #10b981',
                     color: '#34d399',
                     borderRadius: '12px',
@@ -3344,10 +3376,81 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
                     justifyContent: 'center',
                     gap: '8px',
                     textDecoration: 'none',
-                    boxShadow: '0 4px 18px rgba(16, 185, 129, 0.22)'
+                    boxShadow: '0 4px 18px rgba(16, 185, 129, 0.25)'
                   }}
                 >
-                  <span>🌾 Ch 1: The Story of Indian Farming Master Notes &amp; 25 Bilingual MCQs (English &amp; हिन्दी)</span>
+                  <span>🌾 Ch 1: Complete 28-Page Interactive Workbook (Page-by-Page Bilingual)</span>
+                </a>
+                <a
+                  href="/class7-social-science-ch1-the-story-of-indian-farming-notes-quiz.html"
+                  className="btn"
+                  style={{
+                    width: '100%',
+                    background: 'rgba(16, 185, 129, 0.08)',
+                    border: '1px solid rgba(52, 211, 153, 0.3)',
+                    color: '#a7f3d0',
+                    borderRadius: '10px',
+                    padding: '10px 14px',
+                    fontWeight: 700,
+                    fontSize: '0.82rem',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '6px',
+                    textDecoration: 'none'
+                  }}
+                >
+                  <span>📝 Quick Notes &amp; 25 MCQs Studio</span>
+                </a>
+              </div>
+            )}
+
+            {isExploring7Part2Ch2 && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <a
+                  href="/worksheet_ch-2.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn"
+                  style={{
+                    width: '100%',
+                    background: 'linear-gradient(135deg, rgba(2, 132, 199, 0.25) 0%, rgba(14, 165, 233, 0.2) 100%)',
+                    border: '1.5px solid #38bdf8',
+                    color: '#38bdf8',
+                    borderRadius: '12px',
+                    padding: '14px 18px',
+                    fontWeight: 800,
+                    fontSize: '0.9rem',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '8px',
+                    textDecoration: 'none',
+                    boxShadow: '0 4px 18px rgba(56, 189, 248, 0.25)'
+                  }}
+                >
+                  <span>📄 Download/View 64-Page Interleaved PDF (worksheet_ch-2.pdf)</span>
+                </a>
+                <a
+                  href="/class7-sst-part2-ch2-india-and-her-neighbours-insitu-workbook.html"
+                  className="btn"
+                  style={{
+                    width: '100%',
+                    background: 'rgba(2, 132, 199, 0.08)',
+                    border: '1px solid rgba(56, 189, 248, 0.3)',
+                    color: '#bae6fd',
+                    borderRadius: '10px',
+                    padding: '10px 14px',
+                    fontWeight: 700,
+                    fontSize: '0.82rem',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '6px',
+                    textDecoration: 'none'
+                  }}
+                >
+                  <span>🖥️ Interactive Digital Split Screen Studio</span>
                 </a>
               </div>
             )}
