@@ -28,6 +28,11 @@ export function getChapterWorksheetOrPaperUrl(ch: Chapter, bookTitle?: string): 
     return '/worksheets/class-01/worksheet_aemr102.pdf';
   }
 
+  // Class 2 Joyful Mathematics Ch 11: Data Handling (32-page Interleaved Worksheet)
+  if (id === 'c2-m-ch11' || id.includes('bejm111') || (num === 11 && (titleUpper.includes('JOYFUL') || titleUpper.includes('MATH') || titleUpper.includes('CLASS 2')))) {
+    return '/worksheets/class-02/worksheet_bejm111.pdf';
+  }
+
   // Class 11 History Ch 1 Pages 11-12
   if (id === 'c11-hist-ch1' || id.includes('kehs101') || (num === 1 && titleUpper.includes('HIST') && (titleUpper.includes('11') || titleUpper.includes('XI')))) {
     return '/history-class11-ch1-writing-and-city-life-pages11-12-worksheet.html';
@@ -532,7 +537,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
               </span>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '8px' }}>
               <a
                 href={chapters[0]?.id?.startsWith('c1-eng') ? '/pdf/Class 01/Class_1_English_Mridang_NEW_NCERT/aemr1ps.pdf' : prelimsPdfUrl}
                 download={`${activeBookCode}-preface.pdf`}
@@ -574,31 +579,6 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                 }}
               >
                 <Eye size={14} /> <span>Online</span>
-              </a>
-
-              <a
-                href={`https://ncert.nic.in/textbook.php?${activeBookCode}=1-${chapters.length || 9}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn"
-                title={`Open official NCERT portal reader for ${activeBookCode}`}
-                style={{
-                  background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(6, 182, 212, 0.1) 100%)',
-                  border: '1px solid #10b981',
-                  color: '#10b981',
-                  padding: '8px 8px',
-                  fontWeight: 800,
-                  fontSize: '0.78rem',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '5px',
-                  borderRadius: '8px',
-                  textDecoration: 'none'
-                }}
-              >
-                <FileText size={14} /> <span>NCERT Portal</span>
               </a>
             </div>
           </div>
@@ -721,13 +701,15 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
               <div>
                   <div style={{ fontWeight: 800, fontSize: isPrimaryKidMode ? '1.14rem' : '0.98rem', color: 'var(--text-primary)', marginBottom: '12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
                     <span style={{ display: 'flex', flexDirection: 'column', gap: isPrimaryKidMode ? '6px' : '4px', flex: 1, minWidth: 0 }}>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        {isPrimaryKidMode && (
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                        {coverUrl ? (
                           <img
-                            src="/dudu-bubu-reading.png"
-                            alt="Reading Buddy"
-                            style={{ width: '22px', height: '16px', objectFit: 'contain' }}
+                            src={coverUrl}
+                            alt="Chapter Book"
+                            style={{ width: '22px', height: '28px', objectFit: 'cover', borderRadius: '4px', boxShadow: '0 2px 5px rgba(0,0,0,0.3)' }}
                           />
+                        ) : (
+                          <span style={{ fontSize: '1rem' }}>📖</span>
                         )}
                         <span style={{
                           fontSize: isPrimaryKidMode ? '0.78rem' : '0.72rem',
