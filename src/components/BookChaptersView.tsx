@@ -779,8 +779,8 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                     )}
                   </div>
 
-                  {/* 3 Action Buttons below: [Saved/Download], [Online/View], and [Worksheet (1-5) / Sample Paper (6-12)] */}
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px' }}>
+                  {/* 4 Action Buttons below: [Saved/Download], [Online/View], [Worksheet], and [Drive Cloud] */}
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '6px' }}>
                     {downloadedIds.includes(ch.id) ? (
                       <button
                         onClick={() => {
@@ -788,9 +788,9 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         }}
                         className="btn btn-primary"
                         title="Downloaded for Offline Viewing"
-                        style={{ padding: '8px 8px', fontSize: '0.78rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '5px' }}
+                        style={{ padding: '8px 4px', fontSize: '0.74rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '4px' }}
                       >
-                        <HardDriveDownload size={14} /> <span>Saved</span>
+                        <HardDriveDownload size={13} /> <span>Saved</span>
                       </button>
                     ) : (
                       <button
@@ -801,18 +801,18 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                           background: 'rgba(79, 70, 229, 0.12)',
                           border: '1px solid rgba(79, 70, 229, 0.4)',
                           color: '#4f46e5',
-                          padding: '8px 8px',
+                          padding: '8px 4px',
                           fontWeight: 800,
-                          fontSize: '0.78rem',
+                          fontSize: '0.74rem',
                           cursor: 'pointer',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
-                          gap: '5px',
+                          gap: '4px',
                           opacity: downloadingId === ch.id ? 0.7 : 1
                         }}
                       >
-                        <Download size={14} /> <span>{downloadingId === ch.id ? '...' : 'Download'}</span>
+                        <Download size={13} /> <span>{downloadingId === ch.id ? '...' : 'Download'}</span>
                       </button>
                     )}
 
@@ -824,16 +824,16 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                       className="btn btn-outline"
                       title="Read Chapter Online (In-App)"
                       style={{
-                        padding: '8px 8px',
-                        fontSize: '0.78rem',
+                        padding: '8px 4px',
+                        fontSize: '0.74rem',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        gap: '5px',
+                        gap: '4px',
                         cursor: 'pointer'
                       }}
                     >
-                      <Eye size={14} /> <span>Online</span>
+                      <Eye size={13} /> <span>Online</span>
                     </button>
 
                     <button
@@ -853,20 +853,45 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                           : 'linear-gradient(135deg, rgba(245, 158, 11, 0.16) 0%, rgba(217, 119, 6, 0.1) 100%)',
                         border: isPrimaryStage ? '1px solid #10b981' : '1px solid #f59e0b',
                         color: isPrimaryStage ? '#10b981' : '#f59e0b',
-                        padding: '8px 8px',
+                        padding: '8px 4px',
                         fontWeight: 800,
-                        fontSize: '0.78rem',
+                        fontSize: '0.74rem',
                         cursor: 'pointer',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        gap: '5px',
+                        gap: '4px',
                         borderRadius: '8px'
                       }}
                       title={thirdActionTitle}
                     >
-                      <FileText size={14} /> <span>{thirdActionLabel}</span>
+                      <FileText size={13} /> <span>{thirdActionLabel}</span>
                     </button>
+
+                    <a
+                      href={ch.googleDriveUrl || SHARED_NCERT_DRIVE_FOLDER_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(20, 184, 166, 0.12)',
+                        border: '1px solid rgba(20, 184, 166, 0.45)',
+                        color: '#14b8a6',
+                        padding: '8px 4px',
+                        fontWeight: 800,
+                        fontSize: '0.74rem',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '4px',
+                        borderRadius: '8px',
+                        textDecoration: 'none'
+                      }}
+                      title="Direct Google Drive Cloud PDF Mirror (Always 100% Online & Fast)"
+                    >
+                      <FolderOpen size={13} /> <span>Drive</span>
+                    </a>
                   </div>
                 </div>
 
