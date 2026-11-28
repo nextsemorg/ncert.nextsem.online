@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कक्षा 12 इतिहास | भाग 4: दक्कन दंगा आयोग (1878) — संपूर्ण अध्ययन मार्गदर्शिका</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-navy: #0f172a;
+      --brand-accent: #b45309;
+      --brand-accent-light: #fef3c7;
+      --brand-blue: #2563eb;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #cbd5e1;
+      --card-bg: #ffffff;
+      --page-bg: #f1f5f9;
+      --ruled-line: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--page-bg);
+      color: var(--text-dark);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Top Action Bar */
+    .top-action-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .top-action-bar a, .top-action-bar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+
+    .btn-pdf {
+      background: #e0e7ff;
+      color: #3730a3;
+      border: 1px solid #c7d2fe;
+    }
+    .btn-pdf:hover { background: #c7d2fe; }
+
+    .btn-print {
+      background: #0f172a;
+      color: #ffffff;
+    }
+    .btn-print:hover { background: #1e293b; }
+
+    /* Master A4 Card */
+    .sheet-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-color);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+
+    /* Laser Header */
+    .sheet-header {
+      border: 1.2px solid var(--border-color);
+      border-radius: 8px;
+      padding: 14px 18px;
+      background: #f8fafc;
+      margin-bottom: 16px;
+    }
+
+    .header-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .brand-identity {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      background: var(--brand-navy);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+    }
+
+    .brand-titles h1 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--brand-navy);
+      letter-spacing: 0.5px;
+    }
+
+    .brand-titles p {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .header-badge {
+      background: #eff6ff;
+      border: 1px solid #93c5fd;
+      color: #1e40af;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .chapter-banner {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--brand-navy);
+      padding: 6px 0;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 6px;
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-dark);
+      padding-top: 8px;
+      border-top: 1px dashed #e2e8f0;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .meta-row .highlight {
+      font-weight: 800;
+      color: var(--brand-accent);
+    }
+
+    /* Section & Target Banners */
+    .section-banner {
+      background: #f1f5f9;
+      border: 1px solid var(--border-color);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      margin-bottom: 8px;
+    }
+
+    .target-banner {
+      background: var(--brand-accent-light);
+      border: 1px solid #fde68a;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: #92400e;
+      margin-bottom: 20px;
+    }
+
+    /* Question Block */
+    .question-block {
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .q-header {
+      background: #f8fafc;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--brand-navy);
+    }
+
+    .q-header .marks {
+      color: var(--brand-accent);
+      background: #fffbeb;
+      padding: 2px 8px;
+      border-radius: 4px;
+      border: 1px solid #fef3c7;
+      font-size: 0.75rem;
+    }
+
+    .q-body {
+      padding: 16px;
+    }
+
+    .q-title-text {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .q-hint {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: #64748b;
+      margin-bottom: 14px;
+      background: #f8fafc;
+      padding: 6px 10px;
+      border-left: 3px solid var(--brand-accent);
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* Model Answer Box */
+    .solution-box {
+      background: #fdfbf7;
+      border: 1px solid #fde68a;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+
+    .solution-title {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--brand-accent);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .solution-text {
+      font-size: 0.85rem;
+      color: #334155;
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+
+    /* Ruled student writing space */
+    .ruled-space {
+      margin-top: 12px;
+      padding: 10px 0;
+      border-top: 1px dashed #cbd5e1;
+    }
+
+    .ruled-line {
+      height: 24px;
+      border-bottom: 1px solid var(--ruled-line);
+    }
+
+    /* Fill in the blanks special block */
+    .fib-list {
+      list-style-type: decimal;
+      padding-left: 20px;
+      font-size: 0.9rem;
+    }
+
+    .fib-list li {
+      margin-bottom: 14px;
+      line-height: 1.7;
+    }
+
+    .fib-ans {
+      display: inline-block;
+      color: #1e3a8a;
+      background: #eff6ff;
+      border-bottom: 2px solid #3b82f6;
+      padding: 1px 10px;
+      font-weight: 700;
+      border-radius: 4px 4px 0 0;
+    }
+
+    /* Footer */
+    .sheet-footer {
+      border-top: 1.5px solid var(--border-color);
+      padding-top: 14px;
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .footer-stamp {
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .sheet-card { border: none; box-shadow: none; padding: 0; margin-bottom: 0; page-break-after: always; }
+      .top-action-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Top Action Bar -->
+  <div class="top-action-bar">
+    <div style="display: flex; align-items: center; gap: 8px;">
+      <span style="font-size: 1.2rem;">🏛️</span>
+      <strong style="font-size: 0.95rem; color: #0f172a;">एनसीईआरटी कक्षा 12 इतिहास | भाग 4: दक्कन दंगा आयोग (1878)</strong>
+    </div>
+    <div style="display: flex; gap: 8px;">
+      <a href="/class12_history_ch1_part4_workbook.pdf" target="_blank" class="btn-pdf">
+        📄 24p इन-सिटू PDF
+      </a>
+      <a href="/class12_history_ch1_part4_worksheet.pdf" target="_blank" class="btn-pdf" style="background: #dcfce7; color: #166534; border-color: #bbf7d0;">
+        📝 विद्यार्थी वर्कशीट (12p)
+      </a>
+      <button onclick="window.print()" class="btn-print">
+        🖨️ प्रिंट करें (A4)
+      </button>
+    </div>
+  </div>
+
+  <!-- Sheet 1: Deccan Riots Commission (Main Part 4 Core) -->
+  <div class="sheet-card">
+    <div class="sheet-header">
+      <div class="header-top-row">
+        <div class="brand-identity">
+          <div class="brand-logo">NS</div>
+          <div class="brand-titles">
+            <h1>NEXTSEM STUDYGUIDE</h1>
+            <p>निर्माता: इंजी. मनोज कुमार | सीबीएसई कक्षा 12 इतिहास इन-सिटू कार्यपुस्तिका</p>
+          </div>
+        </div>
+        <div class="header-badge">
+          विद्यार्थी इन-सिटू कार्यपुस्तिका | खंड 4 कोर पत्रक
+        </div>
+      </div>
+
+      <div class="chapter-banner">
+        भारतीय इतिहास के कुछ विषय - भाग 3 | विषय 10: उपनिवेशवाद और देहात
+      </div>
+
+      <div class="meta-row">
+        <span>विद्यार्थी का नाम: _______________________</span>
+        <span>अनुक्रमांक: ________</span>
+        <span>दिनांक: _________</span>
+        <span class="highlight">पाठ्यपुस्तक पृष्ठ: 255</span>
+      </div>
+    </div>
+
+    <div class="section-banner">
+      खंड / उप-विषय: 4. दक्कन दंगा आयोग (The Deccan Riots Commission)
+    </div>
+
+    <div class="target-banner">
+      🎯 मुख्य अधिगम लक्ष्य: 1875 का किसान विद्रोह, बंबई सरकार की अनिच्छा, 1857 का डर, 1878 की संसदीय रिपोर्ट और आधिकारिक पूर्वाग्रह।
+    </div>
+
+    <!-- Q1 -->
+    <div class="question-block">
+      <div class="q-header">
+        <span>प्रश्न 1 (स्मरण व कारण)</span>
+        <span class="marks">3 अंक</span>
+      </div>
+      <div class="q-body">
+        <div class="q-title-text">भारत की केंद्रीय सरकार ने बंबई सरकार को दक्कन जांच आयोग गठित करने के लिए विवश क्यों किया?</div>
+        <div class="q-hint">💡 1857 के महाविद्रोह की भयानक स्मृति और बंबई सरकार की उदासीनता को रेखांकित करें।</div>
+        <div class="solution-box">
+          <div class="solution-title">🔑 आदर्श मॉडल उत्तर (Model Solution):</div>
+          <div class="solution-text">बंबई की प्रांतीय सरकार शुरुआत में इस विद्रोह को मामूली स्थानीय अशांति मानकर गंभीर कार्रवाई करने को तैयार नहीं थी। परंतु भारत की केंद्रीय औपनिवेशिक सरकार 1857 के महाविद्रोह की भयावह स्मृति से अत्यधिक चिंतित थी। उसे डर था कि किसान अशांति कहीं 1857 जैसे व्यापक गदर में न बदल जाए, इसलिए उसने बंबई सरकार पर आयोग गठित करने का कड़ा दबाव बनाया।</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question-block">
+      <div class="q-header">
+        <span>प्रश्न 2 (साक्ष्य एवं कार्यप्रणाली)</span>
+        <span class="marks">4 अंक</span>
+      </div>
+      <div class="q-body">
+        <div class="q-title-text">दक्कन दंगा आयोग ने अपनी विस्तृत रिपोर्ट तैयार करने के लिए किस प्रकार की सामग्री और साक्ष्य एकत्रित किए?</div>
+        <div class="q-hint">💡 रैयतों व साहूकारों के मौखिक बयान, सांख्यिकीय आंकड़े और जिला कलेक्टरों की रिपोर्टें।</div>
+        <div class="solution-box">
+          <div class="solution-title">🔑 आदर्श मॉडल उत्तर (Model Solution):</div>
+          <div class="solution-text">1. गवाहों के बयान: आयोग ने दंगा प्रभावित क्षेत्रों का दौरा कर किसानों (रैयतों), साहूकारों और चश्मदीद गवाहों के मौखिक बयान दर्ज किए।
+2. सांख्यिकीय आंकड़े: विभिन्न जिलों में भू-राजस्व की दरों, कृषि उपज के मूल्यों और साहूकारों द्वारा वसूले जाने वाले ब्याज दरों के संख्यात्मक आंकड़े संकलित किए।
+3. प्रशासनिक प्रतिवेदन: विभिन्न जिलों के कलेक्टरों द्वारा समय-समय पर भेजी गई रिपोर्टों का संकलन किया।</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question-block">
+      <div class="q-header">
+        <span>प्रश्न 3 (इतिहास-लेखन एवं समालोचना)</span>
+        <span class="marks">3 अंक</span>
+      </div>
+      <div class="q-body">
+        <div class="q-title-text">दक्कन दंगा आयोग ने सरकारी राजस्व मांग के संदर्भ में क्या निर्णय दिया? यह औपनिवेशिक मानसिकता को कैसे दर्शाता है?</div>
+        <div class="q-hint">💡 सरकारी कर को दोषमुक्त बताना और सारा दोष केवल साहूकारों पर मढ़ने की नीति।</div>
+        <div class="solution-box">
+          <div class="solution-title">🔑 आदर्श मॉडल उत्तर (Model Solution):</div>
+          <div class="solution-text">आयोग से विशेष रूप से यह जांचने को कहा गया था कि क्या सरकारी भू-राजस्व की भारी मांग ही विद्रोह का कारण थी? आयोग ने तमाम साक्ष्यों के बावजूद निष्कर्ष दिया कि सरकारी मांग बिल्कुल जायज थी और सारा दोष केवल लालची साहूकारों का था। यह दर्शाता है कि औपनिवेशिक हुकूमत कभी यह स्वीकार नहीं करती थी कि जन-असंतोष उसकी अपनी दमनकारी नीतियों के कारण था।</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-footer">
+      <span>नेक्स्टसेम अकादमी | लेज़र प्रिंट संस्करण | कक्षा 12 इतिहास विषय 10</span>
+      <span class="footer-stamp">खंड 4 पत्रक (पृष्ठ 255) | प्राप्तांक: _____ / 10 | हस्ताक्षर: ________</span>
+    </div>
+  </div>
+
+  <!-- Sheet 2: Fill in the Blanks Master Sheet -->
+  <div class="sheet-card">
+    <div class="sheet-header">
+      <div class="header-top-row">
+        <div class="brand-identity">
+          <div class="brand-logo">NS</div>
+          <div class="brand-titles">
+            <h1>NEXTSEM STUDYGUIDE</h1>
+            <p>सीबीएसई कक्षा 12 इतिहास बोर्ड परीक्षा अभ्यास पत्रक</p>
+          </div>
+        </div>
+        <div class="header-badge" style="background: #fef3c7; color: #92400e; border-color: #fde68a;">
+          ✏️ रिक्त स्थान भरिए (Fill in the Blanks)
+        </div>
+      </div>
+
+      <div class="chapter-banner">
+        विषय 10: उपनिवेशवाद और देहात — भाग 4: दक्कन दंगा आयोग एवं कृषक विद्रोह
+      </div>
+    </div>
+
+    <div class="section-banner" style="background: #fefce8; border-color: #fef08a; color: #854d0e;">
+      📌 बोर्ड परीक्षा विशेष: बहुविकल्पीय एवं रिक्त स्थान पूर्ति अभ्यास
+    </div>
+
+    <ol class="fib-list">
+      <li>
+        दक्कन में किसान विद्रोह की शुरुआत 12 मई 1875 को पूना जिले के <span class="fib-ans">सूपा (Supa)</span> नामक बड़े मंडी गांव से हुई थी।
+      </li>
+      <li>
+        1875 के विद्रोह के दौरान किसानों ने साहूकारों के <span class="fib-ans">बही-खाते (Bahi Khatas)</span> और ऋण-पत्रों (debt bonds) को सरेआम सड़कों पर जला दिया था।
+      </li>
+      <li>
+        दक्कन दंगा आयोग की विस्तृत रिपोर्ट ब्रिटिश संसद में सन् <span class="fib-ans">1878</span> में प्रस्तुत की गई थी।
+      </li>
+      <li>
+        दक्कन दंगा आयोग ने अपनी रिपोर्ट में किसानों के आक्रोश के लिए सरकारी राजस्व मांग को नहीं, बल्कि <span class="fib-ans">साहूकारों / महाजनों</span> को पूरी तरह दोषी ठहराया।
+      </li>
+      <li>
+        भारत की केंद्रीय ब्रिटिश सरकार <span class="fib-ans">1857</span> के विद्रोह की भयावह स्मृति से भयभीत थी, जिसके कारण उसने बंबई सरकार पर जांच आयोग गठित करने का कड़ा दबाव बनाया।
+      </li>
+      <li>
+        बंबई दक्कन में अंग्रेजों द्वारा लागू की गई भू-राजस्व व्यवस्था को <span class="fib-ans">रैयतवाड़ी (Ryotwari)</span> बंदोबस्त कहा जाता है, जिसमें राजस्व सीधे किसान से तय किया जाता था।
+      </li>
+      <li>
+        1859 में ब्रिटिश सरकार ने साहूकारों के शोषण को नियंत्रित करने के लिए तीन वर्षीय <span class="fib-ans">परिसीमा कानून (Limitation Law)</span> पारित किया था।
+      </li>
+      <li>
+        दक्कन दंगों के पश्चात किसानों की ऋणग्रस्तता को देखते हुए औपनिवेशिक सरकार ने सन् 1879 में <span class="fib-ans">दक्कन कृषक राहत अधिनियम (Deccan Agriculturists Relief Act)</span> पारित किया।
+      </li>
+      <li>
+        पारंपरिक भारतीय व्यवस्था में ब्याज कभी भी मूलधन से अधिक नहीं हो सकता था, इस नैतिक नियम को <span class="fib-ans">दामदुपट नियम</span> कहा जाता था।
+      </li>
+      <li>
+        आधिकारिक औपनिवेशिक रिपोर्टों का अध्ययन करते समय इतिहासकारों को उनका मिलान समाचार पत्रों, कानूनी अभिलेखों तथा <span class="fib-ans">मौखिक (Oral Sources)</span> स्रोतों से अवश्य करना चाहिए।
+      </li>
+    </ol>
+
+    <div class="sheet-footer">
+      <span>नेक्स्टसेम अकादमी | लेज़र प्रिंट संस्करण | कक्षा 12 इतिहास</span>
+      <span class="footer-stamp">रिक्त स्थान अभ्यास | कुल अंक: 10/10 | शिक्षक हस्ताक्षर: ________</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

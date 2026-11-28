@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import type { Subject } from '../data/ncertData';
 import { ArrowLeft, Sparkles, BookOpen, Bookmark, List, LayoutGrid, Maximize2, ChevronRight } from 'lucide-react';
+import { checkSubjectWorksheetAvailability } from '../utils/worksheetRegistry';
 
 interface SubjectListProps {
   subjects: Subject[];
@@ -639,8 +640,33 @@ export const SubjectList: React.FC<SubjectListProps> = ({
                     </div>
                   </div>
 
-                  {/* Right: Chapter Count Badge & Action */}
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexShrink: 0 }}>
+                  {/* Right: Chapter Count & Worksheet Badge & Action */}
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0 }}>
+                    {/* Worksheet Status Badge */}
+                    {(() => {
+                      const ws = checkSubjectWorksheetAvailability(subject, selectedClassNum);
+                      return (
+                        <span style={{
+                          fontSize: '0.68rem',
+                          fontWeight: 800,
+                          padding: '3px 7px',
+                          borderRadius: '6px',
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '3px',
+                          background: ws.available 
+                            ? 'rgba(16, 185, 129, 0.12)' 
+                            : 'rgba(148, 163, 184, 0.08)',
+                          color: ws.available ? '#10b981' : 'var(--text-muted)',
+                          border: ws.available 
+                            ? '1px solid rgba(16, 185, 129, 0.35)' 
+                            : '1px solid rgba(148, 163, 184, 0.2)'
+                        }}>
+                          {ws.available ? '✓ Worksheet' : '• Coming Soon'}
+                        </span>
+                      );
+                    })()}
+
                     <span style={{
                       fontSize: '0.74rem',
                       fontWeight: 800,
@@ -847,18 +873,44 @@ export const SubjectList: React.FC<SubjectListProps> = ({
                     {subject.name}
                   </h3>
 
-                  {/* Subject Chapter Count */}
-                  <span style={{
-                    fontSize: '0.72rem',
-                    color: 'var(--text-muted)',
-                    fontWeight: 700,
-                    display: 'inline-flex',
+                  {/* Subject Chapter Count & Worksheet Badge */}
+                  <div style={{
+                    display: 'flex',
                     alignItems: 'center',
-                    gap: '4px'
+                    gap: '6px',
+                    flexWrap: 'wrap',
+                    justifyContent: 'center',
+                    marginTop: '2px'
                   }}>
-                    <BookOpen size={11} style={{ color: '#4f46e5' }} />
-                    {subject.totalChapters} Chapters
-                  </span>
+                    <span style={{
+                      fontSize: '0.72rem',
+                      color: 'var(--text-muted)',
+                      fontWeight: 700,
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '4px'
+                    }}>
+                      <BookOpen size={11} style={{ color: '#4f46e5' }} />
+                      {subject.totalChapters} Ch
+                    </span>
+
+                    {(() => {
+                      const ws = checkSubjectWorksheetAvailability(subject, selectedClassNum);
+                      return (
+                        <span style={{
+                          fontSize: '0.62rem',
+                          fontWeight: 800,
+                          padding: '1px 5px',
+                          borderRadius: '5px',
+                          background: ws.available ? 'rgba(16, 185, 129, 0.14)' : 'rgba(148, 163, 184, 0.08)',
+                          color: ws.available ? '#10b981' : 'var(--text-muted)',
+                          border: ws.available ? '1px solid rgba(16, 185, 129, 0.35)' : '1px solid rgba(148, 163, 184, 0.2)'
+                        }}>
+                          {ws.available ? '✓ Worksheet' : '• Coming Soon'}
+                        </span>
+                      );
+                    })()}
+                  </div>
                 </button>
               );
             })}
@@ -1004,8 +1056,8 @@ export const SubjectList: React.FC<SubjectListProps> = ({
                   </h3>
 
                   {/* Subject Description */}
-                  {/* Clean NEP Policy Indicator */}
-                  <div style={{ margin: '0 0 12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  {/* Clean NEP Policy Indicator & Worksheet Indicator */}
+                  <div style={{ margin: '0 0 12px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', flexWrap: 'wrap' }}>
                     <span style={{
                       fontSize: '0.68rem',
                       fontWeight: 800,
@@ -1021,8 +1073,28 @@ export const SubjectList: React.FC<SubjectListProps> = ({
                       gap: '4px'
                     }}>
                       <span style={{ width: '5px', height: '5px', borderRadius: '50%', background: isSeniorOrBoard ? '#f59e0b' : '#10b981' }} />
-                      {isSeniorOrBoard ? 'NEW SYLLABUS (RATIONALIZED)' : 'NEW NCERT (NEP)'}
+                      {isSeniorOrBoard ? 'NEW SYLLABUS' : 'NEW NCERT (NEP)'}
                     </span>
+
+                    {(() => {
+                      const ws = checkSubjectWorksheetAvailability(subject, selectedClassNum);
+                      return (
+                        <span style={{
+                          fontSize: '0.68rem',
+                          fontWeight: 800,
+                          color: ws.available ? '#10b981' : 'var(--text-muted)',
+                          background: ws.available ? 'rgba(16, 185, 129, 0.14)' : 'rgba(148, 163, 184, 0.08)',
+                          border: ws.available ? '1px solid rgba(16, 185, 129, 0.35)' : '1px solid rgba(148, 163, 184, 0.2)',
+                          padding: '2px 8px',
+                          borderRadius: '6px',
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '4px'
+                        }}>
+                          {ws.available ? '✓ Worksheet Available' : '• Coming Soon'}
+                        </span>
+                      );
+                    })()}
                   </div>
 
                   {/* Bottom Action Deck */}

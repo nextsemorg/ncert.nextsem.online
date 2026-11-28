@@ -1,0 +1,1118 @@
+[
+  {
+    "page": 1,
+    "topic": "Meaning and Stages of Errors in Accounting",
+    "summary": "Introduction to accounting errors: clerical mistakes, omission, commission, and principle occurring at recording, posting, or balancing stages.",
+    "questions": [
+      {
+        "qNo": "Q1 (Recall)",
+        "marks": "3",
+        "q": "Define 'Rectification of Errors' in accounting. Why can incorrect entries not simply be erased or overwritten with white fluid in the ledger?",
+        "hint": "Refer to legal audit trails, authenticity, and systematic double entry correction rules.",
+        "spaceLines": 5,
+        "solution": "1. Rectification of errors is the systematic process of correcting mistakes in books of original entry or ledger by passing an appropriate adjusting accounting entry.\n2. Overwriting or erasing is strictly prohibited under accounting principles as it damages the legal authenticity of records, creates fraud suspicions during audits, and destroys the verifiable financial audit trail."
+      },
+      {
+        "qNo": "Q2 (Conceptual)",
+        "marks": "3",
+        "q": "Identify the three distinct stages at which errors may occur in the accounting process.",
+        "hint": "Stages: Recording in Journal, Posting to Ledger, Balancing and Trial Balance.",
+        "spaceLines": 5,
+        "solution": "1. Stage of Recording: In Journal or Subsidiary Books (e.g., incorrect amount entered in Sales Day Book).\n2. Stage of Posting: From Journal to Ledger Accounts (e.g., posting to the wrong side or wrong account).\n3. Stage of Balancing & Trial Balance: Calculating balance of accounts, carrying forward totals, or extracting balances to the Trial Balance."
+      },
+      {
+        "qNo": "Q3 (Classification)",
+        "marks": "4",
+        "q": "Distinguish between One-sided Errors and Two-sided Errors with one clear example of each.",
+        "hint": "One-sided affects Trial Balance; Two-sided does not affect Trial Balance agreement.",
+        "spaceLines": 6,
+        "solution": "1. One-sided Errors: Affect only one account (e.g., Sales Book overcast by Rs. 500). These cause an imbalance in Trial Balance and are rectified via Suspense Account after trial balance preparation.\n2. Two-sided Errors: Affect two or more accounts equally (e.g., machinery purchased debited to Purchases Account). These do NOT affect Trial Balance agreement and are rectified by standard journal entries."
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "topic": "Classification of Errors: Omission, Commission, Principle & Compensating",
+    "summary": "Detailed exploration of the 4 major categories of errors: Complete/Partial Omission, Errors of Commission, Errors of Principle, and Compensating Errors.",
+    "questions": [
+      {
+        "qNo": "Q1 (Error of Principle)",
+        "marks": "4",
+        "q": "What is an 'Error of Principle'? Explain how treating a Capital Expenditure as Revenue Expenditure distorts the Profit & Loss Account and Balance Sheet.",
+        "hint": "Violates GAAP fundamental rules of capital vs revenue.",
+        "spaceLines": 6,
+        "solution": "1. An Error of Principle occurs when a transaction is recorded in violation of fundamental accounting principles, particularly the distinction between Capital and Revenue items.\n2. Example: Debiting machinery installation wages to Wages A/c instead of Machinery A/c.\n3. Effect: Overstates expenses in Trading/P&L Account (understating net profit) and understates fixed assets on the Balance Sheet."
+      },
+      {
+        "qNo": "Q2 (Compensating Errors)",
+        "marks": "3",
+        "q": "Define 'Compensating Errors'. Why does the agreement of a Trial Balance fail to disclose such errors?",
+        "hint": "Two or more independent errors cancel each other out.",
+        "spaceLines": 5,
+        "solution": "1. Compensating Errors are two or more independent errors where the excess debit or credit caused by one mistake is neutralized or offset by an equal excess credit or debit of another mistake.\n2. Because the total debit and credit amounts remain mathematically equal, the Trial Balance matches perfectly, concealing the underlying errors."
+      },
+      {
+        "qNo": "Q3 (Practical Case)",
+        "marks": "3",
+        "q": "Identify the type of error in each scenario:\n(a) Credit sale of Rs. 10,000 to Amit not recorded anywhere.\n(b) Goods returned by Neha of Rs. 2,000 posted as Rs. 200.",
+        "hint": "(a) Complete omission; (b) Error of commission (wrong amount).",
+        "spaceLines": 5,
+        "solution": "(a) Complete Error of Omission (neither entered in Sales Book nor posted to Amit A/c).\n(b) Error of Commission (posting incorrect figure to the ledger account)."
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "topic": "Errors Not Disclosed by Trial Balance (Agreement of Trial Balance)",
+    "summary": "Analysis of errors that do not affect the agreement of Trial Balance totals: complete omission, principle, compensating, and recording errors in subsidiary books.",
+    "questions": [
+      {
+        "qNo": "Q1 (Critical Thinking)",
+        "marks": "4",
+        "q": "\"Trial Balance is only prima facie proof of arithmetical accuracy, not conclusive proof.\" Substantiate this statement with four supporting reasons.",
+        "hint": "List 4 types of errors that do not disturb the matching of totals.",
+        "spaceLines": 6,
+        "solution": "A matched Trial Balance only proves mathematical equality of debits and credits, but cannot guarantee accounting accuracy because several errors remain undetected:\n1. Error of Complete Omission: Total omission of both debit and credit aspects.\n2. Error of Principle: Recording capital items as revenue or vice versa.\n3. Compensating Errors: Mistakes on debit side offset by equal mistakes on credit side.\n4. Error of Original Entry: Incorrect amount recorded in the subsidiary book itself."
+      },
+      {
+        "qNo": "Q2 (Conceptual)",
+        "marks": "3",
+        "q": "Why does an Error of Original Entry (e.g., credit purchase of Rs. 5,400 entered in Purchases Book as Rs. 4,500) fail to create a Trial Balance difference?",
+        "hint": "Both Purchases A/c and Creditor A/c receive the identical wrong amount of Rs. 4,500.",
+        "spaceLines": 5,
+        "solution": "When Rs. 4,500 is recorded in the Purchases Book, Purchases A/c is debited with Rs. 4,500 and the supplier's account is credited with Rs. 4,500. Since equal debit and credit were posted, the Trial Balance totals agree."
+      },
+      {
+        "qNo": "Q3 (Application)",
+        "marks": "3",
+        "q": "Give two practical examples of Errors of Principle frequently checked by auditors during financial year-end reviews.",
+        "hint": "Think about overhaul of second-hand machinery or building construction material.",
+        "spaceLines": 5,
+        "solution": "1. Repairs and overhaul expenses incurred on a newly purchased second-hand lorry debited to Repairs Account instead of Lorry Account.\n2. Raw materials and direct labor used in constructing office premises debited to Purchases Account and Wages Account instead of Building Account."
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "topic": "Errors Disclosed by Trial Balance (One-Sided Disagreement)",
+    "summary": "Examines errors that directly cause disagreement in the Trial Balance: wrong casting, partial omission, posting on wrong side, and incorrect balancing of ledger accounts.",
+    "questions": [
+      {
+        "qNo": "Q1 (Trial Balance Discrepancy)",
+        "marks": "4",
+        "q": "Enumerate four common errors that immediately cause the Trial Balance debit and credit columns to disagree.",
+        "hint": "One-sided posting, overcast/undercast of books, omission of one account.",
+        "spaceLines": 6,
+        "solution": "1. Overcasting or Undercasting of Subsidiary Books (e.g., Purchases Day Book undercast by Rs. 1,000).\n2. Posting to the Wrong Side of an Account (e.g., debiting an amount that should have been credited).\n3. Partial Omission: Transaction posted to one account but omitted from the corresponding account.\n4. Error in Balancing a Ledger Account or carrying forward page totals incorrectly."
+      },
+      {
+        "qNo": "Q2 (Mathematical Effect)",
+        "marks": "3",
+        "q": "If a debit item of Rs. 1,500 is mistakenly posted to the credit side of an account, by what amount will the Trial Balance disagree?",
+        "hint": "Posting to the wrong side doubles the difference.",
+        "spaceLines": 5,
+        "solution": "The Trial Balance will disagree by double the amount, i.e., Rs. 3,000 (2 x Rs. 1,500). The credit side will exceed the debit side by Rs. 3,000 because the debit column is short by Rs. 1,500 and the credit column has an extra Rs. 1,500."
+      },
+      {
+        "qNo": "Q3 (Procedural Steps)",
+        "marks": "3",
+        "q": "What initial steps should an accountant take to trace out an error when the Trial Balance does not agree?",
+        "hint": "Recast totals, divide difference by 2 and by 9.",
+        "spaceLines": 5,
+        "solution": "1. Re-add both Trial Balance columns.\n2. Divide the difference by 2 to check if an item was posted to the wrong side.\n3. Divide the difference by 9 to check for transposition of figures (e.g., writing 54 instead of 45).\n4. Check ledger balances and verify carry-forward totals."
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "topic": "Rectification of Errors Before Preparation of Trial Balance",
+    "summary": "Techniques for correcting errors before the trial balance is prepared: one-sided errors corrected via direct explanatory ledger notes, two-sided errors via journal entries.",
+    "questions": [
+      {
+        "qNo": "Q1 (Pre-Trial Balance Rule)",
+        "marks": "4",
+        "q": "How are one-sided errors rectified BEFORE the Trial Balance is prepared? Can a Suspense Account be opened at this stage? Explain.",
+        "hint": "Corrected by writing an explanatory statement in the affected ledger account; no Suspense Account exists yet.",
+        "spaceLines": 6,
+        "solution": "1. Before preparing a Trial Balance, no Suspense Account is created because the disagreement in books has not yet been isolated into a balancing figure.\n2. One-sided errors are rectified directly by writing an explanatory statement on the appropriate side of the affected ledger account (e.g., 'To Under-casting of Purchases Book for May - Rs. 1,000').\n3. Two-sided errors are rectified through standard Journal Rectification entries."
+      },
+      {
+        "qNo": "Q2 (Practical Exercise)",
+        "marks": "3",
+        "q": "Show how the following error is rectified before Trial Balance:\n'Sales Book was undercast by Rs. 2,000.'",
+        "hint": "Credit side of Sales Account needs Rs. 2,000.",
+        "spaceLines": 5,
+        "solution": "On the Credit side of Sales Account in the Ledger, write:\n'By Undercasting of Sales Book for the month ... Rs. 2,000'."
+      },
+      {
+        "qNo": "Q3 (Practical Exercise)",
+        "marks": "3",
+        "q": "Show how the following error is rectified before Trial Balance:\n'Goods of Rs. 1,500 bought from Rohit were posted to his credit as Rs. 150.'",
+        "hint": "Rohit Account needs an additional credit of Rs. 1,350.",
+        "spaceLines": 5,
+        "solution": "Rohit's Account is short-credited by Rs. 1,350 (Rs. 1,500 - Rs. 150). Rectification:\nOn the Credit side of Rohit's Account, write:\n'By Error in posting lesser amount ... Rs. 1,350'."
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "topic": "Rectification of Two-Sided Errors (The 3-Step Analytical Golden Rule)",
+    "summary": "Mastering the 3-step rectification formula: (1) Correct Entry, (2) Wrong Entry Recorded, (3) Net Rectifying Journal Entry.",
+    "questions": [
+      {
+        "qNo": "Q1 (Methodology)",
+        "marks": "3",
+        "q": "State the standard 3-Step analytical process used to derive a foolproof rectifying journal entry for two-sided errors.",
+        "hint": "What should have been passed -> What was actually passed -> Net rectifying adjustment.",
+        "spaceLines": 5,
+        "solution": "Step 1: Write down the Correct Entry that ought to have been recorded.\nStep 2: Write down the Wrong Entry that was actually recorded in the books.\nStep 3: Cancel the wrong effect (reverse incorrect debits/credits) and establish the correct debit/credit to arrive at the Rectifying Journal Entry."
+      },
+      {
+        "qNo": "Q2 (Numerical Illustration)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Purchase of office furniture for Rs. 8,000 was debited to Purchases Account.'\nShow the 3-step analysis.",
+        "hint": "Debit Furniture, Credit Purchases.",
+        "spaceLines": 6,
+        "solution": "1. Correct Entry: Furniture A/c Dr. 8,000 / To Cash/Creditor 8,000\n2. Wrong Entry: Purchases A/c Dr. 8,000 / To Cash/Creditor 8,000\n3. Rectifying Entry:\n   Furniture A/c                   Dr.   8,000\n       To Purchases A/c                        8,000\n   (Being purchase of furniture wrongly debited to purchases account, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Numerical Illustration)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Cash Rs. 5,000 received from Suresh was credited to Ramesh Account.'",
+        "hint": "Debit Ramesh (canceling wrong credit), Credit Suresh.",
+        "spaceLines": 5,
+        "solution": "Ramesh A/c                        Dr.   5,000\n    To Suresh A/c                               5,000\n(Being cash received from Suresh wrongly credited to Ramesh account, now rectified)"
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "topic": "Two-Sided Errors: Wrong Amount in Subsidiary Book",
+    "summary": "Rectification when a transaction is recorded with an incorrect figure in a subsidiary book affecting both the personal and nominal accounts.",
+    "questions": [
+      {
+        "qNo": "Q1 (Numerical Application)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Goods of Rs. 6,300 sold on credit to Meena were entered in the Sales Book as Rs. 3,600.'",
+        "hint": "Under-recorded by Rs. 2,700 (6,300 - 3,600).",
+        "spaceLines": 6,
+        "solution": "Both Meena and Sales are recorded with Rs. 2,700 less than the true amount.\nRectifying Entry:\nMeena A/c                         Dr.   2,700\n    To Sales A/c                                2,700\n(Being credit sale of Rs. 6,300 under-recorded as Rs. 3,600 in Sales Book, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Numerical Application)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Credit purchase of goods from M/s Gupta Bros. for Rs. 4,200 was recorded in the Purchases Book as Rs. 2,400.'",
+        "hint": "Under-recorded by Rs. 1,800.",
+        "spaceLines": 5,
+        "solution": "Purchases A/c                     Dr.   1,800\n    To Gupta Bros. A/c                          1,800\n(Being credit purchase of Rs. 4,200 recorded as Rs. 2,400 in purchases book, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Excess Recording)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Credit sale of Rs. 1,200 to Anita was recorded in Sales Book as Rs. 2,100.'",
+        "hint": "Over-recorded by Rs. 900; reverse by Rs. 900.",
+        "spaceLines": 5,
+        "solution": "Sales A/c                         Dr.     900\n    To Anita A/c                                  900\n(Being credit sale of Rs. 1,200 overcast as Rs. 2,100 in Sales Book, excess reversed)"
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "topic": "Two-Sided Errors: Recording in the Wrong Subsidiary Book",
+    "summary": "Handling complex situations where transactions are recorded in the completely wrong book of prime entry (e.g., credit purchase entered in Sales Book).",
+    "questions": [
+      {
+        "qNo": "Q1 (Cross-Book Error)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Credit purchase of goods from Mohan amounting to Rs. 5,000 was entered in the Sales Book.'",
+        "hint": "Debit Purchases (correct), Debit Sales (cancel wrong credit), Credit Mohan by double.",
+        "spaceLines": 6,
+        "solution": "Rectifying Entry:\nPurchases A/c                     Dr.   5,000\nSales A/c                         Dr.   5,000\n    To Mohan A/c                               10,000\n(Being credit purchase wrongly entered in Sales Book, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Returns Book Error)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Goods of Rs. 1,800 returned by customer Priya were entered in the Purchases Return Book.'",
+        "hint": "Debit Sales Return, Debit Purchases Return, Credit Priya with double.",
+        "spaceLines": 5,
+        "solution": "Sales Return A/c                  Dr.   1,800\nPurchases Return A/c              Dr.   1,800\n    To Priya A/c                                3,600\n(Being goods returned by customer wrongly entered in Purchases Return Book, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Audit Analysis)",
+        "marks": "3",
+        "q": "Why does Mohan's account require a double credit of Rs. 10,000 in Question 1 above? Explain conceptually.",
+        "hint": "Cancel wrong debit of Rs. 5,000 + give correct credit of Rs. 5,000.",
+        "spaceLines": 5,
+        "solution": "Because entering in the Sales Book wrongly debited Mohan with Rs. 5,000 instead of crediting him. To cancel the incorrect Rs. 5,000 debit and then impart the legitimate Rs. 5,000 credit, his account must be credited by the sum: Rs. 5,000 + Rs. 5,000 = Rs. 10,000."
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "topic": "The Suspense Account: Concept, Purpose & Creation",
+    "summary": "Concept, accounting treatment, and temporary utility of Suspense Account when Trial Balance totals disagree.",
+    "questions": [
+      {
+        "qNo": "Q1 (Definition & Nature)",
+        "marks": "4",
+        "q": "What is a 'Suspense Account'? When and why is it opened? What type of account is it (Personal, Real, or Nominal)?",
+        "hint": "Temporary clearing account opened when trial balance does not agree to allow timely final accounts.",
+        "spaceLines": 6,
+        "solution": "1. A Suspense Account is a temporary holding account opened to tally an otherwise imbalanced Trial Balance by placing the difference on the shorter side.\n2. Purpose: It prevents delay in the preparation of annual Final Accounts while an audit investigation searches for the underlying clerical mistakes.\n3. Nature: It is an artificial temporary account possessing no independent nature; its character depends on whether it represents an unlocated asset (Dr. balance) or liability (Cr. balance)."
+      },
+      {
+        "qNo": "Q2 (Balance Sheet Treatment)",
+        "marks": "3",
+        "q": "Where does a Suspense Account appear in the Balance Sheet if some errors remain unrectified at the close of the financial year?",
+        "hint": "Debit balance -> Assets side; Credit balance -> Liabilities side.",
+        "spaceLines": 5,
+        "solution": "1. If Suspense Account has a DEBIT balance, it is shown on the ASSETS side of the Balance Sheet.\n2. If Suspense Account has a CREDIT balance, it is shown on the LIABILITIES side of the Balance Sheet."
+      },
+      {
+        "qNo": "Q3 (Closing Condition)",
+        "marks": "3",
+        "q": "When does a Suspense Account automatically stand closed?",
+        "hint": "When all one-sided errors causing trial balance mismatch are detected and rectified.",
+        "spaceLines": 5,
+        "solution": "When all the one-sided errors responsible for the initial Trial Balance disagreement are located and rectifying entries are passed, the debits and credits in the Suspense Account match and it automatically closes with a zero balance."
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "topic": "Rectification of Errors After Preparation of Trial Balance (Using Suspense Account)",
+    "summary": "Passing journal entries for one-sided errors using Suspense Account after the Trial Balance has been prepared.",
+    "questions": [
+      {
+        "qNo": "Q1 (Casting Error)",
+        "marks": "3",
+        "q": "Pass rectifying entry after Trial Balance: 'Purchases Book was undercast by Rs. 3,000.'",
+        "hint": "Purchases has Dr. shortage; balance with Suspense.",
+        "spaceLines": 5,
+        "solution": "Purchases A/c                     Dr.   3,000\n    To Suspense A/c                             3,000\n(Being undercasting of Purchases Book rectified through Suspense Account)"
+      },
+      {
+        "qNo": "Q2 (Overcasting Error)",
+        "marks": "3",
+        "q": "Pass rectifying entry after Trial Balance: 'Sales Book was overcast by Rs. 2,500.'",
+        "hint": "Sales has excess Cr; debit Sales to reduce, credit Suspense.",
+        "spaceLines": 5,
+        "solution": "Sales A/c                         Dr.   2,500\n    To Suspense A/c                             2,500\n(Being overcasting of Sales Book rectified through Suspense Account)"
+      },
+      {
+        "qNo": "Q3 (Posting to Wrong Side)",
+        "marks": "4",
+        "q": "Pass rectifying entry after Trial Balance: 'Discount received of Rs. 400 from a creditor was posted to the debit of Discount Account.'",
+        "hint": "Credit Discount by double (Rs. 800), Debit Suspense.",
+        "spaceLines": 6,
+        "solution": "Suspense A/c                      Dr.     800\n    To Discount Received A/c                      800\n(Being discount received wrongly debited to discount account, now rectified with double amount via Suspense Account)"
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "topic": "One-Sided Errors: Ledger Posting & Balancing Flaws",
+    "summary": "Correcting omissions in ledger posting and balancing mistakes using Suspense Account.",
+    "questions": [
+      {
+        "qNo": "Q1 (Omission in Posting)",
+        "marks": "3",
+        "q": "Pass rectifying entry after Trial Balance: 'Salary paid Rs. 15,000 recorded in Cash Book was omitted to be posted to Salary Account.'",
+        "hint": "Cash is fine; Salary A/c needs debit; credit Suspense.",
+        "spaceLines": 5,
+        "solution": "Salary A/c                        Dr.  15,000\n    To Suspense A/c                            15,000\n(Being salary payment omitted to be posted to Salary Account, now rectified via Suspense Account)"
+      },
+      {
+        "qNo": "Q2 (Wrong Posting to Customer Account)",
+        "marks": "4",
+        "q": "Pass rectifying entry after Trial Balance: 'Credit sale of Rs. 7,400 to Ritu was correctly entered in Sales Book but posted to her ledger as Rs. 4,700.'",
+        "hint": "Ritu posted with short debit of Rs. 2,700 (7,400 - 4,700).",
+        "spaceLines": 6,
+        "solution": "Ritu A/c                          Dr.   2,700\n    To Suspense A/c                             2,700\n(Being short posting of Rs. 2,700 to Ritu's debit rectified through Suspense Account)"
+      },
+      {
+        "qNo": "Q3 (Excess Posting)",
+        "marks": "3",
+        "q": "Pass rectifying entry after Trial Balance: 'Rent paid Rs. 2,000 was posted to Rent Account as Rs. 20,000.'",
+        "hint": "Rent excess debited by Rs. 18,000; credit Rent, debit Suspense.",
+        "spaceLines": 5,
+        "solution": "Suspense A/c                      Dr.  18,000\n    To Rent A/c                                18,000\n(Being excess posting of Rs. 18,000 to Rent Account rectified through Suspense Account)"
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "topic": "Comprehensive Suspense Account Preparation",
+    "summary": "Posting rectifying entries into the Ledger Suspense Account and balancing the ledger.",
+    "questions": [
+      {
+        "qNo": "Q1 (Ledger Formatting)",
+        "marks": "4",
+        "q": "Explain how individual rectifying entries are posted to the 'Suspense Account' T-account format and how the opening difference is verified.",
+        "hint": "Balance b/d on Dr or Cr side depending on initial trial balance shortfall.",
+        "spaceLines": 6,
+        "solution": "1. Start by writing the initial trial balance difference as 'To Difference in Trial Balance' (if Dr. was short) or 'By Difference in Trial Balance' (if Cr. was short).\n2. Post each rectifying journal entry containing 'Suspense A/c' to its respective debit or credit side.\n3. If all errors are discovered and rectified, total debits will equal total credits, proving full accuracy."
+      },
+      {
+        "qNo": "Q2 (Practical Case)",
+        "marks": "3",
+        "q": "Trial Balance showed excess debit of Rs. 1,200. On which side of Suspense Account will this opening balance be written?",
+        "hint": "Credit side was short, so Suspense starts with a credit balance.",
+        "spaceLines": 5,
+        "solution": "Since the debit side exceeded the credit side, the credit side was short. Therefore, the Suspense Account is credited:\n'By Difference in Trial Balance ... Rs. 1,200'."
+      },
+      {
+        "qNo": "Q3 (Residual Balance)",
+        "marks": "3",
+        "q": "What does a residual debit balance in Suspense Account after rectification indicate at the time of preparing Final Accounts?",
+        "hint": "Some one-sided error remains undiscovered; carried forward to Balance Sheet.",
+        "spaceLines": 5,
+        "solution": "It indicates that some one-sided error(s) totaling that residual amount remain undetected despite auditing efforts. The balance is carried forward to the Balance Sheet asset side until located in the next accounting period."
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "topic": "Rectification of Errors in the Next Accounting Period (Prior Period Adjustments)",
+    "summary": "Concepts of rectifying errors discovered in the subsequent financial year using Profit & Loss Adjustment Account to protect current year profitability.",
+    "questions": [
+      {
+        "qNo": "Q1 (Core Rationale)",
+        "marks": "4",
+        "q": "Why can Nominal Accounts (Expenses and Incomes) NOT be directly debited or credited when rectifying errors in the next accounting year? Which account replaces them?",
+        "hint": "Nominal accounts were already closed to previous year P&L; replaced by Profit & Loss Adjustment Account.",
+        "spaceLines": 6,
+        "solution": "1. Nominal accounts of the previous year have already been closed and transferred to the Profit & Loss Account and Capital at the end of that year.\n2. Debiting or crediting previous year nominal accounts directly in the current year would distort current year operating profits.\n3. Therefore, all nominal accounts are routed through a dedicated 'Profit & Loss Adjustment Account' (or Prior Period Adjustment A/c)."
+      },
+      {
+        "qNo": "Q2 (Next Year Rectification)",
+        "marks": "3",
+        "q": "Pass rectifying entry in next year: 'Purchase of goods of Rs. 4,000 from Shyam was completely omitted to be recorded in the previous year.'",
+        "hint": "Replace Purchases with P&L Adjustment Account.",
+        "spaceLines": 5,
+        "solution": "P&L Adjustment A/c                Dr.   4,000\n    To Shyam A/c                                4,000\n(Being omission of purchases in previous year rectified in next year through P&L Adjustment Account)"
+      },
+      {
+        "qNo": "Q3 (Transfer to Capital)",
+        "marks": "3",
+        "q": "To which permanent account is the final net balance of Profit & Loss Adjustment Account transferred at the end of the year?",
+        "hint": "Transferred to Proprietor's Capital Account.",
+        "spaceLines": 5,
+        "solution": "The net profit or loss emerging in the Profit & Loss Adjustment Account is transferred directly to the Proprietor's Capital Account (or Partners' Capital Accounts in profit-sharing ratio)."
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "topic": "Effect of Errors on Net Profit (Profit Adjustment Statements)",
+    "summary": "Analytical evaluation of how various errors overstate or understate Net Profit, Gross Profit, and Working Capital.",
+    "questions": [
+      {
+        "qNo": "Q1 (Impact Analysis)",
+        "marks": "4",
+        "q": "State whether each of the following errors increases, decreases, or has no effect on Net Profit:\n(a) Purchases Book was overcast by Rs. 5,000.\n(b) Closing stock was undervalued by Rs. 3,000.\n(c) Furniture purchase of Rs. 10,000 debited to Purchases A/c.",
+        "hint": "Overcast purchase increases expenses (reduces profit); undervalued closing stock reduces profit; furniture debited to purchases overstates expenses (reduces profit).",
+        "spaceLines": 6,
+        "solution": "(a) Decreases Net Profit (excess purchase expense decreases gross and net profit).\n(b) Decreases Net Profit (closing stock on credit side of trading account was less, lowering profit).\n(c) Decreases Net Profit (capital expenditure treated as revenue purchase overstates expenses)."
+      },
+      {
+        "qNo": "Q2 (Formula for Corrected Profit)",
+        "marks": "3",
+        "q": "Draft the standard tabular statement format used to calculate Corrected Net Profit starting from the reported Draft Net Profit.",
+        "hint": "Draft Profit + Items increasing profit - Items reducing profit = True Net Profit.",
+        "spaceLines": 5,
+        "solution": "Format of Statement of Corrected Net Profit:\n1. Draft Net Profit as per P&L Account\n2. ADD: Expenses overcharged, Incomes under-recorded, Closing stock undervalued.\n3. LESS: Expenses omitted, Incomes over-recorded, Closing stock overvalued.\n= True Corrected Net Profit."
+      },
+      {
+        "qNo": "Q3 (Numerical Case)",
+        "marks": "3",
+        "q": "Draft Profit reported was Rs. 85,000. It was found that credit sales of Rs. 5,000 were omitted and purchases were overcast by Rs. 2,000. Compute True Profit.",
+        "hint": "Add omitted sales (+5,000) and add overcast purchases (+2,000).",
+        "spaceLines": 5,
+        "solution": "True Net Profit = Rs. 85,000 + Rs. 5,000 (Omitted Sales) + Rs. 2,000 (Overcast Purchases) = Rs. 92,000."
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "topic": "TS Grewal Practical Problem 1 to 5: Two-Sided Error Mastery",
+    "summary": "Core textbook numerical problems from TS Grewal 2026 Edition covering rectification before trial balance.",
+    "questions": [
+      {
+        "qNo": "Q1 (Practical Problem)",
+        "marks": "4",
+        "q": "Pass rectifying entries in the books of a trader:\n(i) Rs. 5,000 paid for machinery installation was debited to Wages Account.\n(ii) Credit sale of Rs. 2,600 to Vinod was recorded in Purchases Day Book.",
+        "hint": "(i) Debit Machinery, Credit Wages; (ii) Debit Vinod 2,600 + 2,600, Credit Sales 2,600, Credit Purchases 2,600.",
+        "spaceLines": 6,
+        "solution": "(i) Machinery A/c                 Dr.   5,000\n        To Wages A/c                            5,000\n    (Installation wages capitalized to Machinery A/c)\n(ii) Vinod A/c                    Dr.   5,200\n        To Sales A/c                            2,600\n        To Purchases A/c                        2,600\n    (Credit sale wrongly recorded in Purchases Book, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Practical Problem)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Withdrawal of goods worth Rs. 1,500 by the proprietor for personal use was not recorded in the books.'",
+        "hint": "Debit Drawings, Credit Purchases.",
+        "spaceLines": 5,
+        "solution": "Drawings A/c                      Dr.   1,500\n    To Purchases A/c                            1,500\n(Being goods withdrawn by proprietor for personal use recorded, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Practical Problem)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Sale of old office typewriter for Rs. 1,000 was credited to Sales Account.'",
+        "hint": "Debit Sales, Credit Typewriter/Office Equipment.",
+        "spaceLines": 5,
+        "solution": "Sales A/c                         Dr.   1,000\n    To Typewriter/Office Equip. A/c             1,000\n(Being sale of old typewriter wrongly credited to Sales Account, now rectified)"
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "topic": "TS Grewal Practical Problem 6 to 10: One-Sided Error & Suspense Mastery",
+    "summary": "Intermediate textbook numericals requiring detection of one-sided errors and preparation of Suspense Account.",
+    "questions": [
+      {
+        "qNo": "Q1 (Practical Problem)",
+        "marks": "4",
+        "q": "Pass rectifying entries after trial balance:\n(i) Total of Returns Outward Book was short-cast by Rs. 800.\n(ii) Rs. 2,800 received from customer Karan was posted to his account as Rs. 8,200.",
+        "hint": "(i) Credit Returns Outward via Suspense; (ii) Debit Karan Rs. 5,400 via Suspense.",
+        "spaceLines": 6,
+        "solution": "(i) Suspense A/c                  Dr.     800\n        To Returns Outward A/c                    800\n    (Undercasting of Returns Outward Book rectified via Suspense A/c)\n(ii) Karan A/c                    Dr.   5,400\n        To Suspense A/c                         5,400\n    (Excess credit of Rs. 5,400 [8,200 - 2,800] in Karan's account rectified)"
+      },
+      {
+        "qNo": "Q2 (Practical Problem)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Discount allowed of Rs. 250 to a debtor was posted to the credit of Discount Allowed Account.'",
+        "hint": "Double amount debit to Discount Allowed via Suspense.",
+        "spaceLines": 5,
+        "solution": "Discount Allowed A/c              Dr.     500\n    To Suspense A/c                               500\n(Being discount allowed wrongly credited, rectified with double amount via Suspense A/c)"
+      },
+      {
+        "qNo": "Q3 (Practical Problem)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Bills Receivable of Rs. 3,000 received from Amar was entered in Bills Payable Book.'",
+        "hint": "Debit BR 3,000, Debit BP 3,000, Credit Amar 6,000.",
+        "spaceLines": 5,
+        "solution": "Bills Receivable A/c              Dr.   3,000\nBills Payable A/c                 Dr.   3,000\n    To Amar A/c                                 6,000\n(Being bill receivable wrongly entered in Bills Payable Book, now rectified)"
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "topic": "TS Grewal Practical Problem 11 to 15: Compound Rectification",
+    "summary": "Advanced problems involving errors affecting multiple ledger accounts and mixed suspense postings.",
+    "questions": [
+      {
+        "qNo": "Q1 (Complex Rectification)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'A cheque of Rs. 7,500 received from Gopal was dishonoured and debited to Allowances Account.'",
+        "hint": "Dishonour of cheque: Debit Gopal (debtor again), Credit Allowances.",
+        "spaceLines": 6,
+        "solution": "Gopal A/c                         Dr.   7,500\n    To Allowances A/c                           7,500\n(Being dishonour of cheque wrongly debited to Allowances Account, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Compound Error)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Cash sales of Rs. 4,500 were posted to the credit of Commission Account.'",
+        "hint": "Debit Commission, Credit Sales.",
+        "spaceLines": 5,
+        "solution": "Commission A/c                    Dr.   4,500\n    To Sales A/c                                4,500\n(Being cash sales wrongly credited to Commission Account, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Ledger Omission)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Rent of proprietor's residence Rs. 6,000 paid by business cheque was debited to Rent Account.'",
+        "hint": "Personal rent is drawings. Debit Drawings, Credit Rent.",
+        "spaceLines": 5,
+        "solution": "Drawings A/c                      Dr.   6,000\n    To Rent A/c                                 6,000\n(Being personal rent paid debited to business rent account, now corrected)"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "topic": "TS Grewal Comprehensive Case: Trial Balance Difference Resolution",
+    "summary": "End-to-end tracing and elimination of Suspense Account balance through systematic ledger posting.",
+    "questions": [
+      {
+        "qNo": "Q1 (Comprehensive Trial Balance)",
+        "marks": "4",
+        "q": "An accountant found that the Trial Balance differed by Rs. 2,040 (excess credit). After opening Suspense Account, five errors were found. Explain how the opening balance of Rs. 2,040 is resolved.",
+        "hint": "Difference placed on Dr. side; all subsequent rectifications sum to zero.",
+        "spaceLines": 6,
+        "solution": "1. Write 'To Difference in Trial Balance ... Rs. 2,040' on the Debit side of Suspense Account.\n2. As rectifying entries are passed, items with 'To Suspense A/c' are credited and items with 'Suspense A/c Dr.' are debited.\n3. The net credit from rectifications will total Rs. 2,040, eliminating the opening debit and cleanly closing the account."
+      },
+      {
+        "qNo": "Q2 (Application)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Credit purchase of Rs. 2,000 from Harish was posted to his account as Rs. 200.'",
+        "hint": "Short credit of Rs. 1,800. Debit Suspense, Credit Harish.",
+        "spaceLines": 5,
+        "solution": "Suspense A/c                      Dr.   1,800\n    To Harish A/c                               1,800\n(Being short credit of Rs. 1,800 to Harish rectified via Suspense Account)"
+      },
+      {
+        "qNo": "Q3 (Audit Significance)",
+        "marks": "3",
+        "q": "Why does management require all Suspense balances to be liquidated prior to the statutory audit signing?",
+        "hint": "Suspense is unverified; could conceal fraud, embezzlement, or major tax leakage.",
+        "spaceLines": 5,
+        "solution": "A lingering Suspense Account indicates unverified, uncontrolled transactions that could mask fraud, cash embezzlement, inventory pilferage, or significant financial misstatement, rendering financial statements untrustworthy."
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "topic": "Advanced Numerical Illustrations: Depreciation & Asset Disposal Errors",
+    "summary": "Rectification entries involving asset sales, wrong depreciation calculations, and asset capitalization errors.",
+    "questions": [
+      {
+        "qNo": "Q1 (Asset Disposal)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Old plant sold for Rs. 12,000 (book value Rs. 10,000) was credited to Sales Account for Rs. 12,000.'",
+        "hint": "Debit Sales 12,000; Credit Plant 10,000; Credit Profit on Sale of Plant 2,000.",
+        "spaceLines": 6,
+        "solution": "Sales A/c                         Dr.  12,000\n    To Plant A/c                               10,000\n    To Profit on Sale of Plant A/c              2,000\n(Being sale of plant wrongly credited to Sales Account, now corrected with recognition of profit on sale)"
+      },
+      {
+        "qNo": "Q2 (Depreciation Error)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Depreciation of Rs. 4,500 on machinery was not posted to Depreciation Account.'",
+        "hint": "Debit Depreciation, Credit Suspense.",
+        "spaceLines": 5,
+        "solution": "Depreciation A/c                  Dr.   4,500\n    To Suspense A/c                             4,500\n(Being depreciation omitted from being posted to Depreciation Account, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Capital Expenditure)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Construction of extension of building costing Rs. 25,000 was debited to Repairs Account.'",
+        "hint": "Debit Building, Credit Repairs.",
+        "spaceLines": 5,
+        "solution": "Building A/c                      Dr.  25,000\n    To Repairs A/c                             25,000\n(Being capital expenditure on building extension wrongly debited to repairs, now capitalized)"
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "topic": "Advanced Numerical Illustrations: Bank Reconciliation Discrepancies",
+    "summary": "Rectifying accounting errors that originate between Cash Book bank column entries and Bank Pass Book records.",
+    "questions": [
+      {
+        "qNo": "Q1 (Bank Charge Omission)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Bank charges of Rs. 350 debited by the bank were omitted to be entered in the Cash Book.'",
+        "hint": "Debit Bank Charges, Credit Bank.",
+        "spaceLines": 5,
+        "solution": "Bank Charges A/c                  Dr.     350\n    To Bank A/c                                   350\n(Being bank charges not recorded in Cash Book, now recorded)"
+      },
+      {
+        "qNo": "Q2 (Customer Direct Deposit)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'A customer directly deposited Rs. 8,000 into our bank account, but it was credited to Sales Account instead of Customer Account.'",
+        "hint": "Debit Sales, Credit Customer.",
+        "spaceLines": 6,
+        "solution": "Sales A/c                         Dr.   8,000\n    To Customer (Debtor) A/c                    8,000\n(Being direct deposit by customer wrongly credited to Sales Account, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Dishonoured Cheque)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'A cheque of Rs. 5,000 from debtor Rajat was discounted with bank. On dishonour, bank debited our account, but no entry was made in our books.'",
+        "hint": "Debit Rajat, Credit Bank.",
+        "spaceLines": 5,
+        "solution": "Rajat A/c                         Dr.   5,000\n    To Bank A/c                                 5,000\n(Being dishonour of discounted cheque recorded to reinstate debtor's balance)"
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "topic": "TS Grewal Mastery: Bills of Exchange Rectifications",
+    "summary": "Correcting errors related to bills discounted, dishonoured, renewed, and retired under rebate.",
+    "questions": [
+      {
+        "qNo": "Q1 (Bill Renewal Error)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'On renewal of a bill of Rs. 10,000 with interest of Rs. 500, the interest was debited to Interest Account instead of crediting it.'",
+        "hint": "Interest is income for drawer; credit Interest with double (Rs. 1,000) via Suspense.",
+        "spaceLines": 6,
+        "solution": "Suspense A/c                      Dr.   1,000\n    To Interest (Income) A/c                    1,000\n(Being interest income wrongly debited to Interest Account, now rectified with double amount)"
+      },
+      {
+        "qNo": "Q2 (Bill Endorsement)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'A bill receivable of Rs. 4,000 endorsed to creditor Vikas was dishonoured and debited to Purchases Account.'",
+        "hint": "Debit Customer (Drawer), Credit Vikas (Creditor). Cancel wrong Purchases debit.",
+        "spaceLines": 5,
+        "solution": "Debtor A/c                        Dr.   4,000\n    To Purchases A/c                            4,000\n(Being dishonour of endorsed bill wrongly debited to Purchases Account, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Rebate on Retirement)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Rebate of Rs. 200 received on retiring our acceptance before maturity was credited to Discount Allowed Account.'",
+        "hint": "Debit Discount Allowed 200, Credit Rebate on Bills 200.",
+        "spaceLines": 5,
+        "solution": "Discount Allowed A/c              Dr.     200\n    To Rebate on Bills Payable A/c                200\n(Being rebate received wrongly credited to Discount Allowed, now corrected)"
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "topic": "Rectification Entries Affecting Personal vs Impersonal Accounts",
+    "summary": "Analytical focus on errors where transactions are posted to the wrong person, wrong expense, or wrong supplier.",
+    "questions": [
+      {
+        "qNo": "Q1 (Wrong Person Posted)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Cash payment of Rs. 3,200 to supplier Naresh was debited to Mahesh Account.'",
+        "hint": "Debit Naresh, Credit Mahesh.",
+        "spaceLines": 5,
+        "solution": "Naresh A/c                        Dr.   3,200\n    To Mahesh A/c                               3,200\n(Being payment to Naresh wrongly debited to Mahesh, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Wrong Expense Head)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Printing of office stationary Rs. 1,400 was debited to Postage and Courier Account.'",
+        "hint": "Debit Printing & Stationery, Credit Postage.",
+        "spaceLines": 5,
+        "solution": "Printing & Stationery A/c         Dr.   1,400\n    To Postage & Courier A/c                    1,400\n(Being printing expenses wrongly debited to postage, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Creditor/Debtor Confusion)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Goods returned to supplier Tarun Rs. 2,000 were credited to Tarun Account.'",
+        "hint": "Debit Tarun by double (Rs. 4,000) via Suspense.",
+        "spaceLines": 6,
+        "solution": "Tarun A/c                         Dr.   4,000\n    To Suspense A/c                             4,000\n(Being purchase returns wrongly credited to Tarun's account, now rectified with double debit via Suspense Account)"
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "topic": "TS Grewal Practical Problems: High-Difficulty Exam Questions",
+    "summary": "Multi-transaction examination questions testing compound journal entries, suspense account, and post-trial balance corrections.",
+    "questions": [
+      {
+        "qNo": "Q1 (Comprehensive Exam Question)",
+        "marks": "4",
+        "q": "Pass rectifying entries:\n(a) Purchases Day Book was carried forward to next page as Rs. 12,850 instead of Rs. 12,580.\n(b) Total of Sales Returns Book Rs. 1,500 was posted to Sales Account.",
+        "hint": "(a) Overcast by Rs. 270; (b) Sales Return needs debit 1,500; Sales needs credit 1,500.",
+        "spaceLines": 6,
+        "solution": "(a) Suspense A/c                  Dr.     270\n        To Purchases A/c                          270\n    (Over-carry-forward of purchases day book by Rs. 270 rectified)\n(b) Sales Return A/c              Dr.   1,500\n    Sales A/c                     Dr.   1,500\n        To Suspense A/c                         3,000\n    (Sales return total wrongly posted to debit of sales account, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Exam Problem)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'A credit sale of Rs. 4,000 to Deepa was recorded in Purchases Book as Rs. 400.'",
+        "hint": "Debit Deepa 4,400; Credit Sales 4,000; Credit Purchases 400.",
+        "spaceLines": 5,
+        "solution": "Deepa A/c                         Dr.   4,400\n    To Sales A/c                                4,000\n    To Purchases A/c                              400\n(Being credit sale of Rs. 4,000 wrongly recorded in Purchases Book as Rs. 400, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Exam Problem)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'An amount of Rs. 2,000 withdrawn by the owner was debited to Trade Expenses Account.'",
+        "hint": "Debit Drawings, Credit Trade Expenses.",
+        "spaceLines": 5,
+        "solution": "Drawings A/c                      Dr.   2,000\n    To Trade Expenses A/c                       2,000\n(Being owner's personal withdrawal wrongly debited to trade expenses, now rectified)"
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "topic": "TS Grewal Practical Problems: Rectification in Next Year (P&L Adjustment)",
+    "summary": "Mastering the replacement of nominal accounts with Profit & Loss Adjustment Account when books are closed.",
+    "questions": [
+      {
+        "qNo": "Q1 (P&L Adjustment Numerical)",
+        "marks": "4",
+        "q": "Books for 2024-25 were closed. In 2025-26, the following errors were discovered. Pass rectifying entries:\n(a) Purchases Book was overcast by Rs. 6,000.\n(b) Sale of old furniture of Rs. 3,000 was credited to Sales Account.",
+        "hint": "Replace Purchases and Sales with P&L Adjustment A/c.",
+        "spaceLines": 6,
+        "solution": "(a) Suspense A/c                  Dr.   6,000\n        To P&L Adjustment A/c                   6,000\n    (Purchases overcast of prior year rectified via P&L Adjustment A/c)\n(b) P&L Adjustment A/c            Dr.   3,000\n        To Furniture A/c                        3,000\n    (Sale of furniture wrongly credited to sales in prior year, now corrected)"
+      },
+      {
+        "qNo": "Q2 (P&L Adjustment Numerical)",
+        "marks": "3",
+        "q": "Pass rectifying entry in next year: 'Wages of Rs. 2,500 paid for installing new machinery were debited to Wages Account in the previous year.'",
+        "hint": "Debit Machinery, Credit P&L Adjustment.",
+        "spaceLines": 5,
+        "solution": "Machinery A/c                     Dr.   2,500\n    To P&L Adjustment A/c                       2,500\n(Being installation wages wrongly debited to wages in previous year, now capitalized)"
+      },
+      {
+        "qNo": "Q3 (Closing Entry)",
+        "marks": "3",
+        "q": "Net balance of P&L Adjustment Account after the above rectifications is a credit of Rs. 5,500. Pass the final closing entry.",
+        "hint": "Credit balance is transferred to Capital.",
+        "spaceLines": 5,
+        "solution": "P&L Adjustment A/c                Dr.   5,500\n    To Capital A/c                              5,500\n(Being net prior period profit adjustment transferred to Proprietor's Capital Account)"
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "topic": "Theoretical Review: Classification & Impact on Financial Statements",
+    "summary": "Comprehensive conceptual check on the distortion of Gross Profit, Operating Profit, and Balance Sheet values caused by undetected errors.",
+    "questions": [
+      {
+        "qNo": "Q1 (Financial Ratio Impact)",
+        "marks": "4",
+        "q": "Explain how treating purchase of office computer (Rs. 40,000) as revenue purchases impacts:\n(a) Current Ratio,\n(b) Net Profit Ratio,\n(c) Return on Capital Employed (ROCE).",
+        "hint": "Reduces profit, understates fixed assets, current assets unchanged, capital reduced.",
+        "spaceLines": 6,
+        "solution": "(a) Current Ratio: Unaffected directly (cash/bank decreased equally in both treatments).\n(b) Net Profit Ratio: Significantly understated because net profit is reduced by Rs. 40,000.\n(c) Return on Capital Employed (ROCE): Distorted due to understating both operating profit (numerator) and capital employed (denominator)."
+      },
+      {
+        "qNo": "Q2 (Auditor Responsibility)",
+        "marks": "3",
+        "q": "What is the auditor's statutory duty when substantial unrectified Suspense Account balances are presented in draft balance sheets?",
+        "hint": "Must qualify audit report if material.",
+        "spaceLines": 5,
+        "solution": "The auditor must investigate the causes, evaluate materiality, and if management fails to locate the errors, qualify the audit report or issue an adverse opinion stating that accounts do not present a 'True and Fair View'."
+      },
+      {
+        "qNo": "Q3 (Internal Controls)",
+        "marks": "3",
+        "q": "Suggest three internal control measures that companies implement to minimize bookkeeping errors.",
+        "hint": "Dual authorization, monthly bank reconciliations, regular trial balance extraction.",
+        "spaceLines": 5,
+        "solution": "1. Division of duties (maker-checker system for journal vouchers).\n2. Mandatory monthly Bank Reconciliation Statements and supplier statement reconciliations.\n3. Automatic ERP validation preventing unbalanced journal entries from being posted."
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "topic": "CBSE Board Pattern: Assertion & Reason Questions on Errors",
+    "summary": "Contemporary CBSE board exam competency questions testing conceptual understanding of rectification rules.",
+    "questions": [
+      {
+        "qNo": "Q1 (Assertion-Reason)",
+        "marks": "3",
+        "q": "Assertion (A): Error of Principle does not affect the agreement of the Trial Balance.\nReason (R): In an Error of Principle, an equal amount of debit and credit is recorded, but in the wrong category of account.\nEvaluate A and R.",
+        "hint": "Both A and R are true, and R is the correct explanation.",
+        "spaceLines": 5,
+        "solution": "Both Assertion (A) and Reason (R) are TRUE, and Reason (R) is the CORRECT EXPLANATION of Assertion (A). Since the debit amount equals the credit amount, the Trial Balance totals match despite the conceptual violation."
+      },
+      {
+        "qNo": "Q2 (Assertion-Reason)",
+        "marks": "3",
+        "q": "Assertion (A): Suspense Account is opened before preparing the Trial Balance.\nReason (R): One-sided errors can only be rectified through Suspense Account.\nEvaluate A and R.",
+        "hint": "Both A and R are false; Suspense is opened only after trial balance mismatch.",
+        "spaceLines": 5,
+        "solution": "Both Assertion (A) and Reason (R) are FALSE. Suspense Account is opened only AFTER the Trial Balance is prepared and disagrees. Before Trial Balance, one-sided errors are rectified directly via explanatory ledger notes without Suspense Account."
+      },
+      {
+        "qNo": "Q3 (Assertion-Reason)",
+        "marks": "4",
+        "q": "Assertion (A): When errors are rectified in the next accounting year, Nominal accounts are replaced by Profit & Loss Adjustment Account.\nReason (R): Nominal accounts of previous years are closed to Capital.\nEvaluate A and R.",
+        "hint": "Both A and R are true, and R explains why nominal accounts cannot be reopened.",
+        "spaceLines": 6,
+        "solution": "Both Assertion (A) and Reason (R) are TRUE, and Reason (R) correctly explains Assertion (A). Nominal accounts belong to a specific accounting period and are closed into Capital via Trading/P&L. Directly altering them next year would distort current operating performance."
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "topic": "CBSE Board Pattern: Multiple Choice Questions (MCQs)",
+    "summary": "Rapid-fire objective review of error definitions, suspense treatment, and journal rules.",
+    "questions": [
+      {
+        "qNo": "Q1 (MCQ)",
+        "marks": "3",
+        "q": "Which of the following errors will cause disagreement in the Trial Balance?\n(a) Complete omission of a transaction\n(b) Error of Principle\n(c) Purchases Book undercast by Rs. 1,000\n(d) Compensating errors\nExplain your choice.",
+        "hint": "Casting errors are one-sided errors.",
+        "spaceLines": 5,
+        "solution": "Correct Option: (c) Purchases Book undercast by Rs. 1,000.\nExplanation: Undercasting of a subsidiary book affects only the Purchases Account debit total, leaving creditors unaffected, which directly causes the Trial Balance to disagree."
+      },
+      {
+        "qNo": "Q2 (MCQ)",
+        "marks": "3",
+        "q": "Wages paid for erecting machine debited to Wages A/c is an example of:\n(a) Error of Omission\n(b) Error of Principle\n(c) Error of Commission\n(d) Compensating Error\nExplain.",
+        "hint": "Capital expenditure wrongly treated as revenue.",
+        "spaceLines": 5,
+        "solution": "Correct Option: (b) Error of Principle.\nExplanation: Installation wages are capital expenditure that should be added to the historical cost of the asset (Machinery Account), not debited to revenue Wages Account."
+      },
+      {
+        "qNo": "Q3 (MCQ)",
+        "marks": "4",
+        "q": "Sales to Rohit of Rs. 5,000 posted to his account as Rs. 500. Suspense Account will be credited by:\n(a) Rs. 5,000\n(b) Rs. 500\n(c) Rs. 4,500\n(d) Rs. 5,500\nShow calculation.",
+        "hint": "Rohit was debited with 4,500 less; rectifying entry debits Rohit 4,500 and credits Suspense 4,500.",
+        "spaceLines": 6,
+        "solution": "Correct Option: (c) Rs. 4,500.\nCalculation:\nTrue debit needed = Rs. 5,000\nActual debit posted = Rs. 500\nShortfall in debit = Rs. 4,500\nRectifying Entry: Rohit A/c Dr. 4,500 / To Suspense A/c 4,500."
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "topic": "CBSE Board Pattern: Fill in the Blanks & True/False Analysis",
+    "summary": "Concept reinforcement through fill-in-the-blanks and objective True/False analysis with reasoning.",
+    "questions": [
+      {
+        "qNo": "Q1 (Fill in the Blanks)",
+        "marks": "3",
+        "q": "Fill in the appropriate accounting terms:\n(a) Errors which do not affect the trial balance are known as ________ errors.\n(b) A ________ account is opened to tally the trial balance temporarily.\n(c) Undercasting of sales book means sales account is short ________.",
+        "hint": "(a) Two-sided; (b) Suspense; (c) credited.",
+        "spaceLines": 5,
+        "solution": "(a) Two-sided\n(b) Suspense\n(c) credited"
+      },
+      {
+        "qNo": "Q2 (True or False with Reason)",
+        "marks": "4",
+        "q": "State True or False with brief reason:\n(a) Agreement of trial balance is absolute proof of books accuracy.\n(b) Error of principle affects trial balance totals.",
+        "hint": "Both are false; explain why.",
+        "spaceLines": 6,
+        "solution": "(a) FALSE: Trial balance is only proof of arithmetical accuracy; errors of omission, principle, and compensating errors can exist undetected.\n(b) FALSE: Error of principle records equal debits and credits in wrong categories, keeping trial balance totals mathematically balanced."
+      },
+      {
+        "qNo": "Q3 (True or False with Reason)",
+        "marks": "3",
+        "q": "State True or False with brief reason:\n'If goods worth Rs. 500 are taken by the proprietor, Purchases Account should be credited.'",
+        "hint": "True; purchases are reduced at cost price.",
+        "spaceLines": 5,
+        "solution": "TRUE: Goods withdrawn for personal use reduce inventory available for sale at cost price, hence Purchases Account is credited and Drawings Account is debited."
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "topic": "Real-World Accounting Case Study: Forensic Auditing Challenge",
+    "summary": "Practical real-world corporate case study evaluating how undetected errors in books of original entry lead to material misstatements.",
+    "questions": [
+      {
+        "qNo": "Q1 (Case Background)",
+        "marks": "4",
+        "q": "Apex Enterprises reported net profit of Rs. 15,00,000. An internal forensic audit discovered:\n1. Rs. 2,00,000 paid for factory roof replacement was charged to Repairs.\n2. Goods destroyed by fire Rs. 50,000 (insurance claimed Rs. 40,000) not recorded.\nCompute the corrected net profit.",
+        "hint": "Roof capitalized (+2,00,000); Net fire loss is 10,000 (-10,000).",
+        "spaceLines": 6,
+        "solution": "1. Adding back capital expenditure wrongly expensed: +Rs. 2,00,000\n2. Deducting uninsured fire loss (Rs. 50,000 - Rs. 40,000): -Rs. 10,000\nCorrected Net Profit = Rs. 15,00,000 + Rs. 2,00,000 - Rs. 10,00,000 = Rs. 16,90,000."
+      },
+      {
+        "qNo": "Q2 (Tax Implications)",
+        "marks": "3",
+        "q": "How does the rectification in Question 1 above affect Apex Enterprises' corporate tax liability at a tax rate of 25%?",
+        "hint": "Tax on incremental profit of Rs. 1,90,000.",
+        "spaceLines": 5,
+        "solution": "Incremental taxable profit = Rs. 1,90,000 (Rs. 16,90,000 - Rs. 15,00,000).\nAdditional Tax Payable = 25% of Rs. 1,90,000 = Rs. 47,500.\nRectification prevents tax non-compliance penalties."
+      },
+      {
+        "qNo": "Q3 (Audit Recommendation)",
+        "marks": "3",
+        "q": "What accounting policy control should Apex Enterprises institute regarding capitalization thresholds?",
+        "hint": "Formal policy defining capitalization dollar limits.",
+        "spaceLines": 5,
+        "solution": "Apex Enterprises should establish a formal 'Fixed Asset Capitalization Policy' setting a monetary threshold (e.g., all asset improvements > Rs. 50,000 extending life must be capitalized) and requiring engineering certification."
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "topic": "Comprehensive Numerical: 5-Error Full Ledger Problem",
+    "summary": "Full-scale comprehensive practical problem requiring rectification entries, Suspense Account ledger, and Statement of Corrected Profit.",
+    "questions": [
+      {
+        "qNo": "Q1 (Multi-Entry Problem)",
+        "marks": "4",
+        "q": "Pass rectifying entries:\n1. Credit sale of Rs. 8,500 to X was posted to Y's account.\n2. Returns inward book was undercast by Rs. 500.\n3. Goods of Rs. 3,000 purchased from P were entered in Sales Book.",
+        "hint": "1: X Dr / Y Cr; 2: Returns Inward Dr / Suspense Cr; 3: Purchases Dr 3,000, Sales Dr 3,000 / P Cr 6,000.",
+        "spaceLines": 6,
+        "solution": "1. X A/c                          Dr.   8,500\n       To Y A/c                                 8,500\n   (Sale to X wrongly posted to Y, rectified)\n2. Returns Inward A/c             Dr.     500\n       To Suspense A/c                            500\n   (Undercasting of Returns Inward rectified via Suspense A/c)\n3. Purchases A/c                  Dr.   3,000\n   Sales A/c                      Dr.   3,000\n       To P A/c                                 6,000\n   (Credit purchases wrongly entered in Sales Book, rectified)"
+      },
+      {
+        "qNo": "Q2 (Problem Continuation)",
+        "marks": "3",
+        "q": "Pass rectifying entry:\n4. Discount allowed Rs. 200 was posted to credit of Discount Received Account.\n5. Cash received from debtor Z Rs. 1,000 was posted as Rs. 100.",
+        "hint": "4: Dr Discount Allowed 200, Dr Discount Received 200 / Cr Suspense 400. 5: Suspense Dr 900 / Z Cr 900.",
+        "spaceLines": 5,
+        "solution": "4. Discount Allowed A/c           Dr.     200\n   Discount Received A/c          Dr.     200\n       To Suspense A/c                            400\n   (Discount allowed wrongly credited to discount received, rectified)\n5. Suspense A/c                   Dr.     900\n       To Z A/c                                   900\n   (Short credit of Rs. 900 to Z rectified via Suspense Account)"
+      },
+      {
+        "qNo": "Q3 (Suspense Account Balance)",
+        "marks": "3",
+        "q": "Compute the net effect of entries 2, 4, and 5 on the Suspense Account. What was the opening trial balance difference?",
+        "hint": "Entry 2: Cr 500; Entry 4: Cr 400; Entry 5: Dr 900. Net is 0.",
+        "spaceLines": 5,
+        "solution": "Credits to Suspense: Rs. 500 (Entry 2) + Rs. 400 (Entry 4) = Rs. 900.\nDebits to Suspense: Rs. 900 (Entry 5).\nNet Suspense movement = 0.\nTherefore, initial trial balance difference was Rs. 0, meaning the trial balance had balanced due to compensating one-sided errors."
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "topic": "Comprehensive Numerical: Complete Mastery (Part 2)",
+    "summary": "Complex multi-stage examination question with mixed one-sided and two-sided mistakes.",
+    "questions": [
+      {
+        "qNo": "Q1 (Journal Problem)",
+        "marks": "4",
+        "q": "Rectify the following:\n(a) An amount of Rs. 4,500 owed by debtor Naveen was written off as bad debts, but omitted from Bad Debts Account.\n(b) Rs. 1,200 received from scrap sale was credited to Sales Account.",
+        "hint": "(a) Bad Debts Dr / Suspense Cr; (b) Sales Dr / Scrap Sale (Other Income) Cr.",
+        "spaceLines": 6,
+        "solution": "(a) Bad Debts A/c                 Dr.   4,500\n        To Suspense A/c                         4,500\n    (Bad debts omitted to be debited, now rectified via Suspense A/c)\n(b) Sales A/c                     Dr.   1,200\n        To Miscellaneous Income/Scrap A/c       1,200\n    (Sale of scrap wrongly credited to sales account, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Journal Problem)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Rs. 3,500 paid to landlord for office rent was debited to Landlord's Personal Account.'",
+        "hint": "Debit Rent, Credit Landlord Personal A/c.",
+        "spaceLines": 5,
+        "solution": "Rent A/c                          Dr.   3,500\n    To Landlord Personal A/c                    3,500\n(Being rent paid wrongly debited to landlord's personal account, now rectified)"
+      },
+      {
+        "qNo": "Q3 (Conceptual Check)",
+        "marks": "3",
+        "q": "Does entry (b) in Q1 above affect the Trial Balance? Why or why not?",
+        "hint": "Two-sided error between Sales and Scrap Income; equal debits and credits.",
+        "spaceLines": 5,
+        "solution": "No, entry (b) does not affect the Trial Balance. It is an error between two revenue accounts where equal debit and credit were recorded, meaning the Trial Balance remained in agreement."
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "topic": "Comprehensive Numerical: Complete Mastery (Part 3)",
+    "summary": "Advanced problems featuring Bills Receivable dishonour, discount cancellations, and capital injections.",
+    "questions": [
+      {
+        "qNo": "Q1 (Capital Injection Error)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Proprietor introduced additional capital of Rs. 50,000 by cheque, but it was credited to Loan Account.'",
+        "hint": "Debit Loan Account, Credit Capital Account.",
+        "spaceLines": 6,
+        "solution": "Loan A/c                          Dr.  50,000\n    To Capital A/c                             50,000\n(Being introduction of additional capital wrongly credited to loan account, now rectified)"
+      },
+      {
+        "qNo": "Q2 (Interest on Capital)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Interest on capital Rs. 6,000 was omitted to be recorded in the books.'",
+        "hint": "Debit Interest on Capital, Credit Capital Account.",
+        "spaceLines": 5,
+        "solution": "Interest on Capital A/c           Dr.   6,000\n    To Capital A/c                              6,000\n(Being omission of interest on capital now provided in books)"
+      },
+      {
+        "qNo": "Q3 (Interest on Drawings)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Interest on drawings Rs. 1,200 was debited to Interest on Capital Account.'",
+        "hint": "Debit Drawings, Credit Interest on Drawings 1,200; Credit Interest on Capital 1,200.",
+        "spaceLines": 5,
+        "solution": "Drawings A/c                      Dr.   1,200\nInterest on Capital A/c           Dr.   1,200\n    To Interest on Drawings A/c                 1,200\n    To Suspense A/c                             1,200\n(Being interest on drawings wrongly recorded and debited to interest on capital, now rectified)"
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "topic": "Comprehensive Numerical: Complete Mastery (Part 4)",
+    "summary": "Special focus on GST (CGST, SGST, IGST) rectification entries and input tax credit adjustments.",
+    "questions": [
+      {
+        "qNo": "Q1 (GST Rectification)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Purchase of goods of Rs. 10,000 subject to 18% GST (CGST 9%, SGST 9%) was recorded in Purchases Book as Rs. 11,800 inclusive of tax without separating Input GST.'",
+        "hint": "Debit Input CGST 900, Debit Input SGST 900; Credit Purchases 1,800.",
+        "spaceLines": 6,
+        "solution": "Input CGST A/c                    Dr.     900\nInput SGST A/c                    Dr.     900\n    To Purchases A/c                            1,800\n(Being GST on purchases wrongly included in Purchases Account, now segregated into Input Tax accounts)"
+      },
+      {
+        "qNo": "Q2 (Interstate vs Intrastate GST)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Interstate sale of Rs. 20,000 was wrongly treated as intrastate sale, and CGST Rs. 1,800 and SGST Rs. 1,800 were credited instead of IGST Rs. 3,600.'",
+        "hint": "Debit Output CGST 1,800, Debit Output SGST 1,800; Credit Output IGST 3,600.",
+        "spaceLines": 5,
+        "solution": "Output CGST A/c                   Dr.   1,800\nOutput SGST A/c                   Dr.   1,800\n    To Output IGST A/c                          3,600\n(Being intrastate GST wrongly charged on interstate sale, now rectified to IGST)"
+      },
+      {
+        "qNo": "Q3 (Input Tax Reversal)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Goods of Rs. 5,000 lost by theft were not recorded. The goods were purchased originally at 12% GST (Input CGST 6%, Input SGST 6%).'",
+        "hint": "Debit Loss by Theft Rs. 5,600; Credit Purchases 5,000; Credit Input CGST 300, Credit Input SGST 300.",
+        "spaceLines": 5,
+        "solution": "Loss by Theft A/c                 Dr.   5,600\n    To Purchases A/c                            5,000\n    To Input CGST A/c                             300\n    To Input SGST A/c                             300\n(Being goods lost by theft recorded along with reversal of input tax credit)"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "topic": "Comprehensive Numerical: Complete Mastery (Part 5)",
+    "summary": "Master-level problem involving bad debt recovery, provision for doubtful debts adjustments, and discount reserves.",
+    "questions": [
+      {
+        "qNo": "Q1 (Bad Debt Recovery)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Rs. 3,000 received from Ashok in full settlement of a debt previously written off as bad was credited to Ashok's Personal Account.'",
+        "hint": "Debit Ashok 3,000; Credit Bad Debts Recovered A/c 3,000.",
+        "spaceLines": 6,
+        "solution": "Ashok A/c                         Dr.   3,000\n    To Bad Debts Recovered A/c                  3,000\n(Being bad debt recovery wrongly credited to debtor's personal account, now transferred to Bad Debts Recovered Account)"
+      },
+      {
+        "qNo": "Q2 (Provision for Doubtful Debts)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Provision for doubtful debts of Rs. 4,000 created at year-end was debited to Debtors Account.'",
+        "hint": "Debit P&L A/c 4,000, Credit Debtors 4,000; Credit Provision for Doubtful Debts 4,000 (with Suspense).",
+        "spaceLines": 5,
+        "solution": "P&L A/c                           Dr.   4,000\n    To Provision for Doubtful Debts             4,000\nSuspense A/c                      Dr.   4,000\n    To Debtors A/c                              4,000\n(Being provision wrongly debited to debtors, now correctly established)"
+      },
+      {
+        "qNo": "Q3 (Discount Reserve)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Provision for discount on creditors Rs. 1,500 was omitted to be recorded in the books.'",
+        "hint": "Debit Provision for Discount on Creditors, Credit P&L A/c.",
+        "spaceLines": 5,
+        "solution": "Provision for Discount on Creditors A/c Dr. 1,500\n    To Profit & Loss A/c                        1,500\n(Being provision for discount on creditors now created in books)"
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "topic": "Chapter Summary & Quick Revision Guide",
+    "summary": "Comprehensive recap of all rules of rectification, suspense account mechanics, and P&L adjustment entries.",
+    "questions": [
+      {
+        "qNo": "Q1 (Master Summary Table)",
+        "marks": "4",
+        "q": "Summarize the rectification procedure across the three stages of accounting in a structured 3-column table.",
+        "hint": "Before Trial Balance | After Trial Balance but Before Final Accounts | Next Year.",
+        "spaceLines": 6,
+        "solution": "1. Before Trial Balance: One-sided errors rectified via direct ledger notes; Two-sided via Journal entries (No Suspense A/c).\n2. After Trial Balance: One-sided errors rectified via Suspense Account; Two-sided via Journal entries.\n3. In Next Year: Nominal accounts replaced by P&L Adjustment A/c; balance transferred to Capital."
+      },
+      {
+        "qNo": "Q2 (Golden Rules Checklist)",
+        "marks": "3",
+        "q": "List the five golden rules an auditor follows when examining draft rectification entries.",
+        "hint": "Identify type, trace accounts, check suspense impact, assess tax/profit distortion, verify audit trail.",
+        "spaceLines": 5,
+        "solution": "1. Classify error type (Principle, Omission, Commission, Compensating).\n2. Apply 3-Step rule (Correct vs Wrong vs Rectifying).\n3. Use Suspense Account only after trial balance mismatch.\n4. Route prior-year nominals via P&L Adjustment.\n5. Verify mathematical closure of Suspense Account."
+      },
+      {
+        "qNo": "Q3 (Final Review)",
+        "marks": "3",
+        "q": "Why does double entry bookkeeping provide an innate self-checking mechanism against single-entry bookkeeping?",
+        "hint": "Every debit has an equal credit; discrepancies surface during trial balance compilation.",
+        "spaceLines": 5,
+        "solution": "Double entry bookkeeping mandates that every debit has a corresponding and equal credit ($Assets = Liabilities + Capital$). Any single-sided omission, wrong posting, or casting error creates an arithmetic difference in the Trial Balance, immediately flagging the presence of errors."
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "topic": "Final Exam Mock Practice & Speed Test",
+    "summary": "Timed speed test with 3 high-yield questions simulating CBSE Class 11 Accountancy final board examination.",
+    "questions": [
+      {
+        "qNo": "Q1 (Speed Test Question 1)",
+        "marks": "4",
+        "q": "Pass rectifying entry: 'Goods of Rs. 15,000 returned to supplier Kamal were entered in Sales Returns Book as Rs. 1,500.'",
+        "hint": "Debit Kamal 16,500 (15,000 + 1,500); Credit Purchases Returns 15,000; Credit Sales Returns 1,500.",
+        "spaceLines": 6,
+        "solution": "Kamal A/c                         Dr.  16,500\n    To Purchases Return A/c                    15,000\n    To Sales Return A/c                         1,500\n(Being purchase return of Rs. 15,000 wrongly entered in Sales Return Book as Rs. 1,500, now fully rectified)"
+      },
+      {
+        "qNo": "Q2 (Speed Test Question 2)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'An old machine having book value Rs. 4,000 was sold for Rs. 3,200. The cash received was credited to Sales Account.'",
+        "hint": "Debit Sales 3,200; Debit Loss on Sale of Machine 800; Credit Machine 4,000.",
+        "spaceLines": 5,
+        "solution": "Sales A/c                         Dr.   3,200\nLoss on Sale of Machinery A/c     Dr.     800\n    To Machinery A/c                            4,000\n(Being sale of old machinery wrongly credited to Sales Account, now corrected with loss recognition)"
+      },
+      {
+        "qNo": "Q3 (Speed Test Question 3)",
+        "marks": "3",
+        "q": "Pass rectifying entry: 'Bank overdraft interest of Rs. 1,800 debited in Bank Pass Book was entered in Cash Book as interest received.'",
+        "hint": "Debit Interest 3,600 (1,800 x 2); Credit Bank 3,600.",
+        "spaceLines": 5,
+        "solution": "Interest (Expense) A/c            Dr.   3,600\n    To Bank A/c                                 3,600\n(Being bank interest expense wrongly recorded as interest income, now rectified with double amount)"
+      }
+    ]
+  }
+]

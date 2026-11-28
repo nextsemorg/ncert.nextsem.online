@@ -1743,6 +1743,88 @@ export const CLASSES_DATA: ClassStageInfo[] = [
                 explanation: 'An RDBMS (like MySQL, PostgreSQL, Oracle) organizes accounting entities into related tables linked by primary and foreign keys.'
               }
             ]
+          },
+          {
+            id: 'c11-acc-ch17-tsg',
+            chapterNumber: 17,
+            title: 'Rectification of Errors (TS Grewal 2026 Edition)',
+            nepHighlights: 'TS Grewal Master Edition: Types of Errors, Suspense Account, Rectification entries before/after Trial Balance, and next financial year (P&L Adjustment A/c).',
+            summaryTextbook: 'TS Grewal 2026 Edition Chapter 17 comprehensive study covering Error Classification (Omission, Commission, Principle, Compensating), Rectification without Suspense Account, Preparation of Suspense Account, Two-Sided Errors, Next Year P&L Adjustment, and Statement of Corrected Net Profit.',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/TS Grewal 2026 edition/ch-17 Rectification of errors.pdf',
+            officialBookCode: 'tsg11',
+            exerciseSolutions: [
+              {
+                id: 'c11-acc-ch17-q1',
+                questionNo: 'TS Grewal Illustration 1',
+                questionText: 'Pass Rectification Entries for the following errors identified before preparing Trial Balance:\n(i) Purchases Book was overcast by Rs. 1,000.\n(ii) Sales Book was undercast by Rs. 2,000.\n(iii) Return Inwards Book was overcast by Rs. 500.\n(iv) Return Outwards Book was undercast by Rs. 800.',
+                difficulty: 'Easy',
+                type: 'Exercise',
+                givenData: 'One-sided casting errors before closing books of account.',
+                formula: 'Before Trial Balance, single-sided errors are corrected by explanatory ledger notes without using Suspense Account.',
+                stepByStepSolution: [
+                  'Step 1: (i) Purchases Book overcast by Rs. 1,000 -> Purchases Account shows excess debit. Rectified by crediting Purchases A/c: By Overcasting of Purchases Book Rs. 1,000.',
+                  'Step 2: (ii) Sales Book undercast by Rs. 2,000 -> Sales Account shows short credit. Rectified by crediting Sales A/c: By Undercasting of Sales Book Rs. 2,000.',
+                  'Step 3: (iii) Return Inwards Book overcast by Rs. 500 -> Return Inwards shows excess debit. Rectified by crediting Return Inwards A/c: By Overcasting of Return Inwards Book Rs. 500.',
+                  'Step 4: (iv) Return Outwards Book undercast by Rs. 800 -> Return Outwards shows short credit. Rectified by crediting Return Outwards A/c: By Undercasting of Return Outwards Book Rs. 800.'
+                ],
+                finalAnswer: 'All one-sided errors corrected directly in ledger accounts without routing through Suspense Account.',
+                keyTakeaway: 'Before Trial Balance, errors affecting only one account do not require journal entries; they are rectified directly on the opposite side of that ledger account.',
+                nepCompetencyNote: 'Forensic double-entry verification and pre-audit balancing.'
+              },
+              {
+                id: 'c11-acc-ch17-q2',
+                questionNo: 'TS Grewal Illustration 5 (Post-Trial Balance)',
+                questionText: 'An accountant detected the following errors after preparing Trial Balance (difference was placed in Suspense Account):\n(i) Sale of old furniture Rs. 3,500 was entered in Sales Book.\n(ii) Rs. 1,500 received from debtor Anita was debited to her account.\n(iii) Purchase of goods Rs. 8,000 from Rohit was omitted from books.\nPass journal entries and prepare Suspense Account.',
+                difficulty: 'Medium',
+                type: 'Exercise',
+                givenData: 'Errors of principle, posting to wrong side, and complete omission.',
+                formula: '1. Cancel incorrect entry. 2. Post correct debit/credit. 3. Balance unequal debit/credit with Suspense Account.',
+                stepByStepSolution: [
+                  'Step 1: (i) Error of Principle -> Sales A/c Dr. Rs. 3,500 | To Furniture A/c Rs. 3,500 (Two-sided error, Suspense not affected).',
+                  'Step 2: (ii) Anita was debited instead of credited by Rs. 1,500. Correction requires credit of Rs. 3,000: Suspense A/c Dr. Rs. 3,000 | To Anita A/c Rs. 3,000.',
+                  'Step 3: (iii) Complete omission -> Purchases A/c Dr. Rs. 8,000 | To Rohit A/c Rs. 8,000 (Two-sided error).',
+                  'Step 4: Suspense A/c posted with Rs. 3,000 debit to rectify Anita account discrepancy.'
+                ],
+                finalAnswer: 'Rectification entries successfully passed and Suspense Account balance appropriately adjusted.',
+                keyTakeaway: 'Errors of principle do not affect Trial Balance; one-sided posting errors require double the amount if posted to the reverse side.',
+                nepCompetencyNote: 'Trial balance diagnostics and suspense account liquidation.'
+              }
+            ],
+            competencyQuestions: [
+              {
+                id: 'c11-acc-ch17-cbq1',
+                questionNo: 'CBSE Competency Based Case Study',
+                questionText: 'A firm closed its books for FY 2025-26 without rectifying certain errors. In the next financial year (2026-27), the auditor found:\n(i) Wages Rs. 6,000 paid for machinery installation was charged to Wages Account.\n(ii) Closing stock of previous year was undervalued by Rs. 10,000.\nHow will these errors be rectified in 2026-27 so that current year operational profit is not distorted?',
+                difficulty: 'Hard',
+                type: 'Competency',
+                givenData: 'Prior period errors identified in subsequent accounting period.',
+                formula: 'For nominal accounts in subsequent year, substitute with Profit and Loss Adjustment Account to protect current year P&L.',
+                stepByStepSolution: [
+                  'Step 1: (i) Installation wages is capital expenditure capitalized to Machinery. Rectification in subsequent year replaces nominal Wages A/c with P&L Adjustment: Machinery A/c Dr. Rs. 6,000 | To Profit & Loss Adjustment A/c Rs. 6,000.',
+                  'Step 2: (ii) Previous year closing stock undervaluation reduced previous net profit by Rs. 10,000. In current year, opening stock is also understated by Rs. 10,000. Rectification: Opening Stock / Stock A/c Dr. Rs. 10,000 | To Profit & Loss Adjustment A/c Rs. 10,000.',
+                  'Step 3: Close Profit & Loss Adjustment Account by transferring its net credit balance (Rs. 16,000) to Capital Account: Profit & Loss Adjustment A/c Dr. Rs. 16,000 | To Capital A/c Rs. 16,000.'
+                ],
+                finalAnswer: 'Nominal accounts replaced with P&L Adjustment A/c; balance transferred to Capital Account without distorting 2026-27 Trading and P&L results.',
+                keyTakeaway: 'Subsequent period rectification uses Profit & Loss Adjustment Account to prevent historical errors from distorting current year performance.',
+                nepCompetencyNote: 'Financial reporting integrity, GAAP compliance, and subsequent period adjustments.'
+              }
+            ],
+            quiz: [
+              {
+                id: 'q1-ch17',
+                question: 'Which of the following errors will NOT cause disagreement in the Trial Balance?',
+                options: ['Error of Principle', 'Wrong posting of amount to one account', 'Omission to post ledger balance into Trial Balance', 'Undercasting of Sales Day Book'],
+                correctIndex: 0,
+                explanation: 'Errors of Principle follow double entry on both sides with equal amounts, hence Trial Balance still tallies.'
+              },
+              {
+                id: 'q2-ch17',
+                question: 'When errors are rectified in the subsequent accounting year, nominal accounts are replaced by:',
+                options: ['Suspense Account', 'Profit & Loss Adjustment Account', 'Reserve Fund Account', 'Drawings Account'],
+                correctIndex: 1,
+                explanation: 'To avoid distorting current year revenues and expenses, prior-period nominal items are routed through Profit & Loss Adjustment Account.'
+              }
+            ]
           }
         ]
       },
@@ -6055,11 +6137,95 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'उपनिवेशवाद और देहात — सरकारी अभिलेखों का अध्ययन (Colonialism and the Countryside)',
             officialBookCode: 'lehs3',
             officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs301.pdf',
-            nepHighlights: 'बंगाल में इस्तमरारी (स्थायी) बंदोबस्त (1793, लॉर्ड कॉर्नवालिस), सूर्यास्त विधि, जोतदारों का उदय, राजमहल की पहाड़ियों में पहाड़िया बनाम संथाल (कुदाल और हल की लड़ाई), दामिन-इ-कोह, दक्कन दंगा आयोग रिपोर्ट (1875), रैयतवाड़ी व्यवस्था।',
-            summaryTextbook: 'ईस्ट इंडिया कंपनी के औपनिवेशिक शासन का भारतीय ग्रामीण समाज और कृषक वर्ग पर प्रभाव। स्थायी व रैयतवाड़ी बंदोबस्त, ज़मींदारों की नीलामी, जनजातीय प्रतिरोध और साहूकारों के विरुद्ध कृषक विद्रोहों का आधिकारिक अभिलेखों द्वारा अध्ययन।',
-            exerciseSolutions: [],
-            competencyQuestions: [],
-            quiz: []
+            nepHighlights: 'बंगाल में इस्तमरारी (स्थायी) बंदोबस्त (1793), जोतदारों का उदय, पहाड़िया बनाम संथाल (कुदाल और हल की लड़ाई), दामिन-इ-कोह, बंबई दक्कन में रैयतवाड़ी व्यवस्था, सूपा में 1875 का विद्रोह और दक्कन दंगा आयोग रिपोर्ट (1878)।',
+            summaryTextbook: 'ईस्ट इंडिया कंपनी के औपनिवेशिक शासन का ग्रामीण समाज पर प्रभाव। भाग 4 विशेष रूप से बंबई दक्कन के 1875 के किसान विद्रोह, सूपा में बही-खातों को जलाए जाने और 1878 में ब्रिटिश संसद में पेश दक्कन दंगा आयोग रिपोर्ट व आधिकारिक स्रोतों के पूर्वाग्रहों का गहन विश्लेषण करता है।',
+            exerciseSolutions: [
+              {
+                id: 'c12-hist-ch9-q1',
+                questionNo: 'पाठ्यपुस्तक प्रश्न 5 (Deccan Ryots)',
+                questionText: 'दक्कन के रैयतों का साहूकारों के प्रति क्रोध के क्या कारण थे? (What explains the anger of the Deccan ryots against the moneylenders?)',
+                difficulty: 'Medium',
+                type: 'Exercise',
+                givenData: 'बंबई दक्कन में 1875 का कृषक विद्रोह और साहूकारों के शोषण के विरुद्ध किसानों का आक्रोश।',
+                formula: 'अत्यधिक भू-राजस्व + कपास बूम की समाप्ति (1865) + साहूकारों द्वारा ऋण देने से इनकार + ऋण-पत्रों में हेराफेरी और तीन साला परिसीमा कानून।',
+                stepByStepSolution: [
+                  '1. अत्यधिक भू-राजस्व व मंदी: रैयतवाड़ी बंदोबस्त में राजस्व की दरें 50% तक अत्यधिक ऊंची थीं। 1830 के दशक की मंदी और अकाल के समय भी अंग्रेज कलेक्टरों ने कर वसूली में कोई छूट नहीं दी, जिससे किसान साहूकारों के कर्ज के जाल में फंसते चले गए।',
+                  '2. कपास बूम की समाप्ति (1865): अमेरिकी गृहयुद्ध (1861-65) के दौरान साहूकारों ने किसानों को खूब कर्ज दिया, परंतु गृहयुद्ध खत्म होते ही ब्रिटेन ने भारतीय कपास खरीदना बंद कर दिया। साहूकारों ने अचानक नया कर्ज देना पूरी तरह बंद कर दिया।',
+                  '3. बही-खातों और ऋण-पत्रों में धोखाधड़ी: साहूकार अनपढ़ किसानों से कोरे कागजों पर अंगूठा लगवा लेते थे, मूलधन से कई गुना अधिक ब्याज जोड़ते थे और 1859 के तीन-वर्षीय परिसीमा कानून (Limitation Law) का दुरुपयोग कर हर तीन साल में नए बांड पर जबरन हस्ताक्षर करवाते थे।',
+                  '4. सामाजिक बहिष्कार और विद्रोह: जब साहूकारों ने दैनिक जीवन व लगान चुकाने के लिए भी पैसे देने से मना कर दिया, तो मई 1875 में सूपा गांव से किसानों ने विद्रोह कर साहूकारों के बही-खाते और ऋण-पत्र जला दिए।'
+                ],
+                finalAnswer: 'साहूकारों द्वारा अचानक कर्ज बंद करना, मनमाना ब्याज वसूलना और बही-खातों में धोखाधड़ी ही दक्कन रैयतों के हिंसक आक्रोश का मुख्य कारण थी।',
+                keyTakeaway: 'साहूकारों की निर्दयता और औपनिवेशिक कानून प्रणाली की जटिलता ने मिलकर ग्रामीण किसानों को विद्रोह के कगार पर धकेल दिया था।',
+                nepCompetencyNote: 'औपनिवेशिक शोषणकारी अर्थतंत्र और कृषक असंतोष का ऐतिहासिक विश्लेषण।'
+              },
+              {
+                id: 'c12-hist-ch9-q2',
+                questionNo: 'पाठ्यपुस्तक प्रश्न 9 (Official Sources)',
+                questionText: 'किसानों के इतिहास को लिखने में सरकारी स्रोतों (जैसे दक्कन दंगा आयोग रिपोर्ट) के उपयोग में क्या समस्याएं आती हैं? (What are the problems of using official sources in writing about peasant history?)',
+                difficulty: 'Hard',
+                type: 'Exercise',
+                givenData: 'दक्कन दंगा आयोग रिपोर्ट (1878) और औपनिवेशिक अभिलेखागार की सीमाएं।',
+                formula: 'आधिकारिक पूर्वाग्रह (Official Bias) + सरकारी दोषमुक्ति + मौखिक/अनौपचारिक स्रोतों की उपेक्षा।',
+                stepByStepSolution: [
+                  '1. सरकारी दृष्टिकोण का प्रतिनिधित्व: सरकारी रिपोर्टें शासकों के दृष्टिकोण और उनकी प्रशासनिक प्राथमिकताओं को दर्शाती हैं, न कि पीड़ित किसानों के वास्तविक दर्द को।',
+                  '2. सरकार को निर्दोष ठहराने की प्रवृत्ति: दक्कन दंगा आयोग को जांचने को कहा गया था कि क्या सरकारी लगान दंगे का कारण था? आयोग ने निष्कर्ष दिया कि सरकारी मांग बिल्कुल जायज थी और सारा दोष केवल साहूकारों का था। औपनिवेशिक सरकार कभी अपनी गलती नहीं मानती थी।',
+                  '3. चयनात्मक साक्ष्य (Selective Evidence): आयोग केवल उन्हीं साक्ष्यों और बयानों को रिकॉर्ड में रखता था जो सरकारी नीतियों के अनुकूल होते थे।',
+                  '4. इतिहासकारों के लिए आवश्यक सावधानी: सरकारी रिपोर्टों को सीधे सच मानने के बजाय इतिहासकारों को इनका मिलान समाचार पत्रों, निजी पत्रों, अदालती मुकदमों तथा मौखिक साक्ष्यों से करना अनिवार्य है।'
+                ],
+                finalAnswer: 'सरकारी स्रोत पक्षपाती होते हैं और सरकार की नीतियों का बचाव करते हैं; अतः उनका उपयोग अन्य गैर-सरकारी स्रोतों के साथ मिलान करके ही किया जाना चाहिए।',
+                keyTakeaway: 'इतिहास लेखन में आधिकारिक अभिलेखों की आलोचनात्मक जांच (Critical Historiography) अत्यंत आवश्यक है।',
+                nepCompetencyNote: 'ऐतिहासिक स्रोतों की विश्वसनीयता और पूर्वाग्रहों का समालोचनात्मक मूल्यांकन।'
+              }
+            ],
+            competencyQuestions: [
+              {
+                id: 'c12-hist-ch9-cq1',
+                questionNo: 'CBSE Competency Case Study — Deccan Riots 1875',
+                questionText: '16 मई 1875 को पूना के जिला मजिस्ट्रेट ने पुलिस आयुक्त को लिखा: "सूपा पहुंचने पर मुझे अशांति का पता चला। एक साहूकार का घर जला दिया गया; एक दर्जन से अधिक घरों में जबरन घुसकर सामान लूट लिया गया। बही-खाते, ऋण-पत्र और अनाज सड़कों पर जला दिए गए।" इस संदर्भ में व्याख्या कीजिए कि विद्रोहियों का मुख्य निशाना साहूकारों के बही-खाते ही क्यों थे?',
+                difficulty: 'Medium',
+                type: 'Competency',
+                givenData: 'स्रोत 7: सूपा की घटना (District Magistrate Report, Supa, 16 May 1875).',
+                formula: 'बही-खाते और ऋण-पत्र (Bahi Khatas & Debt Bonds) औपनिवेशिक कानूनी व्यवस्था में किसानों की कानूनी गुलामी और शोषण के भौतिक प्रतीक थे।',
+                stepByStepSolution: [
+                  '1. कानूनी दासता का प्रतीक: औपनिवेशिक अदालतों में ऋण-पत्र (Bonds) ही एकमात्र कानूनी सबूत होते थे जिसके आधार पर अदालतें साहूकार के पक्ष में फैसला देकर किसान की जमीन, बैल और संपत्ति कुर्क करवा देती थीं।',
+                  '2. सबूतों का विनाश: अनपढ़ किसानों को यह भली-भांति ज्ञात था कि यदि बही-खाते और ऋण-पत्र ही जलकर राख हो जाएंगे, तो साहूकार अदालतों में उनके खिलाफ कर्ज का कोई कानूनी दावा साबित नहीं कर पाएंगे।',
+                  '3. नैतिक न्याय की पुनर्स्थापना: किसानों की पारंपरिक व्यवस्था में ब्याज मूलधन से अधिक नहीं हो सकता था, परंतु ब्रिटिश कानूनों ने साहूकारों को असीमित शोषण की खुली छूट दे दी थी। बही-खातों को जलाना उस शोषणकारी व्यवस्था को समाप्त करने का प्रतीक था।'
+                ],
+                finalAnswer: 'बही-खाते साहूकारों द्वारा किए जाने वाले कानूनी शोषण और भूमि बेदखली के आधार थे; उन्हें जलाकर किसान कर्ज के कानूनी बंधन से मुक्त होना चाहते थे।',
+                keyTakeaway: 'दक्कन के किसानों का विद्रोह अंधाधुंध हिंसा नहीं, बल्कि शोषण के कानूनी औजारों (दस्तावेजों) के खिलाफ एक लक्षित आक्रोश था।',
+                nepCompetencyNote: 'स्रोत-आधारित ऐतिहासिक विश्लेषण और कृषक प्रतिरोध की रणनीतियां।'
+              }
+            ],
+            quiz: [
+              {
+                id: 'c12-hist-ch9-qz1',
+                question: 'दक्कन में 1875 के किसान विद्रोह की शुरुआत किस गांव से हुई थी?',
+                options: ['सूपा (Supa, Poona)', 'बारामती (Baramati)', 'नासिक (Nashik)', 'सतारा (Satara)'],
+                correctIndex: 0,
+                explanation: '12 मई 1875 को पूना जिले के बड़े मंडी गांव सूपा से किसानों ने साहूकारों के बही-खाते जलाने के साथ विद्रोह आरंभ किया।'
+              },
+              {
+                id: 'c12-hist-ch9-qz2',
+                question: 'दक्कन दंगा आयोग (Deccan Riots Commission) की रिपोर्ट ब्रिटिश संसद में किस वर्ष पेश की गई थी?',
+                options: ['1875', '1878', '1885', '1857'],
+                correctIndex: 1,
+                explanation: 'दक्कन दंगा आयोग द्वारा संकलित जांच रिपोर्ट को 1878 में ब्रिटिश संसद के समक्ष प्रस्तुत किया गया था।'
+              },
+              {
+                id: 'c12-hist-ch9-qz3',
+                question: 'दक्कन दंगा आयोग ने अपनी आधिकारिक रिपोर्ट में किसानों के विद्रोह का मुख्य दोषी किसे ठहराया?',
+                options: ['ब्रिटिश भू-राजस्व नीतियों को', 'साहूकारों और सूदखोरों को', 'स्थानीय पुलिस प्रशासन को', 'मौसम और सूखे को'],
+                correctIndex: 1,
+                explanation: 'आयोग ने सरकार की राजस्व मांग को दोषमुक्त बताते हुए सारा दोष साहूकारों के लालच और अनुचित कार्यप्रणाली पर मढ़ दिया।'
+              },
+              {
+                id: 'c12-hist-ch9-qz4',
+                question: 'साहूकारों द्वारा ऋण-पत्रों के दुरुपयोग को रोकने के लिए ब्रिटिश सरकार ने 1859 में कौन सा कानून बनाया था?',
+                options: ['दक्कन कृषक अधिनियम', 'परिसीमा कानून (Limitation Law - 3 वर्ष)', 'सूर्यास्त कानून', 'रैयत सुरक्षा कानून'],
+                correctIndex: 1,
+                explanation: '1859 में पारित परिसीमा कानून (Limitation Law) के तहत ऋण-पत्र केवल 3 वर्षों के लिए वैध थे, जिसका साहूकारों ने हर 3 साल में नया बांड बनवाकर दुरुपयोग किया।'
+              }
+            ]
           },
           {
             id: 'c12-hist-ch10',

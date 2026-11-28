@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>NCERT Class 11 History Ch 1 - Full A4 Worksheet (Right Page)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* Strict A4 Portrait Dimensions: 210mm x 297mm (595.28pt x 841.89pt) */
+    @page {
+      size: 595.28pt 841.89pt;
+      margin: 12pt 16pt;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', -apple-system, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      width: 563.28pt;
+      height: 817.89pt;
+      margin: 0 auto;
+    }
+
+    .worksheet-page {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Master Top Header with NS Badge + NCERT Text */
+    .master-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 5pt 10pt;
+      background: #ffffff;
+      margin-bottom: 8pt;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10pt;
+    }
+    .header-logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .header-logo-badge {
+      width: 38pt;
+      height: 24pt;
+      background: #07141f;
+      border: 1.5pt solid #10b981;
+      border-radius: 6pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1pt;
+    }
+    .logo-n {
+      color: #00d084;
+      font-weight: 900;
+      font-size: 15pt;
+      line-height: 1;
+      font-family: -apple-system, sans-serif;
+    }
+    .logo-s {
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 15pt;
+      line-height: 1;
+      font-family: -apple-system, sans-serif;
+    }
+    .logo-ncert-text {
+      font-size: 6.5pt;
+      font-weight: 900;
+      letter-spacing: 2pt;
+      color: #000000;
+      margin-top: 1pt;
+      text-align: center;
+    }
+    .header-titles {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+    .header-main-title {
+      font-size: 11pt;
+      font-weight: 900;
+      letter-spacing: 0.2pt;
+      color: #000000;
+    }
+    .header-sub-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #334155;
+    }
+    .header-badges {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3pt;
+    }
+    .header-pill {
+      background: #000000;
+      color: #ffffff;
+      font-size: 7.5pt;
+      font-weight: 800;
+      padding: 2.5pt 8pt;
+      border-radius: 4pt;
+    }
+    .header-meta {
+      font-size: 7.5pt;
+      font-weight: 800;
+      color: #000000;
+    }
+
+    /* Student Meta Row */
+    .student-meta-strip {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1.2pt solid #000000;
+      padding-bottom: 4pt;
+      margin-bottom: 8pt;
+      font-size: 8.5pt;
+      font-weight: 700;
+    }
+    .meta-field {
+      border-bottom: 1pt dashed #000000;
+      display: inline-block;
+      width: 110pt;
+    }
+
+    /* Content Area */
+    .content-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Question Box 1 (Top Half of Page 2 content) */
+    .q-container {
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 7pt 10pt;
+      margin-bottom: 8pt;
+      background: #ffffff;
+    }
+    .q-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1pt solid #cbd5e1;
+      padding-bottom: 3.5pt;
+      margin-bottom: 5pt;
+    }
+    .q-title {
+      font-size: 9pt;
+      font-weight: 900;
+      color: #000000;
+    }
+    .q-score {
+      font-size: 8pt;
+      font-weight: 800;
+      background: #000000;
+      color: #ffffff;
+      padding: 1.5pt 7pt;
+      border-radius: 3pt;
+    }
+    .q-body {
+      font-size: 8.5pt;
+      font-weight: 700;
+      line-height: 1.38;
+      color: #0f172a;
+      margin-bottom: 5pt;
+      text-align: justify;
+    }
+
+    .hint-box {
+      background: #f0fdf4;
+      border-left: 3pt solid #10b981;
+      padding: 4pt 7pt;
+      border-radius: 0 4pt 4pt 0;
+      font-size: 8pt;
+      line-height: 1.32;
+      color: #14532d;
+      margin-bottom: 5pt;
+    }
+
+    .starter-box {
+      background: #fffbeb;
+      border-left: 3pt solid #f59e0b;
+      padding: 4pt 7pt;
+      border-radius: 0 4pt 4pt 0;
+      font-size: 8pt;
+      line-height: 1.34;
+      color: #78350f;
+    }
+
+    /* Ruled Writing Lines (Strictly A4 full writing space - 18 ruled lines) */
+    .writing-lines-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 4pt 0;
+      min-height: 380pt;
+    }
+    .ruled-line {
+      width: 100%;
+      height: 20pt;
+      border-bottom: 1pt dashed #94a3b8;
+    }
+
+    /* Footer */
+    .page-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1.2pt solid #000000;
+      padding-top: 4pt;
+      margin-top: 6pt;
+      font-size: 8pt;
+      font-weight: 700;
+      color: #334155;
+    }
+  </style>
+</head>
+<body>
+  <div class="worksheet-page">
+    
+    <!-- Header -->
+    <header class="master-header">
+      <div class="header-left">
+        <div class="header-logo-container">
+          <div class="header-logo-badge">
+            <span class="logo-n">N</span>
+            <span class="logo-s">S</span>
+          </div>
+          <span class="logo-ncert-text">WORKSHEET</span>
+        </div>
+
+        <div class="header-titles">
+          <div class="header-main-title">NEXTSEM STUDYGUIDE | NCERT CLASS 11 HISTORY (इतिहास)</div>
+          <div class="header-sub-title">विषय 1: लेखन कला और शहरी जीवन (Writing and City Life) • संबंधित कार्यपुस्तिका</div>
+        </div>
+      </div>
+
+      <div class="header-badges">
+        <span class="header-pill">RIGHT FACING PAGE (दायां पृष्ठ)</span>
+        <span class="header-meta">दीर्घ उत्तरीय अभ्यास (150 शब्द) | पूर्णांक: 10 अंक</span>
+      </div>
+    </header>
+
+    <!-- Student Info Row -->
+    <div class="student-meta-strip">
+      <span>विद्यार्थी का नाम: <span class="meta-field"></span></span>
+      <span>अनुक्रमांक (Roll No): <span class="meta-field" style="width: 80pt;"></span></span>
+      <span>दिनांक: <span class="meta-field" style="width: 80pt;"></span></span>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-area">
+      
+      <!-- Question Card directly linked to the Facing Left Page -->
+      <div class="q-container">
+        <div class="q-head-row">
+          <span class="q-title">प्रश्न 1 [प्रारंभिक मानव जीवन, पुरातात्विक साक्ष्य एवं समाज का विकास]:</span>
+          <span class="q-score">10 अंक | शब्द सीमा: 150 शब्द</span>
+        </div>
+
+        <div class="q-body">
+          <strong>बाएं पृष्ठ (NCERT पाठ्यपुस्तक पृष्ठ 2: "प्रारंभिक समाज")</strong> के आधार पर विस्तृत विवेचना कीजिए कि पुरातत्वविदों ने लाखों वर्ष पूर्व अफ्रीका में मानव प्राणियों के प्रादुर्भाव और उनके प्रारंभिक जीवन-शैली का पुनर्निर्माण किन साक्ष्यों की सहायता से किया है? आरंभिक मानव द्वारा कंदमूल संग्रहण, शिकार, आग और भाषा के प्रयोग तथा बाद में विकसित हुए मेसोपोटामियाई शहरों व लेखन कला के महत्व को 150 शब्दों में स्पष्ट कीजिए।
+        </div>
+
+        <div class="hint-box">
+          💡 <strong>मुख्य बिंदु (Hints):</strong> लाखों साल पहले अफ्रीका में मानव अस्तित्व की शुरुआत • हड्डियों और पत्थर के औजारों के पुरातात्विक साक्ष्य • कंदमूल व बीजों का संग्रहण तथा जानवरों का शिकार • आग व भाषा का आरंभिक प्रयोग • मेसोपोटामिया के मंदिरों के इर्द-गिर्द शहरों का उदय • शिल्पियों, लिपिकों व पशुचारकों की भूमिका • लेखन कला के बिना जटिल गतिविधियों का असंभव होना।
+        </div>
+
+        <div class="starter-box">
+          ✍️ <strong>उत्तर की शुरुआत (पूर्व-लिखित संकेत):</strong> प्रस्तुत पाठ्यांश से स्पष्ट होता है कि मानव इतिहास के प्रारंभिक चरणों का अध्ययन करने के लिए पुरातत्वविदों ने मुख्यतः हड्डियों, जीवाश्मों और पत्थर के औजारों के अवशेषों को ठोस आधार बनाया है। सर्वप्रथम अफ्रीका में मानव प्राणियों के प्रादुर्भाव के बाद उन्होंने पेड़-पौधों से कंदमूल एवं बीज इकट्ठा करके तथा जानवरों का शिकार करके अपना भरण-पोषण किया। आगे चलकर आग और भाषा के प्रयोग ने...
+        </div>
+      </div>
+
+      <!-- Ruled Writing Lines for 150-Word Descriptive Answer (18 Full Lines) -->
+      <div class="writing-lines-container">
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <span>नेक्स्टसेम स्टडीगाइड | ncert.nextsem.online | कक्षा 11 इतिहास — अध्याय 1: लेखन कला और शहरी जीवन</span>
+      <span>प्रिन्ट हेतु आदर्श A4 कार्यपुस्तिका | दायां पृष्ठ (Right Page)</span>
+    </footer>
+
+  </div>
+</body>
+</html>

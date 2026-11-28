@@ -1,5 +1,5 @@
 import React from 'react';
-import { Menu, ArrowLeft } from 'lucide-react';
+import { Menu, ArrowLeft, Sun, Moon, BookOpen, Layers } from 'lucide-react';
 
 export interface BreadcrumbItem {
   label: string;
@@ -28,9 +28,12 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({
   onHomeClick,
   onOpenDrawer,
+  onOpenAcademyClasses,
+  onOpenSolutionsPage,
   onGoBack,
   canGoBack = false,
-  isDarkMode = true
+  isDarkMode = true,
+  onToggleTheme
 }) => {
   return (
     <header
@@ -39,17 +42,23 @@ export const Navbar: React.FC<NavbarProps> = ({
         position: 'sticky',
         top: 0,
         zIndex: 100,
-        minHeight: 'calc(58px + env(safe-area-inset-top, 0px))',
+        minHeight: 'calc(60px + env(safe-area-inset-top, 0px))',
         paddingTop: 'env(safe-area-inset-top, 0px)',
         boxSizing: 'border-box',
         display: 'flex',
         alignItems: 'center',
-        background: 'var(--bg-secondary)',
-        backdropFilter: 'blur(16px)',
-        WebkitBackdropFilter: 'blur(16px)',
-        borderBottom: '1px solid var(--border-color)',
-        boxShadow: 'var(--shadow-sm)',
-        transition: 'background-color 0.25s ease, border-color 0.25s ease',
+        background: isDarkMode 
+          ? 'rgba(8, 12, 20, 0.85)' 
+          : 'rgba(255, 255, 255, 0.88)',
+        backdropFilter: 'blur(20px)',
+        WebkitBackdropFilter: 'blur(20px)',
+        borderBottom: isDarkMode 
+          ? '1px solid rgba(255, 255, 255, 0.08)' 
+          : '1px solid rgba(226, 232, 240, 0.9)',
+        boxShadow: isDarkMode 
+          ? '0 4px 20px -2px rgba(0, 0, 0, 0.5)' 
+          : '0 4px 20px -2px rgba(0, 0, 0, 0.04)',
+        transition: 'all 0.25s ease',
         userSelect: 'none'
       }}
     >
@@ -67,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           flexWrap: 'nowrap'
         }}
       >
-        {/* Left Section: [☰ Hamburger Menu] + [Logo with App Name] as requested in image-4.png */}
+        {/* Left Section: [☰ Hamburger Menu] + [Logo with App Name] */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexShrink: 0 }}>
           {/* Hamburger / Drawer Toggle or GoBack */}
           <button
@@ -75,29 +84,31 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={canGoBack && onGoBack ? onGoBack : onOpenDrawer}
             title={canGoBack ? "Go Back" : "Open Menu"}
             style={{
-              width: '38px',
-              height: '38px',
-              borderRadius: '10px',
-              background: 'var(--bg-hover)',
-              border: '1px solid var(--border-color)',
+              width: '40px',
+              height: '40px',
+              borderRadius: '12px',
+              background: isDarkMode ? 'rgba(255, 255, 255, 0.05)' : 'rgba(0, 0, 0, 0.04)',
+              border: isDarkMode ? '1px solid rgba(255, 255, 255, 0.1)' : '1px solid rgba(0, 0, 0, 0.08)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              transition: 'all 0.15s ease',
+              transition: 'all 0.18s ease',
               flexShrink: 0
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.color = '#4f46e5';
-              e.currentTarget.style.borderColor = '#4f46e5';
+              e.currentTarget.style.color = '#6366f1';
+              e.currentTarget.style.borderColor = '#6366f1';
+              e.currentTarget.style.transform = 'translateY(-1px)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color = 'var(--text-secondary)';
-              e.currentTarget.style.borderColor = 'var(--border-color)';
+              e.currentTarget.style.borderColor = isDarkMode ? 'rgba(255, 255, 255, 0.1)' : 'rgba(0, 0, 0, 0.08)';
+              e.currentTarget.style.transform = 'translateY(0)';
             }}
           >
-            {canGoBack ? <ArrowLeft size={19} /> : <Menu size={19} />}
+            {canGoBack ? <ArrowLeft size={19} /> : <Menu size={20} />}
           </button>
 
           {/* Logo with App Name (NCERT by NextSem) */}
@@ -114,16 +125,16 @@ export const Navbar: React.FC<NavbarProps> = ({
           >
             <div
               style={{
-                width: '38px',
-                height: '38px',
-                borderRadius: '10px',
-                background: isDarkMode ? '#090d16' : '#ffffff',
-                border: isDarkMode ? '1.5px solid #4f46e5' : '1.5px solid rgba(79, 70, 229, 0.35)',
+                width: '40px',
+                height: '40px',
+                borderRadius: '12px',
+                background: isDarkMode ? 'linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%)' : '#ffffff',
+                border: isDarkMode ? '1.5px solid rgba(99, 102, 241, 0.5)' : '1.5px solid rgba(79, 70, 229, 0.35)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 overflow: 'hidden',
-                boxShadow: isDarkMode ? '0 0 12px rgba(79, 70, 229, 0.3)' : '0 2px 8px rgba(0, 0, 0, 0.08)',
+                boxShadow: isDarkMode ? '0 0 16px rgba(99, 102, 241, 0.35)' : '0 2px 10px rgba(79, 70, 229, 0.15)',
                 flexShrink: 0
               }}
             >
@@ -139,14 +150,113 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
 
             <div className="brand-logo-text" style={{ display: 'flex', flexDirection: 'column', textAlign: 'left', lineHeight: 1.15 }}>
-              <span style={{ fontWeight: 900, fontSize: '1.18rem', letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
-                NCERT
-              </span>
-              <span style={{ color: 'var(--accent-primary, #4f46e5)', fontSize: '0.66rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '1px' }}>
-                by NextSem
+              <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                <span style={{ fontWeight: 900, fontSize: '1.22rem', letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
+                  NCERT
+                </span>
+                <span style={{
+                  fontSize: '0.62rem',
+                  fontWeight: 800,
+                  background: 'linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%)',
+                  color: '#ffffff',
+                  padding: '1px 6px',
+                  borderRadius: '4px',
+                  letterSpacing: '0.04em'
+                }}>
+                  PRO
+                </span>
+              </div>
+              <span style={{ color: 'var(--accent-primary, #4f46e5)', fontSize: '0.68rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '1px' }}>
+                StudyGuide • NextSem
               </span>
             </div>
           </div>
+        </div>
+
+        {/* Center / Right Section: Quick Navigation Links + Theme Switcher */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+          {/* Solutions Fast Link (Desktop/Tablet) */}
+          {onOpenSolutionsPage && (
+            <button
+              type="button"
+              onClick={onOpenSolutionsPage}
+              className="nav-link-btn"
+              style={{
+                background: 'transparent',
+                border: 'none',
+                color: 'var(--text-secondary)',
+                fontSize: '0.82rem',
+                fontWeight: 700,
+                cursor: 'pointer',
+                display: 'none',
+                alignItems: 'center',
+                gap: '5px',
+                padding: '6px 10px',
+                borderRadius: '8px',
+                transition: 'all 0.15s ease'
+              }}
+            >
+              <BookOpen size={15} />
+              <span>Solutions</span>
+            </button>
+          )}
+
+          {/* Academy Classes Fast Link (Desktop/Tablet) */}
+          {onOpenAcademyClasses && (
+            <button
+              type="button"
+              onClick={onOpenAcademyClasses}
+              className="nav-link-btn"
+              style={{
+                background: 'transparent',
+                border: 'none',
+                color: 'var(--text-secondary)',
+                fontSize: '0.82rem',
+                fontWeight: 700,
+                cursor: 'pointer',
+                display: 'none',
+                alignItems: 'center',
+                gap: '5px',
+                padding: '6px 10px',
+                borderRadius: '8px',
+                transition: 'all 0.15s ease'
+              }}
+            >
+              <Layers size={15} />
+              <span>Academy</span>
+            </button>
+          )}
+
+          {/* Theme Switcher Button */}
+          {onToggleTheme && (
+            <button
+              type="button"
+              onClick={onToggleTheme}
+              title={isDarkMode ? "Switch to Light Mode" : "Switch to Dark Mode"}
+              style={{
+                width: '38px',
+                height: '38px',
+                borderRadius: '12px',
+                background: isDarkMode ? 'rgba(255, 255, 255, 0.05)' : 'rgba(0, 0, 0, 0.04)',
+                border: isDarkMode ? '1px solid rgba(255, 255, 255, 0.1)' : '1px solid rgba(0, 0, 0, 0.08)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: isDarkMode ? '#f59e0b' : '#4f46e5',
+                cursor: 'pointer',
+                transition: 'all 0.2s ease',
+                flexShrink: 0
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.transform = 'scale(1.06)';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.transform = 'scale(1)';
+              }}
+            >
+              {isDarkMode ? <Sun size={18} /> : <Moon size={18} />}
+            </button>
+          )}
         </div>
 
       </div>

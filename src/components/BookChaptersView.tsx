@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import type { Chapter } from '../data/ncertData';
 import { savePdfBlobToDB } from '../utils/pdfStorage';
+import { checkChapterWorksheetAvailability } from '../utils/worksheetRegistry';
 import { 
   SHARED_NCERT_DRIVE_FOLDER_ID, 
   SHARED_NCERT_DRIVE_FOLDER_URL, 
@@ -649,6 +650,9 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
           const isPoorvi7Unit1 = ch.id === 'c7-eng-u1' || ch.id.includes('gepr101') || (ch.officialBookCode === 'gepr1' && ch.chapterNumber === 1) || ch.title.toLowerCase().includes('learning together') || ch.title.toLowerCase().includes('river spoke');
           const isScience9Ch6 = ch.id === 'c9-s-ch6' || ch.id.includes('iesc106') || (ch.officialBookCode === 'iesc1' && ch.chapterNumber === 6) || ch.title.toLowerCase().includes('forces affect motion') || (isScience && ch.chapterNumber === 6 && (titleUpper.includes('9') || titleUpper.includes('IX')));
           const isScience9Ch7 = ch.id === 'c9-s-ch7' || ch.id.includes('iesc107') || (ch.officialBookCode === 'iesc1' && ch.chapterNumber === 7) || (isScience && ch.chapterNumber === 7 && (titleUpper.includes('9') || titleUpper.includes('IX'))) || ch.title.toLowerCase() === 'motion';
+          const isHistory12Ch9 = ch.id === 'c12-hist-ch9' || ch.id.includes('lehs301') || (ch.officialBookCode === 'lehs3' && ch.chapterNumber === 9) || ch.title.toLowerCase().includes('colonialism and the countryside') || ch.title.includes('उपनिवेशवाद और देहात');
+          const isTSGrewal11Ch17 = ch.id === 'c11-acc-ch17-tsg' || ch.title.toLowerCase().includes('rectification') || (ch.chapterNumber === 17 && (titleUpper.includes('ACCOUNT') || titleUpper.includes('GREWAL')));
+          const isCuriosity7Ch10 = ch.id === 'c7-sci-ch10' || ch.id.includes('gecu110') || (ch.officialBookCode === 'gecu1' && ch.chapterNumber === 10) || ch.title.toLowerCase().includes('plants') || ch.title.includes('पादप');
           const isCuriosity7Ch9 = ch.id === 'c7-sci-ch9' || ch.id.includes('gecu109') || (ch.officialBookCode === 'gecu1' && ch.chapterNumber === 9) || (isScience && (titleUpper.includes('7') || titleUpper.includes('VII') || titleUpper.includes('CURIOSITY')) && ch.chapterNumber === 9);
           const isCuriosity7Ch7 = ch.id === 'c7-sci-ch7' || ch.id.includes('gecu107') || (ch.officialBookCode === 'gecu1' && ch.chapterNumber === 7) || ch.title.toLowerCase().includes('heat transfer');
           // Stage & Class Detection for Action Deck (Class 1 to 5: Worksheet, Class 6 to 12: Sample Paper)
@@ -728,6 +732,31 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         }}>
                           {unitBadgeText}
                         </span>
+
+                        {/* Chapter Worksheet Availability Badge */}
+                        {(() => {
+                          const ws = checkChapterWorksheetAvailability(ch);
+                          return (
+                            <span style={{
+                              fontSize: '0.66rem',
+                              fontWeight: 800,
+                              padding: '2px 8px',
+                              borderRadius: '6px',
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              gap: '4px',
+                              background: ws.available 
+                                ? 'linear-gradient(135deg, rgba(16, 185, 129, 0.18) 0%, rgba(5, 150, 105, 0.12) 100%)' 
+                                : 'rgba(148, 163, 184, 0.08)',
+                              color: ws.available ? '#10b981' : 'var(--text-muted)',
+                              border: ws.available 
+                                ? '1px solid rgba(16, 185, 129, 0.45)' 
+                                : '1px solid rgba(148, 163, 184, 0.2)'
+                            }}>
+                              {ws.available ? '✓ Worksheet Available' : '• Worksheet Coming Soon'}
+                            </span>
+                          );
+                        })()}
                       </div>
                       <span style={{ fontSize: isPrimaryKidMode ? '1.14rem' : '1rem', fontWeight: 900, color: 'var(--text-primary)', wordBreak: 'break-word', letterSpacing: isPrimaryKidMode ? '-0.01em' : 'normal' }}>
                         {displayTitleText}
@@ -2620,7 +2649,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         textAlign: 'center'
                       }}
                     >
-                      <span>🔑 Teacher Key (Solutions)</span>
+                      <span>🔑 Teacher Key (31p Solutions)</span>
                     </a>
                   </div>
 
@@ -2966,6 +2995,341 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                   >
                     <span>🔥 Ch 7: Heat Transfer in Nature — 20 Interactive Exam MCQs &amp; Solutions (Bilingual)</span>
                   </a>
+                </div>
+              ) : isHistory12Ch9 ? (
+                <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  {/* Primary 62-Page Complete In-Situ Interleaved Workbook Button */}
+                  <a
+                    href="/class12_history_ch1_part4_workbook.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(79, 70, 229, 0.15) 100%)',
+                      border: '1.5px solid #6366f1',
+                      color: '#818cf8',
+                      borderRadius: '10px',
+                      padding: '10px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.84rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      textDecoration: 'none',
+                      boxShadow: '0 4px 14px rgba(99, 102, 241, 0.25)'
+                    }}
+                  >
+                    <span>📐 Ch 1 Part 4: 24-Page In-Situ Interleaved Workbook (Text + Space)</span>
+                  </a>
+
+                  {/* Student Worksheet & Teacher Reference Buttons */}
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                    <a
+                      href="/class12_history_ch1_part4_worksheet.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(16, 185, 129, 0.12)',
+                        border: '1.5px solid #10b981',
+                        color: '#34d399',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>📝 Student Worksheet (31p)</span>
+                    </a>
+
+                    <a
+                      href="/class12_history_ch1_part4_teacher_reference.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(245, 158, 11, 0.12)',
+                        border: '1.5px solid #f59e0b',
+                        color: '#fbbf24',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>🔑 Teacher Key (Solutions)</span>
+                    </a>
+                  </div>
+
+                  {/* Quick Hindi Notes & Fill in the Blanks */}
+                  <a
+                    href="/notes/class12/history/ch-1_part-4_deccan_riots_commission_notes_hindi.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'rgba(217, 119, 6, 0.12)',
+                      border: '1px solid rgba(217, 119, 6, 0.4)',
+                      color: '#f59e0b',
+                      borderRadius: '8px',
+                      padding: '8px 12px',
+                      fontWeight: 800,
+                      fontSize: '0.8rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '6px',
+                      textDecoration: 'none'
+                    }}
+                  >
+                    <span>📜 Quick Hindi Notes + Fill in the Blanks</span>
+                  </a>
+
+                  {/* Inbuilt Chapter PDF Viewer */}
+                  <button
+                    onClick={() => {
+                      if (onOpenPdfReader) onOpenPdfReader(ch);
+                    }}
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'rgba(99, 102, 241, 0.1)',
+                      border: '1px solid rgba(99, 102, 241, 0.35)',
+                      color: '#818cf8',
+                      borderRadius: '8px',
+                      padding: '8px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.82rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <span>📖 Open Inbuilt Chapter PDF Viewer</span>
+                  </button>
+                </div>
+              ) : isTSGrewal11Ch17 ? (
+                <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  {/* Primary 72-page Interleaved Workbook Button */}
+                  <a
+                    href="/class11_accountancy_ch17_workbook.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(79, 70, 229, 0.15) 100%)',
+                      border: '1.5px solid #6366f1',
+                      color: '#818cf8',
+                      borderRadius: '10px',
+                      padding: '10px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.84rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      textDecoration: 'none',
+                      boxShadow: '0 4px 14px rgba(99, 102, 241, 0.25)'
+                    }}
+                  >
+                    <span>📐 TS Grewal Ch 17: 72-Page In-Situ Interleaved Workbook (Text + Space)</span>
+                  </a>
+
+                  {/* Student Worksheet & Teacher Reference Buttons */}
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                    <a
+                      href="/class11_accountancy_ch17_worksheet.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(16, 185, 129, 0.12)',
+                        border: '1.5px solid #10b981',
+                        color: '#34d399',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>📝 Student Worksheet (36p)</span>
+                    </a>
+
+                    <a
+                      href="/class11_accountancy_ch17_teacher_reference.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(245, 158, 11, 0.12)',
+                        border: '1.5px solid #f59e0b',
+                        color: '#fbbf24',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>🔑 Teacher Key (Solutions)</span>
+                    </a>
+                  </div>
+
+                  <button
+                    onClick={() => {
+                      if (onOpenPdfReader) onOpenPdfReader(ch);
+                    }}
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'rgba(99, 102, 241, 0.1)',
+                      border: '1px solid rgba(99, 102, 241, 0.35)',
+                      color: '#818cf8',
+                      borderRadius: '8px',
+                      padding: '8px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.82rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <span>📖 Open Inbuilt Chapter PDF Viewer</span>
+                  </button>
+                </div>
+              ) : isCuriosity7Ch10 ? (
+                <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  {/* Primary 32-page Interleaved Workbook Button */}
+                  <a
+                    href="/class7_science_ch10_workbook.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(79, 70, 229, 0.15) 100%)',
+                      border: '1.5px solid #6366f1',
+                      color: '#818cf8',
+                      borderRadius: '10px',
+                      padding: '10px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.84rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      textDecoration: 'none',
+                      boxShadow: '0 4px 14px rgba(99, 102, 241, 0.25)'
+                    }}
+                  >
+                    <span>📐 Ch 10: 32-Page In-Situ Interleaved Workbook (Text + Space)</span>
+                  </a>
+
+                  {/* Student Worksheet & Teacher Reference Buttons */}
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                    <a
+                      href="/class7_science_ch10_worksheet.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(16, 185, 129, 0.12)',
+                        border: '1.5px solid #10b981',
+                        color: '#34d399',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>📝 Student Worksheet (16p)</span>
+                    </a>
+
+                    <a
+                      href="/class7_science_ch10_teacher_reference.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(245, 158, 11, 0.12)',
+                        border: '1.5px solid #f59e0b',
+                        color: '#fbbf24',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>🔑 Teacher Key (Solutions)</span>
+                    </a>
+                  </div>
+
+                  <button
+                    onClick={() => {
+                      if (onOpenPdfReader) onOpenPdfReader(ch);
+                    }}
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'rgba(99, 102, 241, 0.1)',
+                      border: '1px solid rgba(99, 102, 241, 0.35)',
+                      color: '#818cf8',
+                      borderRadius: '8px',
+                      padding: '8px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.82rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <span>📖 Open Inbuilt Chapter PDF Viewer</span>
+                  </button>
                 </div>
               ) : isCuriosity7Ch9 ? (
                 <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
@@ -3453,6 +3817,83 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                 </div>
               ) : isChemistry12Ch7 ? (
                 <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  {/* Primary 68-page In-Situ Interleaved Workbook Button */}
+                  <a
+                    href="/class12_chemistry_ch7_workbook.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn"
+                    style={{
+                      width: '100%',
+                      background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, rgba(5, 150, 105, 0.18) 100%)',
+                      border: '1.5px solid #10b981',
+                      color: '#34d399',
+                      borderRadius: '10px',
+                      padding: '10px 14px',
+                      fontWeight: 800,
+                      fontSize: '0.84rem',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      textDecoration: 'none',
+                      boxShadow: '0 4px 14px rgba(16, 185, 129, 0.25)'
+                    }}
+                  >
+                    <span>🧪 Alcohols, Phenols &amp; Ethers: 68-Page In-Situ Interleaved Workbook (Text + Space)</span>
+                  </a>
+
+                  {/* Student Worksheet & Teacher Reference Buttons */}
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                    <a
+                      href="/class12_chemistry_ch7_worksheet.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(56, 189, 248, 0.12)',
+                        border: '1.5px solid #38bdf8',
+                        color: '#38bdf8',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>📝 Student Worksheet (34p)</span>
+                    </a>
+
+                    <a
+                      href="/class12_chemistry_ch7_teacher_reference.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(245, 158, 11, 0.12)',
+                        border: '1.5px solid #f59e0b',
+                        color: '#fbbf24',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>🔑 Teacher Key (34p)</span>
+                    </a>
+                  </div>
+
                   <a
                     href="/chemistry-class12-alcohols-phenols-ethers-page3-6.html?class=12&subject=c12-chemistry&book=part-2"
                     className="btn"

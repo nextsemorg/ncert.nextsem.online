@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>NCERT Class 11 History Ch 1 - Worksheet 2 (मेसोपोटामिया और उसका भूगोल)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: 595.28pt 841.89pt;
+      margin: 12pt 16pt;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', -apple-system, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      width: 563.28pt;
+      height: 817.89pt;
+      margin: 0 auto;
+    }
+
+    .worksheet-page {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Master Top Header with NS Badge + NCERT Text */
+    .master-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 5pt 10pt;
+      background: #ffffff;
+      margin-bottom: 8pt;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10pt;
+    }
+    .header-logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .header-logo-badge {
+      width: 38pt;
+      height: 24pt;
+      background: #07141f;
+      border: 1.5pt solid #10b981;
+      border-radius: 6pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1pt;
+    }
+    .logo-n {
+      color: #00d084;
+      font-weight: 900;
+      font-size: 15pt;
+      line-height: 1;
+      font-family: -apple-system, sans-serif;
+    }
+    .logo-s {
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 15pt;
+      line-height: 1;
+      font-family: -apple-system, sans-serif;
+    }
+    .logo-ncert-text {
+      font-size: 6.5pt;
+      font-weight: 900;
+      letter-spacing: 2pt;
+      color: #000000;
+      margin-top: 1pt;
+      text-align: center;
+    }
+    .header-titles {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+    .header-main-title {
+      font-size: 11pt;
+      font-weight: 900;
+      letter-spacing: 0.2pt;
+      color: #000000;
+    }
+    .header-sub-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #334155;
+    }
+    .header-badges {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3pt;
+    }
+    .header-pill {
+      background: #000000;
+      color: #ffffff;
+      font-size: 7.5pt;
+      font-weight: 800;
+      padding: 2.5pt 8pt;
+      border-radius: 4pt;
+    }
+    .header-meta {
+      font-size: 7.5pt;
+      font-weight: 800;
+      color: #000000;
+    }
+
+    /* Student Meta Row */
+    .student-meta-strip {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1.2pt solid #000000;
+      padding-bottom: 4pt;
+      margin-bottom: 8pt;
+      font-size: 8.5pt;
+      font-weight: 700;
+    }
+    .meta-field {
+      border-bottom: 1pt dashed #000000;
+      display: inline-block;
+      width: 110pt;
+    }
+
+    /* Content Area */
+    .content-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Question Box */
+    .q-container {
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 7pt 10pt;
+      margin-bottom: 8pt;
+      background: #ffffff;
+    }
+    .q-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1pt solid #cbd5e1;
+      padding-bottom: 3.5pt;
+      margin-bottom: 5pt;
+    }
+    .q-title {
+      font-size: 9pt;
+      font-weight: 900;
+      color: #000000;
+    }
+    .q-score {
+      font-size: 8pt;
+      font-weight: 800;
+      background: #000000;
+      color: #ffffff;
+      padding: 1.5pt 7pt;
+      border-radius: 3pt;
+    }
+    .q-body {
+      font-size: 8.5pt;
+      font-weight: 700;
+      line-height: 1.38;
+      color: #0f172a;
+      margin-bottom: 5pt;
+      text-align: justify;
+    }
+
+    .hint-box {
+      background: #f0fdf4;
+      border-left: 3pt solid #10b981;
+      padding: 4pt 7pt;
+      border-radius: 0 4pt 4pt 0;
+      font-size: 8pt;
+      line-height: 1.32;
+      color: #14532d;
+      margin-bottom: 5pt;
+    }
+
+    .starter-box {
+      background: #fffbeb;
+      border-left: 3pt solid #f59e0b;
+      padding: 4pt 7pt;
+      border-radius: 0 4pt 4pt 0;
+      font-size: 8pt;
+      line-height: 1.34;
+      color: #78350f;
+    }
+
+    /* Ruled Writing Lines (18 Full Lines) */
+    .writing-lines-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 4pt 0;
+      min-height: 380pt;
+    }
+    .ruled-line {
+      width: 100%;
+      height: 20pt;
+      border-bottom: 1pt dashed #94a3b8;
+    }
+
+    /* Footer */
+    .page-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1.2pt solid #000000;
+      padding-top: 4pt;
+      margin-top: 6pt;
+      font-size: 8pt;
+      font-weight: 700;
+      color: #334155;
+    }
+  </style>
+</head>
+<body>
+  <div class="worksheet-page">
+    
+    <!-- Header -->
+    <header class="master-header">
+      <div class="header-left">
+        <div class="header-logo-container">
+          <div class="header-logo-badge">
+            <span class="logo-n">N</span>
+            <span class="logo-s">S</span>
+          </div>
+          <span class="logo-ncert-text">WORKSHEET</span>
+        </div>
+
+        <div class="header-titles">
+          <div class="header-main-title">NEXTSEM STUDYGUIDE | NCERT CLASS 11 HISTORY (इतिहास)</div>
+          <div class="header-sub-title">विषय 1: लेखन कला और शहरी जीवन • कार्यपत्रक 2: मेसोपोटामिया और उसका भूगोल</div>
+        </div>
+      </div>
+
+      <div class="header-badges">
+        <span class="header-pill">RIGHT FACING PAGE (पृष्ठ 6)</span>
+        <span class="header-meta">दीर्घ उत्तरीय अभ्यास (150 शब्द) | पूर्णांक: 10 अंक</span>
+      </div>
+    </header>
+
+    <!-- Student Info Row -->
+    <div class="student-meta-strip">
+      <span>विद्यार्थी का नाम: <span class="meta-field"></span></span>
+      <span>अनुक्रमांक (Roll No): <span class="meta-field" style="width: 80pt;"></span></span>
+      <span>दिनांक: <span class="meta-field" style="width: 80pt;"></span></span>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-area">
+      
+      <!-- Question Card directly linked to Facing Left Page 3 -->
+      <div class="q-container">
+        <div class="q-head-row">
+          <span class="q-title">प्रश्न 2 [भौगोलिक स्थिति, दजला-फरात नदियां एवं कृषि अधिशेष]:</span>
+          <span class="q-score">10 अंक | शब्द सीमा: 150 शब्द</span>
+        </div>
+
+        <div class="q-body">
+          <strong>बाएं पृष्ठ (NCERT पाठ्यपुस्तक पृष्ठ 3: "मेसोपोटामिया और उसका भूगोल")</strong> के आधार पर विस्तृत वर्णन कीजिए कि इराक की भौगोलिक विविधता किस प्रकार की है? दजला और फरात नदियों की भूमिका स्पष्ट करते हुए व्याख्या कीजिए कि कैसे एक शुष्क रेगिस्तानी क्षेत्र होने के बावजूद दक्षिणी मेसोपोटामिया में विश्व की सर्वाधिक उत्पादक कृषि संभव हुई और इसने प्रारंभिक शहरीकरण को जन्म दिया? (150 शब्द)
+        </div>
+
+        <div class="hint-box">
+          💡 <strong>मुख्य बिंदु (Hints):</strong> 'मेसोपोटामिया' यूनानी शब्द (मेसोस + पोटेमोस = दो नदियों के बीच की भूमि) • वर्तमान इराक गणराज्य • पूर्वोत्तर में हरे-भरे मैदान व पर्वत श्रृंखलाएं • उत्तर में स्टेपी घास के मैदान (पशुपालन) • पूर्व में दजला की सहायक नदियां • दक्षिण में शुष्क रेगिस्तान जहां दजला और फरात बाढ़ के साथ उपजाऊ बारीक गाद (सिल्ट) लाती हैं • नहरों द्वारा गेहूं, जौ, मटर व मसूर की भरपूर पैदावार • कृषि अधिशेष (Surplus) से शहरों का उदय।
+        </div>
+
+        <div class="starter-box">
+          ✍️ <strong>उत्तर की शुरुआत (पूर्व-लिखित संकेत):</strong> प्रस्तुत पाठ्यपुस्तक पृष्ठ से ज्ञात होता है कि मेसोपोटामिया (वर्तमान इराक) की भौगोलिक स्थिति अत्यधिक विविधतापूर्ण है। यह नाम यूनानी भाषा के दो शब्दों 'मेसोस' (मध्य) और 'पोटेमोस' (नदी) से मिलकर बना है, जिसका अर्थ दो नदियों—दजला और फरात के बीच का उपजाऊ भूभाग है। यद्यपि इसका दक्षिणी भाग एक शुष्क मरुस्थल था, फिर भी उत्तरी पहाड़ों से बहकर आने वाली नदियां जब बाढ़ लाती थीं, तब...
+        </div>
+      </div>
+
+      <!-- Ruled Writing Lines for 150-Word Descriptive Answer (18 Full Lines) -->
+      <div class="writing-lines-container">
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <span>नेक्स्टसेम स्टडीगाइड | ncert.nextsem.online | कक्षा 11 इतिहास — मेसोपोटामिया और उसका भूगोल</span>
+      <span>प्रिन्ट हेतु आदर्श A4 कार्यपुस्तिका | दायां पृष्ठ (Right Page 6)</span>
+    </footer>
+
+  </div>
+</body>
+</html>

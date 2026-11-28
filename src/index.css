@@ -812,3 +812,19 @@ html, body {
   }
 }
 
+/* ═══════════════════════════════════════════════════════════════════════
+   🌟 LEFT SIDEBAR RESPONSIVE WORKSPACE (Mobile & Desktop)
+   ═══════════════════════════════════════════════════════════════════════ */
+@media (max-width: 900px) {
+  .nextsem-dashboard-workspace {
+    grid-template-columns: 1fr !important;
+  }
+  .nextsem-stage-leftsidebar {
+    display: none !important;
+  }
+  .mobile-stage-trigger-bar {
+    display: flex !important;
+  }
+}
+
+

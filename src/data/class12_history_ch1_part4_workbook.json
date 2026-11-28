@@ -1,0 +1,345 @@
+{
+  "subject": "NCERT Class 12 History (Themes in Indian History - Part III)",
+  "chapter": "Theme 10 / Ch 1: Colonialism and the Countryside (Section 3 & 4)",
+  "title": "A Revolt in the Countryside & The Deccan Riots Commission",
+  "themeColor": { "r": 0.55, "g": 0.27, "b": 0.07 },
+  "accentColor": { "r": 0.85, "g": 0.47, "b": 0.03 },
+  "sheets": [
+    {
+      "sheetNumber": 1,
+      "textbookPage": 246,
+      "pdfPageIndex": 19,
+      "section": "3. A Revolt in the Countryside & 3.1 Account books are burnt",
+      "target": "Peasant anger, market village of Supa (12 May 1875), burning of bahi khatas and bonds.",
+      "q1": {
+        "title": "Q1 (Recall & Chronology)",
+        "marks": "3 Marks",
+        "question": "Where and when did the Deccan peasant revolt begin? What immediate action was taken by ryots against the shopkeepers and sahukars?",
+        "hint": "Identify the market centre in Poona district and specify what was burnt in the village streets.",
+        "solution": "The revolt began on 12 May 1875 at Supa, a large market village in Poona (Pune) district. Ryots gathered from surrounding rural areas, attacked sahukars, demanded bahi khatas (account books) and debt bonds, burnt them publicly in streets, and looted grain shops."
+      },
+      "q2": {
+        "title": "Q2 (Conceptual Analysis)",
+        "marks": "4 Marks",
+        "question": "Why did British colonial officials view the 1875 Deccan uprising with severe anxiety and alarm?",
+        "hint": "Recall the historical context of 1857 and official fear of peasant rebellion escalating into mutiny.",
+        "solution": "British officials saw the spectre of 1857 in the revolt. Peasant attacks spread rapidly across Ahmednagar and 30+ villages over 6,500 sq km. To prevent another widespread mutiny, police posts and military patrols were immediately established in affected villages."
+      },
+      "q3": {
+        "title": "Q3 (Source-Based Investigation)",
+        "marks": "3 Marks",
+        "question": "Based on Source 7 (District Magistrate of Poona, 16 May 1875), examine the estimated property loss and the specific items destroyed at Supa.",
+        "hint": "Compare the official estimated loss of Rs 25,000 with the moneylenders' claim of over Rs 1 lakh.",
+        "solution": "The Magistrate reported one moneylender house burnt, a dozen broken into, and account papers, debt bonds, grains, and cloth burnt in street heaps. Estimated loss was Rs 25,000 (though moneylenders claimed >Rs 1 lakh), and stolen goods worth Rs 2,000 were recovered."
+      }
+    },
+    {
+      "sheetNumber": 2,
+      "textbookPage": 247,
+      "pdfPageIndex": 20,
+      "section": "3.2 A new revenue system (The Bombay Deccan)",
+      "target": "Ricardian economic theory, abandonment of Permanent Settlement, and introduction of Ryotwari system.",
+      "q1": {
+        "title": "Q1 (Recall & Terminology)",
+        "marks": "3 Marks",
+        "question": "Why was the Permanent Settlement of Bengal NOT extended to the Bombay Deccan?",
+        "hint": "Explain David Ricardo's economic doctrine of rent and the colonial state's desire for unearned land surplus.",
+        "solution": "By the 1820s, British economists influenced by David Ricardo argued that Permanent Settlement allowed zamindars to pocket agricultural surplus (unearned rent) while government revenue remained stagnant. In new territories, the British insisted on directly taxing the peasant."
+      },
+      "q2": {
+        "title": "Q2 (Comparative Understanding)",
+        "marks": "4 Marks",
+        "question": "How did the Ryotwari settlement in Bombay differ fundamentally from the Permanent Settlement of Bengal?",
+        "hint": "Focus on who the state negotiated with directly and whether revenue rates were fixed forever or revised periodically.",
+        "solution": "1. Direct Settlement: Revenue was assessed directly with the cultivator (ryot) without zamindar intermediaries.\n2. Periodic Re-survey: Unlike Bengal where demand was fixed in perpetuity, Bombay Deccan lands were resurveyed every 30 years and revenue rates were escalated."
+      },
+      "q3": {
+        "title": "Q3 (Evaluation)",
+        "marks": "3 Marks",
+        "question": "What principles determined the revenue demand under the Ryotwari assessment of the 1820s?",
+        "hint": "Assessment based on soil quality, estimated average yield, and proportion claimed by the colonial state.",
+        "solution": "Revenue collectors surveyed land, estimated the average productivity of different soils, calculated the revenue-paying capacity of the ryot, and fixed a high proportion (often 50% or more) as the state share, regardless of crop harvest fluctuations."
+      }
+    },
+    {
+      "sheetNumber": 3,
+      "textbookPage": 248,
+      "pdfPageIndex": 21,
+      "section": "3.3 Revenue demand and peasant debt (1820s-1830s)",
+      "target": "Harshness of the first settlement, agricultural depression, drought, and migration of peasants.",
+      "q1": {
+        "title": "Q1 (Recall)",
+        "marks": "3 Marks",
+        "question": "Describe the economic conditions of the Bombay Deccan during the 1820s and early 1830s.",
+        "hint": "Mention falling agricultural prices, severe drought of 1832-34, and rigid tax collection.",
+        "solution": "The first settlement demanded exorbitant revenue at a time when agricultural crop prices plunged after 1820. Severe droughts in 1832-34 wiped out one-third of cattle and half the human population, leaving peasants without food, seeds, or money to pay taxes."
+      },
+      "q2": {
+        "title": "Q2 (Conceptual Cause & Effect)",
+        "marks": "4 Marks",
+        "question": "Why were peasants forced to abandon their villages and become dependent on moneylenders during this period?",
+        "hint": "Highlight the consequences of non-payment of taxes under British revenue law.",
+        "solution": "Revenue collectors strictly demanded payment on schedule without remission. To avoid seizure of crops, cattle, and land by the state, ryots borrowed from sahukars. When unable to pay, peasants deserted villages and fled to neighbouring territories."
+      },
+      "q3": {
+        "title": "Q3 (Data Analysis)",
+        "marks": "3 Marks",
+        "question": "How did unpaid revenue balances mount in the Bombay Deccan by 1832?",
+        "hint": "Over 65% of revenue in certain collectorates remained unpaid.",
+        "solution": "In Solapur and Poona, unpaid revenue balances exceeded 60% to 65% of the total demand. Peasants lived on subsistence roots and berries, demonstrating the absolute collapse of the rural agrarian economy under rigid British taxation."
+      }
+    },
+    {
+      "sheetNumber": 4,
+      "textbookPage": 249,
+      "pdfPageIndex": 22,
+      "section": "3.3 Agrarian recovery of the 1840s & expansion of cultivation",
+      "target": "Moderation of revenue rates, price recovery after 1845, and expansion of acreage.",
+      "q1": {
+        "title": "Q1 (Recall)",
+        "marks": "3 Marks",
+        "question": "What corrective measures were taken by the British administration in the mid-1840s to revive the Deccan agrarian economy?",
+        "hint": "British realization of exorbitant 1820s assessments and subsequent moderation of revenue demand.",
+        "solution": "British officials realized that the 1820s settlement was exorbitant and ruined cultivation. In the mid-1840s, revenue demand was moderated, enabling ryots to expand cultivation, bring waste lands under plough, and benefit from steady price recovery."
+      },
+      "q2": {
+        "title": "Q2 (Agrarian Dynamics)",
+        "marks": "4 Marks",
+        "question": "Why did agricultural expansion in the Deccan require ryots to borrow even more from moneylenders?",
+        "hint": "Expenditure needed for ploughs, bullocks, seeds, clearing land, and marriage/subsistence expenses.",
+        "solution": "Bringing new scrubland into cultivation required capital: purchasing bullocks, iron ploughs, clearing land, and hiring labour. Since ryots possessed negligible savings, every step of agricultural expansion pushed them further into the credit network of sahukars."
+      },
+      "q3": {
+        "title": "Q3 (Critical Thinking)",
+        "marks": "3 Marks",
+        "question": "Explain how agricultural recovery paradoxically deepened peasant vulnerability in the Bombay Deccan.",
+        "hint": "Increased acreage brought larger total debts without guaranteeing security during future price drops.",
+        "solution": "While acreage expanded, it was funded by debt. Peasants did not own working capital. Any future disruption in global markets or local rainfall would instantly expose them to catastrophic financial ruin and debt default."
+      }
+    },
+    {
+      "sheetNumber": 5,
+      "textbookPage": 250,
+      "pdfPageIndex": 23,
+      "section": "3.4 Then came the cotton boom (1861)",
+      "target": "American Civil War, disruption of raw cotton to Lancashire, and Indian Cotton Supply Association.",
+      "q1": {
+        "title": "Q1 (Recall & Global Context)",
+        "marks": "3 Marks",
+        "question": "How did the American Civil War (1861) transform Britain's dependence on Indian cotton?",
+        "hint": "Blockade of Confederate slave ports in USA and panic among Lancashire textile mill owners.",
+        "solution": "Before 1861, 75% of British raw cotton came from America. The outbreak of Civil War cut American imports to under 3%. British manufacturers frantically turned to India, which possessed suitable soil, climate, and cheap labour to supply Lancashire mills."
+      },
+      "q2": {
+        "title": "Q2 (Institutional Development)",
+        "marks": "4 Marks",
+        "question": "What initiatives were taken by British commercial interests to stimulate cotton cultivation in Maharashtra?",
+        "hint": "Creation of Cotton Supply Association (1857) and Manchester Cotton Company (1859).",
+        "solution": "British industrialists founded the Cotton Supply Association (1857) and Manchester Cotton Company (1859). They pressurized the colonial state to develop railways, roads, and financial credit pipelines to extract raw cotton from interior Deccan districts."
+      },
+      "q3": {
+        "title": "Q3 (Source-Based Reflection)",
+        "marks": "3 Marks",
+        "question": "What vision was expressed by the Bombay Gazette in 1861 regarding India's role in the world cotton trade?",
+        "hint": "Supplanting the Slave States of America as the permanent raw material feeder of Lancashire.",
+        "solution": "The Bombay Gazette editor boldly asked: 'What can prevent India from supplanting the Slave States as the feeder of Lancashire?' Merchants believed India would capture global cotton dominance permanently."
+      }
+    },
+    {
+      "sheetNumber": 6,
+      "textbookPage": 251,
+      "pdfPageIndex": 24,
+      "section": "3.4 Credit flood in Deccan villages & expansion of cotton acreage",
+      "target": "Advance credit of Rs 100 per acre, doubling of cotton acreage (1860-1864), and rich vs poor ryots.",
+      "q1": {
+        "title": "Q1 (Recall)",
+        "marks": "3 Marks",
+        "question": "How did sahukars and urban merchants distribute credit in Deccan villages during the cotton boom?",
+        "hint": "Advance advances given of Rs 100 for every acre planted with cotton.",
+        "solution": "Urban export merchants gave advances to rural sahukars, who in turn advanced up to Rs 100 per acre to cultivators planting cotton. Credit was virtually limitless, and long-term loans were eagerly offered without stringent security."
+      },
+      "q2": {
+        "title": "Q2 (Social Differentiation)",
+        "marks": "4 Marks",
+        "question": "Did all peasants benefit equally from the cotton boom between 1860 and 1864? Justify with examples.",
+        "hint": "Contrast the prosperity of rich peasants with the mounting debt burden of marginal ryots.",
+        "solution": "No. A few rich ryots accumulated surplus and bought gold and bullocks. But for the vast majority of small peasants, the cotton boom meant replacing food crops with cotton and borrowing heavily. When the boom collapsed, they were left with crushing debt."
+      },
+      "q3": {
+        "title": "Q3 (Statistical Evidence)",
+        "marks": "3 Marks",
+        "question": "State the statistical increase in cotton acreage in the Bombay Deccan between 1860 and 1864.",
+        "hint": "Cotton acreage doubled, accounting for over 30% of total cultivated area.",
+        "solution": "Between 1860 and 1864, cotton acreage doubled in Bombay Deccan. In districts like Khandesh and Dharwar, cotton occupied over one-third of the total cultivated land, drastically shrinking acreage under foodgrains."
+      }
+    },
+    {
+      "sheetNumber": 7,
+      "textbookPage": 252,
+      "pdfPageIndex": 25,
+      "section": "3.5 Credit dries up (1865) & dramatic revenue enhancement",
+      "target": "End of Civil War, collapse of cotton prices, contraction of credit, and 50-100% tax hike in new settlement.",
+      "q1": {
+        "title": "Q1 (Recall)",
+        "marks": "3 Marks",
+        "question": "What happened to the Deccan cotton economy when the American Civil War ended in 1865?",
+        "hint": "Resumption of American cotton exports, collapse of Indian export demand, and plummeting prices.",
+        "solution": "With the end of the Civil War in 1865, American cotton production revived and Indian exports to Britain crashed. Cotton prices slid sharply, merchants faced bankruptcy, and sahukars stopped giving advances to peasants."
+      },
+      "q2": {
+        "title": "Q2 (Structural Crisis)",
+        "marks": "4 Marks",
+        "question": "Why did the British colonial government enhance revenue demand by 50% to 100% at the worst possible moment?",
+        "hint": "Expiration of the 30-year settlement period and rigid Ricardian reassessment rules.",
+        "solution": "The 30-year term of the 1830s settlement expired in the late 1860s. British revenue officials, assessing based on peak boom prices, dramatically hiked revenue by 50% to 100%. They refused to reduce rates even when cotton prices crashed."
+      },
+      "q3": {
+        "title": "Q3 (Critical Evaluation)",
+        "marks": "3 Marks",
+        "question": "How did the refusal of sahukars to extend loans trigger a catastrophic agrarian crisis?",
+        "hint": "Peasants unable to pay tax or maintain subsistence faced land and cattle confiscation.",
+        "solution": "Without cash from crop sales and with moneylenders refusing credit, ryots could not pay government revenue or feed families. The moneylender's refusal was seen not just as economic hardship, but as an existential betrayal of traditional moral duty."
+      }
+    },
+    {
+      "sheetNumber": 8,
+      "textbookPage": 253,
+      "pdfPageIndex": 26,
+      "section": "3.6 The experience of injustice & deeds of hire",
+      "target": "Violation of customary interest norms (damdupat), deeds of hire for bullocks and carts, and judicial bias.",
+      "q1": {
+        "title": "Q1 (Recall)",
+        "marks": "3 Marks",
+        "question": "What traditional customary norm governed moneylender interest rates in pre-colonial India?",
+        "hint": "The principle of damdupat: total interest could never exceed the principal amount.",
+        "solution": "Traditional custom dictated that accumulated interest could not exceed the principal loan amount (rule of damdupat). Under British rule, this moral restraint broke down, and the Deccan Riots Commission recorded cases of over Rs 2,000 interest charged on a Rs 100 loan."
+      },
+      "q2": {
+        "title": "Q2 (Source Investigation: Source 9)",
+        "marks": "4 Marks",
+        "question": "Examine the concept and oppressive nature of a 'deed of hire' signed by indebted peasants.",
+        "hint": "Peasants forced to sell their own bullocks and carts to the moneylender and pay rent to use them.",
+        "solution": "When debts mounted, peasants were forced to transfer ownership of their bullocks and carts to the moneylender on paper. To continue cultivation, the peasant signed a 'deed of hire', paying daily/monthly rent to use animals that were originally his own."
+      },
+      "q3": {
+        "title": "Q3 (Legal Critique)",
+        "marks": "3 Marks",
+        "question": "Why were British colonial courts viewed by peasants as instruments of moneylender tyranny?",
+        "hint": "British contract law enforced written deeds rigidly without investigating fraudulent interest rates.",
+        "solution": "British courts operated strictly on written contracts and signed deeds. Judges automatically ruled in favour of moneylenders who possessed signed documents, ignoring peasant illiteracy, extortionate interest, and forgery."
+      }
+    },
+    {
+      "sheetNumber": 9,
+      "textbookPage": 254,
+      "pdfPageIndex": 27,
+      "section": "3.6 Limitation Law of 1859 & manipulation of debt bonds",
+      "target": "Three-year limitation rule, forging of new bonds, compound interest, and fear of the written word.",
+      "q1": {
+        "title": "Q1 (Recall)",
+        "marks": "3 Marks",
+        "question": "What was the Limitation Law of 1859, and how did sahukars manipulate it against ryots?",
+        "hint": "Bonds valid for 3 years; moneylenders forced ryots to sign a new bond compounding unpaid interest.",
+        "solution": "Passed in 1859 to check accumulation of debt, it declared bonds valid for only 3 years. Sahukars twisted this law by forcing ryots to sign a fresh bond every 3 years, turning the unpaid interest and principal into a brand new compounded principal."
+      },
+      "q2": {
+        "title": "Q2 (Fraudulent Practices: Source 10)",
+        "marks": "4 Marks",
+        "question": "List four fraudulent practices commonly employed by moneylenders as revealed before the Commission.",
+        "hint": "Refusal of receipts, fictitious figures, under-valuing harvest, and blank thumbprints.",
+        "solution": "1. Refused to issue receipts when peasants paid installments.\n2. Entered false, inflated figures in debt bonds.\n3. Acquired standing crops at arbitrary, depressed prices.\n4. Took blank thumb impressions on unfilled legal paper."
+      },
+      "q3": {
+        "title": "Q3 (Psychological Impact)",
+        "marks": "3 Marks",
+        "question": "Explain the phrase 'Peasants came to fear the written word' in colonial rural society.",
+        "hint": "Illiterate ryots had no understanding of inserted clauses and saw documents as tools of dispossession.",
+        "solution": "Illiterate peasants could not read English or Marathi legalese. They realized every signed paper resulted in losing their land, bullocks, or dignity. The written word ceased to be a symbol of agreement and became an instrument of bondage."
+      }
+    },
+    {
+      "sheetNumber": 10,
+      "textbookPage": 255,
+      "pdfPageIndex": 28,
+      "section": "4. The Deccan Riots Commission (1875-1878)",
+      "target": "Government of India pressure, submission of report to Parliament in 1878, and types of historical evidence.",
+      "q1": {
+        "title": "Q1 (Recall)",
+        "marks": "3 Marks",
+        "question": "Why did the Government of India compel the Government of Bombay to set up an inquiry commission?",
+        "hint": "Memory of 1857 revolt and fear of rural peasant uprising spreading across western India.",
+        "solution": "While Bombay Government dismissed the Supa revolt as minor unrest, the Government of India, haunted by the 1857 Mutiny, pressured Bombay authorities to constitute an official Commission of Enquiry to investigate the root causes of the rebellion."
+      },
+      "q2": {
+        "title": "Q2 (Historical Sources)",
+        "marks": "4 Marks",
+        "question": "What primary sources were collected by the Deccan Riots Commission for the study of agrarian history?",
+        "hint": "Statements of ryots, sahukars, eyewitnesses, statistical tables on prices, and collector dispatches.",
+        "solution": "1. Depositions: Recorded statements of ryots, sahukars, and eyewitnesses.\n2. Statistics: Compiled quantitative data on revenue rates, market prices, and interest charges across districts.\n3. Administrative Reports: Collated memoranda and dispatches sent by District Collectors."
+      },
+      "q3": {
+        "title": "Q3 (Chronology & Outcome)",
+        "marks": "3 Marks",
+        "question": "When was the Deccan Riots Report presented to the British Parliament, and what legislative act followed in 1879?",
+        "hint": "Presented in 1878; followed by Deccan Agriculturists Relief Act of 1879.",
+        "solution": "The report was presented to the British Parliament in 1878. Following its recommendations, the colonial government passed the Deccan Agriculturists Relief Act of 1879, which restricted land alienation and prohibited imprisonment of ryots for debt."
+      }
+    },
+    {
+      "sheetNumber": 11,
+      "textbookPage": 255,
+      "pdfPageIndex": 28,
+      "section": "4. The Deccan Riots Commission (Official Bias & Historiography)",
+      "target": "Official bias, reluctance to admit revenue guilt, and methodology of cross-examining colonial records.",
+      "q1": {
+        "title": "Q1 (Historiographical Critique)",
+        "marks": "3 Marks",
+        "question": "What specific question was the Commission asked to judge regarding government revenue demand?",
+        "hint": "Whether high government revenue assessment was the root cause of the peasant rebellion.",
+        "solution": "The Commission was specifically instructed to judge whether the level of government revenue demand caused the revolt. The Commission reported that government revenue was not the cause, placing the entire blame on greedy moneylenders."
+      },
+      "q2": {
+        "title": "Q2 (Colonial Mindset)",
+        "marks": "4 Marks",
+        "question": "Why was there a persistent reluctance in colonial official records to admit popular discontent was caused by state action?",
+        "hint": "Need to legitimize British governance as benevolent and protect imperial tax revenues.",
+        "solution": "Admitting that excessive taxation caused peasant riots would challenge the moral legitimacy of British rule and force revenue reductions that would hurt imperial finances. By scapegoating sahukars, the colonial state positioned itself as a benevolent protector of ryots."
+      },
+      "q3": {
+        "title": "Q3 (Methodological Principle)",
+        "marks": "3 Marks",
+        "question": "How should modern historians utilize official colonial reports like the Deccan Riots Report?",
+        "hint": "Juxtaposing official claims with newspapers, unofficial accounts, court records, and oral traditions.",
+        "solution": "Historians must not accept official reports as unvarnished truth. They must read between the lines, identify colonial biases, and cross-reference official claims against vernacular newspapers, unofficial accounts, legal petitions, and oral memories."
+      }
+    },
+    {
+      "sheetNumber": 12,
+      "textbookPage": 256,
+      "pdfPageIndex": 29,
+      "section": "Review & Timeline (Themes in Indian History - Part III)",
+      "target": "Comprehensive timeline from 1765 Diwani to 1875 Deccan revolt, and NCERT Board Exam questions.",
+      "q1": {
+        "title": "Q1 (Comprehensive Timeline Match)",
+        "marks": "3 Marks",
+        "question": "Match the following historical events with their correct years: (a) 1818, (b) 1859, (c) 1861, (d) 1875.",
+        "hint": "First Bombay settlement, Limitation Law, Cotton boom begins, Ryots in Deccan villages rebel.",
+        "solution": "(a) 1818: First revenue settlement in Bombay Deccan.\n(b) 1859: Limitation Law passed by British Government.\n(c) 1861: American Civil War begins; cotton boom in Deccan.\n(d) 1875: Ryots in Supa and Deccan villages rebel."
+      },
+      "q2": {
+        "title": "Q2 (NCERT Textbook Question 5)",
+        "marks": "4 Marks",
+        "question": "Synthesize the four primary factors that explain the fury of Deccan ryots against moneylenders.",
+        "hint": "1. Collapse of cotton prices; 2. Denial of loans; 3. Fraudulent bonds; 4. Loss of land and status.",
+        "solution": "1. Sudden withdrawal of credit after 1865.\n2. Exorbitant interest rates violating customary damdupat.\n3. Fraudulent manipulation of deeds under the 1859 Limitation Law.\n4. Dispossession of ancestral lands, carts, and cattle through court enforcement."
+      },
+      "q3": {
+        "title": "Q3 (NCERT Question 9)",
+        "marks": "3 Marks",
+        "question": "In one paragraph, summarize why official colonial sources must be handled with utmost critical caution.",
+        "hint": "Reflects official concerns, justifies policies, ignores peasant voices, and suppresses evidence of state coercion.",
+        "solution": "Official reports reflect the anxieties and self-justifications of the ruling elite. They systematically downplay government coercion, blame indigenous intermediaries, and view peasants through stereotypes of ignorance or criminality, requiring rigorous historical cross-examination."
+      }
+    }
+  ]
+}

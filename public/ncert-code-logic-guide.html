@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NCERT 5-Letter Book Code & Serving Logic | NextSem Master Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Fira+Code:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-base: #0b0f19;
+      --bg-card: #131b2e;
+      --bg-elevated: #1a253e;
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+      --pink: #ec4899;
+      --blue: #0ea5e9;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+
+    /* Header Banner */
+    .hero-header {
+      text-align: center;
+      padding: 40px 20px;
+      background: radial-gradient(circle at top, rgba(79, 70, 229, 0.25) 0%, transparent 70%);
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(79, 70, 229, 0.15);
+      border: 1px solid rgba(79, 70, 229, 0.4);
+      color: #818cf8;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      color: var(--text-muted);
+      font-size: clamp(0.95rem, 2vw, 1.15rem);
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* Interactive Formula Card */
+    .formula-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px 24px;
+      margin-bottom: 32px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .code-deconstruct-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+      margin: 24px 0;
+    }
+
+    .deconstruct-card {
+      background: var(--bg-elevated);
+      border-radius: 14px;
+      padding: 18px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      text-align: center;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .deconstruct-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .pos-pill {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .char-box {
+      font-family: 'Fira Code', monospace;
+      font-size: 2.2rem;
+      font-weight: 900;
+      border-radius: 10px;
+      padding: 6px;
+      margin: 6px 0 10px;
+      display: inline-block;
+      min-width: 65px;
+    }
+
+    .box-class { background: rgba(79, 70, 229, 0.2); color: #818cf8; border: 1px solid #4f46e5; }
+    .box-lang { background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid #10b981; }
+    .box-subj { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid #f59e0b; }
+    .box-part { background: rgba(236, 72, 153, 0.2); color: #f472b6; border: 1px solid #ec4899; }
+
+    .char-desc {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .char-detail {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* Interactive Live Tester Simulator */
+    .simulator-card {
+      background: linear-gradient(135deg, rgba(79, 70, 229, 0.12) 0%, rgba(16, 185, 129, 0.08) 100%);
+      border: 1px solid rgba(79, 70, 229, 0.35);
+      border-radius: 20px;
+      padding: 26px;
+      margin-bottom: 32px;
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .select-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .custom-select {
+      width: 100%;
+      background: var(--bg-card);
+      color: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .custom-select:focus {
+      border-color: #818cf8;
+      box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.25);
+    }
+
+    .live-output-box {
+      margin-top: 22px;
+      background: var(--bg-base);
+      border-radius: 14px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      font-family: 'Fira Code', monospace;
+    }
+
+    .output-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+    }
+
+    .output-row:last-child {
+      border-bottom: none;
+    }
+
+    .out-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .out-val {
+      font-size: 0.92rem;
+      color: #38bdf8;
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    .btn-test {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .btn-test:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Visual Table */
+    .table-container {
+      overflow-x: auto;
+      margin-top: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+
+    th {
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      font-weight: 700;
+      padding: 12px 14px;
+      border-bottom: 2px solid var(--border);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .code-tag {
+      font-family: 'Fira Code', monospace;
+      background: rgba(255, 255, 255, 0.08);
+      color: #38bdf8;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    /* Explanation Cards */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .pillar-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .pillar-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    .p-1 { background: rgba(79, 70, 229, 0.2); color: #818cf8; }
+    .p-2 { background: rgba(16, 185, 129, 0.2); color: #34d399; }
+    .p-3 { background: rgba(245, 158, 11, 0.2); color: #fbbf24; }
+
+    .pillar-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .pillar-text {
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <!-- Header -->
+    <header class="hero-header">
+      <div class="badge-pill">⚡ NextSem Core Architecture Guide</div>
+      <h1>NCERT 5-Letter Code & URL Serving Logic</h1>
+      <p class="hero-sub">
+        Samjhein ki NCERT Portal aur hamara NextSem platform bina kisi manual database ke sirf 5 letters ke code se hazaron books kaise instantaneously serve karta hai.
+      </p>
+    </header>
+
+    <!-- Interactive Code Simulator -->
+    <section class="simulator-card">
+      <div class="section-title">
+        <span>🎮</span> Live Code Generator & URL Tester
+      </div>
+      <p style="font-size: 0.85rem; color: var(--text-muted);">
+        Neeche select kijiye ki aapko kaunsi class aur subject dekhna hai. NCERT ka exact 5-character code aur official direct CDN URL turant generate ho jayega:
+      </p>
+
+      <div class="controls-grid">
+        <div class="select-group">
+          <label for="classSelect">1. Class (कक्षा)</label>
+          <select id="classSelect" class="custom-select" onchange="updateGenerator()">
+            <option value="a" data-class="1">Class 1 (a)</option>
+            <option value="b" data-class="2">Class 2 (b)</option>
+            <option value="c" data-class="3" selected>Class 3 (c)</option>
+            <option value="d" data-class="4">Class 4 (d)</option>
+            <option value="e" data-class="5">Class 5 (e)</option>
+            <option value="f" data-class="6">Class 6 (f)</option>
+            <option value="g" data-class="7">Class 7 (g)</option>
+            <option value="h" data-class="8">Class 8 (h)</option>
+            <option value="i" data-class="9">Class 9 (i)</option>
+            <option value="j" data-class="10">Class 10 (j)</option>
+            <option value="k" data-class="11">Class 11 (k)</option>
+            <option value="l" data-class="12">Class 12 (l)</option>
+          </select>
+        </div>
+
+        <div class="select-group">
+          <label for="langSelect">2. Medium (माध्यम)</label>
+          <select id="langSelect" class="custom-select" onchange="updateGenerator()">
+            <option value="e" selected>English (e)</option>
+            <option value="h">Hindi (h)</option>
+            <option value="u">Urdu (u)</option>
+          </select>
+        </div>
+
+        <div class="select-group">
+          <label for="subjSelect">3. Subject (विषय Key)</label>
+          <select id="subjSelect" class="custom-select" onchange="updateGenerator()">
+            <option value="mm" selected>Math Mela / Mathematics (mm)</option>
+            <option value="sa">Santoor / Sarangi (sa / sr)</option>
+            <option value="ve">Veena / Hindi Reader (ve)</option>
+            <option value="ev">Our Wondrous World EVS (ev)</option>
+            <option value="mh">Maths Secondary (mh)</option>
+            <option value="sc">Science (sc)</option>
+            <option value="ph">Physics (ph)</option>
+            <option value="ch">Chemistry (ch)</option>
+            <option value="hs">History (hs)</option>
+          </select>
+        </div>
+
+        <div class="select-group">
+          <label for="partSelect">4. Part / Volume</label>
+          <select id="partSelect" class="custom-select" onchange="updateGenerator()">
+            <option value="1" selected>Part 1 (1)</option>
+            <option value="2">Part 2 (2)</option>
+          </select>
+        </div>
+
+        <div class="select-group">
+          <label for="chapterSelect">5. Chapter Unit</label>
+          <select id="chapterSelect" class="custom-select" onchange="updateGenerator()">
+            <option value="ps">Prelims / Introduction (ps)</option>
+            <option value="cc">Cover Page (cc)</option>
+            <option value="01" selected>Chapter 1 (01)</option>
+            <option value="02">Chapter 2 (02)</option>
+            <option value="03">Chapter 3 (03)</option>
+            <option value="06">Chapter 6 (06)</option>
+            <option value="10">Chapter 10 (10)</option>
+            <option value="an">Answers Sheet (an)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Live Generated Box -->
+      <div class="live-output-box">
+        <div class="output-row">
+          <span class="out-label">Generated 5-Character Book Code:</span>
+          <span class="out-val" id="dispCode" style="font-size: 1.3rem; color: #a7f3d0; background: rgba(16, 185, 129, 0.15); padding: 4px 10px; border-radius: 8px;">cemm1</span>
+        </div>
+        <div class="output-row">
+          <span class="out-label">Full File Name:</span>
+          <span class="out-val" id="dispFile">cemm101.pdf</span>
+        </div>
+        <div class="output-row">
+          <span class="out-label">Official NCERT Portal View Link:</span>
+          <span class="out-val" id="dispPortal">https://ncert.nic.in/textbook.php?cemm1=0-14</span>
+          <a href="#" target="_blank" id="btnPortal" class="btn-test">Open Portal ↗</a>
+        </div>
+        <div class="output-row">
+          <span class="out-label">Direct NCERT CDN PDF Stream Link:</span>
+          <span class="out-val" id="dispCdn">https://ncert.nic.in/textbook/pdf/cemm101.pdf</span>
+          <a href="#" target="_blank" id="btnCdn" class="btn-test">Open Direct PDF ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architectural Deconstruction -->
+    <section class="formula-section">
+      <div class="section-title">
+        <span>🧩</span> The 5-Letter Positional Formula Explained
+      </div>
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
+        Har code ek fixed formula follow karta hai: <strong style="color: #fff;">[Class] + [Medium] + [Subject Key] + [Part]</strong>
+      </p>
+
+      <div class="code-deconstruct-grid">
+        <div class="deconstruct-card">
+          <div class="pos-pill">Letter 1</div>
+          <div class="char-box box-class">C</div>
+          <div class="char-desc">Class Index</div>
+          <div class="char-detail">a=1, b=2, c=3, d=4, e=5, f=6, g=7, h=8, i=9, j=10, k=11, l=12</div>
+        </div>
+
+        <div class="deconstruct-card">
+          <div class="pos-pill">Letter 2</div>
+          <div class="char-box box-lang">E</div>
+          <div class="char-desc">Language / Medium</div>
+          <div class="char-detail">e = English<br>h = Hindi<br>u = Urdu</div>
+        </div>
+
+        <div class="deconstruct-card">
+          <div class="pos-pill">Letters 3 & 4</div>
+          <div class="char-box box-subj">MM</div>
+          <div class="char-desc">Subject Acronym</div>
+          <div class="char-detail">mm=Math Mela, jm=Joyful, sa=Santoor, ve=Veena, cu=Curiosity, mh=Maths</div>
+        </div>
+
+        <div class="deconstruct-card">
+          <div class="pos-pill">Letter 5</div>
+          <div class="char-box box-part">1</div>
+          <div class="char-desc">Volume / Part</div>
+          <div class="char-detail">1 = Part 1 / Main<br>2 = Part 2 (if divided)<br>3 = Part 3</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Architectural Pillars -->
+    <section>
+      <div class="section-title">
+        <span>⚙️</span> The 3 Pillars of NCERT Book Serving Architecture
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-num p-1">1</div>
+          <div class="pillar-title">Deterministic Zero-DB Routing</div>
+          <div class="pillar-text">
+            Kyunki NCERT ka code system 100% predictable hai, hamari app ko sabhi 1,000+ chapter links database me save nahi karne padte. Formula automatically chapter number aur code ko milakar direct valid CDN URL bana deta hai.
+          </div>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-num p-2">2</div>
+          <div class="pillar-title">Google Drive CDN Fallback</div>
+          <div class="pillar-text">
+            Sarkari NCERT CDN aksar slow ya blocked ho jata hai. Isliye NextSem me <code>drivePdfMap.json</code> synchronized rehta hai, jo usi 5-letter code se instantly fast Google Drive preview stream karta hai.
+          </div>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-num p-3">3</div>
+          <div class="pillar-title">IndexedDB Offline Storage</div>
+          <div class="pillar-text">
+            Jab user kisi chapter ko offline download karta hai, browser ke IndexedDB me wahi code (jaise <code>cemm101</code>) primary key ban jata hai. Offline hone par internet ke bina seedha local blob serve ho jata hai.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Master Lookup Table -->
+    <section class="formula-section" style="margin-top: 32px;">
+      <div class="section-title">
+        <span>📖</span> NCERT Official Subject Code Reference Table
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Subject</th>
+              <th>English Code</th>
+              <th>Hindi Code</th>
+              <th>Chapters Count</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Class 1</strong></td>
+              <td>English (Mridang) / Hindi (Sarangi)</td>
+              <td><span class="code-tag">aemr1</span></td>
+              <td><span class="code-tag">ahsr1</span></td>
+              <td>9 Units (Eng) / 19 पाठ (Hin)</td>
+            </tr>
+            <tr>
+              <td><strong>Class 1</strong></td>
+              <td>Mathematics (Joyful Maths)</td>
+              <td><span class="code-tag">aejm1</span></td>
+              <td><span class="code-tag">ahjm1</span></td>
+              <td>13 Chapters</td>
+            </tr>
+            <tr>
+              <td><strong>Class 2</strong></td>
+              <td>English (Mridang) / Hindi (Sarangi)</td>
+              <td><span class="code-tag">bemr1</span></td>
+              <td><span class="code-tag">bhsr1</span></td>
+              <td>13 Units (Eng) / 26 पाठ (Hin)</td>
+            </tr>
+            <tr>
+              <td><strong>Class 2</strong></td>
+              <td>Mathematics (Joyful Maths)</td>
+              <td><span class="code-tag">bejm1</span></td>
+              <td><span class="code-tag">bhjm1</span></td>
+              <td>11 Chapters</td>
+            </tr>
+            <tr>
+              <td><strong>Class 3</strong></td>
+              <td>Mathematics (Math Mela / गणित मेला)</td>
+              <td><span class="code-tag">cemm1</span></td>
+              <td><span class="code-tag">chmm1</span></td>
+              <td>14 Chapters</td>
+            </tr>
+            <tr>
+              <td><strong>Class 3</strong></td>
+              <td>English (Santoor) / Hindi (Veena)</td>
+              <td><span class="code-tag">cesa1</span></td>
+              <td><span class="code-tag">chve1</span></td>
+              <td>12 Chapters (Eng) / 18 पाठ (Hin)</td>
+            </tr>
+            <tr>
+              <td><strong>Class 3</strong></td>
+              <td>EVS (Our Wondrous World / हमारा संसार)</td>
+              <td><span class="code-tag">ceev1</span></td>
+              <td><span class="code-tag">chev1</span></td>
+              <td>12 Chapters</td>
+            </tr>
+            <tr>
+              <td><strong>Class 10</strong></td>
+              <td>Mathematics</td>
+              <td><span class="code-tag">jemh1</span></td>
+              <td><span class="code-tag">jhmh1</span></td>
+              <td>14 Chapters</td>
+            </tr>
+            <tr>
+              <td><strong>Class 10</strong></td>
+              <td>Science</td>
+              <td><span class="code-tag">jesc1</span></td>
+              <td><span class="code-tag">jhsc1</span></td>
+              <td>13 Chapters</td>
+            </tr>
+            <tr>
+              <td><strong>Class 12</strong></td>
+              <td>Physics (Part 1 & 2)</td>
+              <td><span class="code-tag">leph1</span> / <span class="code-tag">leph2</span></td>
+              <td><span class="code-tag">lhph1</span> / <span class="code-tag">lhph2</span></td>
+              <td>14 Chapters Total</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    function updateGenerator() {
+      const cls = document.getElementById('classSelect').value;
+      const lang = document.getElementById('langSelect').value;
+      const subj = document.getElementById('subjSelect').value;
+      const part = document.getElementById('partSelect').value;
+      const unit = document.getElementById('chapterSelect').value;
+
+      // 5-letter code
+      const bookCode = `${cls}${lang}${subj}${part}`;
+      const ext = unit === 'cc' ? '.jpg' : '.pdf';
+      const fileName = `${bookCode}${unit}${ext}`;
+      
+      const portalUrl = `https://ncert.nic.in/textbook.php?${bookCode}=0-14`;
+      const cdnUrl = `https://ncert.nic.in/textbook/pdf/${fileName}`;
+
+      document.getElementById('dispCode').innerText = bookCode;
+      document.getElementById('dispFile').innerText = fileName;
+      document.getElementById('dispPortal').innerText = portalUrl;
+      document.getElementById('dispCdn').innerText = cdnUrl;
+
+      document.getElementById('btnPortal').href = portalUrl;
+      document.getElementById('btnCdn').href = cdnUrl;
+    }
+
+    // Initialize on load
+    updateGenerator();
+  </script>
+</body>
+</html>

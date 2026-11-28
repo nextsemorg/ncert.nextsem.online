@@ -1261,6 +1261,11 @@ export function App() {
                 if (selectedClass <= 5) {
                   return true;
                 }
+                if (selectedSubject.id === 'c7-science') {
+                  if (selectedBookPartId === 'part-1') return true;
+                  if (selectedBookPartId === 'part-2') return ch.chapterNumber >= 7;
+                  return true;
+                }
                 if (selectedBookPartId === 'part-1') {
                   if (ch.officialBookCode) return ch.officialBookCode.endsWith('1');
                   return selectedSubject.id.includes('p') ? ch.chapterNumber <= 8 : ch.chapterNumber <= 6;

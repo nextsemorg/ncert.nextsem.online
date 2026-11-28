@@ -1,0 +1,514 @@
+[
+  {
+    "page": 1,
+    "tbPage": 137,
+    "topic": "10.0 Introduction: Need for Food & Growth in Living Organisms",
+    "summary": "Explores how plants, like all living organisms, require energy for cellular growth and development through autotrophic nutrition.",
+    "questions": [
+      {
+        "qNo": "Q1 (Recall)",
+        "marks": "3",
+        "q": "Why do all living organisms, including plants, need food? State two fundamental life processes fueled by food.",
+        "hint": "Recall cellular growth, energy requirements, and repair of tissues.",
+        "spaceLines": 5,
+        "solution": "1. Food provides essential chemical energy (stored in chemical bonds) required for growth, development, and cellular maintenance.\n2. Fundamental life processes fueled: (a) Cellular respiration (ATP synthesis) and (b) Synthesis of cellular components, tissues, and enzymes for growth."
+      },
+      {
+        "qNo": "Q2 (Conceptual)",
+        "marks": "3",
+        "q": "How does nutrition in plants fundamentally differ from nutrition in animals?",
+        "hint": "Compare autotrophs (self-feeders) with heterotrophs (consumers).",
+        "spaceLines": 5,
+        "solution": "1. Plants are autotrophs; they synthesize their own food from inorganic raw materials (CO2 and H2O) using sunlight trapped by chlorophyll.\n2. Animals are heterotrophs; they cannot synthesize food from inorganic raw materials and depend directly or indirectly on plants for nutrition."
+      },
+      {
+        "qNo": "Q3 (Application)",
+        "marks": "4",
+        "q": "If plants also grow like animals, why do we rarely see plants moving from place to place in search of food?",
+        "hint": "Think about root anchorage and in-situ availability of sunlight, carbon dioxide, and soil minerals.",
+        "spaceLines": 6,
+        "solution": "Plants are rooted in the ground because all their raw materials are available at their location: roots absorb water and dissolved minerals directly from soil, leaves absorb atmospheric CO2, and solar energy is captured in-situ across green leaf surfaces."
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "tbPage": 138,
+    "topic": "10.1 How Do Plants Grow? Testing Factors (Activity 10.1)",
+    "summary": "Investigates variables affecting plant growth by setting up three identical earthen pots with different environmental conditions.",
+    "questions": [
+      {
+        "qNo": "Q1 (Experimental Setup)",
+        "marks": "3",
+        "q": "In Activity 10.1, why are three identical pots (A, B, C) filled with the same garden soil and same seeds used?",
+        "hint": "Identify control of experimental variables (controlled test).",
+        "spaceLines": 5,
+        "solution": "Using the same pot size, soil type, and seed species ensures a fair and controlled experiment where only one variable at a time (water, sunlight, air) is changed to observe its specific effect on growth."
+      },
+      {
+        "qNo": "Q2 (Prediction)",
+        "marks": "3",
+        "q": "Predict the fate of seeds sown in Pot A (kept without any water) versus Pot B (watered daily in sunlight).",
+        "hint": "Consider seed germination requirements.",
+        "spaceLines": 5,
+        "solution": "Pot A seeds will fail to germinate because water is essential to soften seed coats and activate metabolic enzymes. Pot B seeds will germinate vigorously and produce healthy green seedlings."
+      },
+      {
+        "qNo": "Q3 (Inference)",
+        "marks": "4",
+        "q": "What conclusion do scientists draw about the necessity of water for initial plant growth?",
+        "hint": "Connect water to nutrient dissolution and cell turgidity.",
+        "spaceLines": 6,
+        "solution": "Water is indispensable for plant life: it triggers embryo germination, dissolves soil nutrients for root uptake, maintains plant cell turgor pressure, and serves as a chemical substrate in photosynthesis."
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "tbPage": 139,
+    "topic": "10.1 Testing Sunlight & Darkness in Plant Growth",
+    "summary": "Compares seedlings placed in sunlight with seedlings kept in a dark room (Pot C) to isolate the specific role of solar radiation.",
+    "questions": [
+      {
+        "qNo": "Q1 (Observation)",
+        "marks": "3",
+        "q": "What noticeable differences appear in the seedlings of Pot C kept in total darkness compared to Pot B in sunlight?",
+        "hint": "Observe stem length, strength, and leaf coloration (etiolation).",
+        "spaceLines": 5,
+        "solution": "Seedlings in Pot C grow unusually tall, pale, yellow or whitish with weak, thin stems (etiolated), whereas Pot B seedlings are sturdy, bushy, and dark green."
+      },
+      {
+        "qNo": "Q2 (Scientific Explanation)",
+        "marks": "3",
+        "q": "Why do leaves of plants grown in darkness turn pale yellow rather than vibrant green?",
+        "hint": "Recall the synthesis of green pigment chlorophyll.",
+        "spaceLines": 5,
+        "solution": "Chlorophyll, the green pigment responsible for capturing solar energy, requires sunlight for its biosynthesis. In the dark, chlorophyll cannot be formed, unmasking pale pigments."
+      },
+      {
+        "qNo": "Q3 (Analysis)",
+        "marks": "4",
+        "q": "Can a plant survive indefinitely in a dark room if we provide plenty of water and fertile soil? Explain.",
+        "hint": "Think about energy source for food synthesis.",
+        "spaceLines": 6,
+        "solution": "No. Soil and water provide moisture and minerals, but cannot provide food energy. Without light, photosynthesis cannot happen, stored food is exhausted via respiration, and the plant eventually dies."
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "tbPage": 140,
+    "topic": "10.2 How Do Plants Get Food? Starch Synthesis & Ancient Wisdom",
+    "summary": "Explores ancient Indian knowledge of plant nourishment and introduces testing leaves for presence of starch as proof of food synthesis.",
+    "questions": [
+      {
+        "qNo": "Q1 (Historical Context)",
+        "marks": "3",
+        "q": "What does the ancient Sanskrit verse on page 140 highlight about the care and nourishment of trees?",
+        "hint": "Trees do not produce fruit by mere planting without ongoing nourishment.",
+        "spaceLines": 5,
+        "solution": "The verse highlights that planting a tree alone is insufficient; trees require continuous, balanced care, nourishment, water, and suitable environmental conditions to flourish and bear flowers and fruits."
+      },
+      {
+        "qNo": "Q2 (Preparation for Starch Test)",
+        "marks": "4",
+        "q": "Why must a leaf be boiled in water first before testing it with iodine solution in Activity 10.2?",
+        "hint": "Consider cell wall permeability and killing the leaf tissues.",
+        "spaceLines": 6,
+        "solution": "Boiling the leaf in water softens the tough cell walls, breaks cellular membranes, stops internal enzymatic reactions, and makes the cell structure permeable to iodine solution."
+      },
+      {
+        "qNo": "Q3 (Safety & Decolorization)",
+        "marks": "3",
+        "q": "Why is the leaf subsequently boiled in alcohol using a water bath instead of direct flame heating?",
+        "hint": "Alcohol dissolves chlorophyll, but alcohol is highly inflammable.",
+        "spaceLines": 5,
+        "solution": "Alcohol dissolves out green chlorophyll so color changes are clearly visible. A water bath is mandatory because alcohol vapor is highly inflammable and would catch fire over an open flame."
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "tbPage": 141,
+    "topic": "10.2 Iodine Test for Starch in Green Leaves (Activity 10.3)",
+    "summary": "Demonstrates the chemical indicator reaction between iodine and plant starch, yielding a characteristic blue-black coloration.",
+    "questions": [
+      {
+        "qNo": "Q1 (Reaction & Observation)",
+        "marks": "3",
+        "q": "What happens when diluted iodine solution is placed on a decolorized leaf taken from a plant kept in sunlight?",
+        "hint": "Blue-black color indicates presence of complex carbohydrates.",
+        "spaceLines": 5,
+        "solution": "The leaf turns blue-black. This positive color change confirms the presence of starch, proving that the leaf has produced carbohydrates through photosynthesis in sunlight."
+      },
+      {
+        "qNo": "Q2 (Control Test in Darkness)",
+        "marks": "3",
+        "q": "What result is obtained when the same iodine test is conducted on a leaf from a plant kept in darkness for 48 hours?",
+        "hint": "Think about destarching.",
+        "spaceLines": 5,
+        "solution": "The leaf does not turn blue-black; it remains brownish-yellow (color of iodine). In the dark, no new starch was synthesized, and stored starch was consumed by respiration."
+      },
+      {
+        "qNo": "Q3 (Scientific Inference)",
+        "marks": "4",
+        "q": "What fundamental conclusion does the iodine test establish regarding sunlight and food storage in plants?",
+        "hint": "Sunlight is required for synthesis of starch.",
+        "spaceLines": 6,
+        "solution": "The iodine test establishes that: (a) Sunlight is indispensable for synthesizing food in leaves, and (b) Plants store excess photosynthetic food primarily in the form of insoluble starch."
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "tbPage": 142,
+    "topic": "10.2 Variegated Leaves & Chlorophyll Localization",
+    "summary": "Examines variegated leaves (croton, money plant) containing green and non-green patches to verify whether chlorophyll is necessary for photosynthesis.",
+    "questions": [
+      {
+        "qNo": "Q1 (Variegated Leaf Definition)",
+        "marks": "3",
+        "q": "What is a variegated leaf? Name two common plants possessing variegated leaves.",
+        "hint": "Leaves having distinct white/yellow and green patches.",
+        "spaceLines": 5,
+        "solution": "A variegated leaf has distinct green and non-green (white or yellow) patches on the same lamina. Common examples include Croton, Coleus, and Money Plant."
+      },
+      {
+        "qNo": "Q2 (Comparative Test)",
+        "marks": "4",
+        "q": "When a variegated leaf from sunlight is tested with iodine, which part turns blue-black and which does not? Why?",
+        "hint": "Link chlorophyll presence to starch formation.",
+        "spaceLines": 6,
+        "solution": "Only the green patches containing chlorophyll turn blue-black. The non-green (white/yellow) patches lack chlorophyll, so no photosynthesis occurred there, resulting in no starch."
+      },
+      {
+        "qNo": "Q3 (Crucial Conclusion)",
+        "marks": "3",
+        "q": "State the key scientific finding proven by the variegated leaf experiment.",
+        "hint": "Chlorophyll is essential for photosynthesis.",
+        "spaceLines": 5,
+        "solution": "The experiment definitively proves that chlorophyll is an absolute requirement for photosynthesis; without it, solar energy cannot be absorbed to make food."
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "tbPage": 143,
+    "topic": "10.2 Is Carbon Dioxide Necessary for Photosynthesis? (Activity 10.4)",
+    "summary": "Investigates whether carbon dioxide from the surrounding air is required for food synthesis using potassium hydroxide (KOH) as a CO2 absorber.",
+    "questions": [
+      {
+        "qNo": "Q1 (Chemical Reagent Role)",
+        "marks": "3",
+        "q": "What is the specific role of Potassium Hydroxide (KOH) solution inside the sealed conical flask in Activity 10.4?",
+        "hint": "KOH absorbs acidic atmospheric gas.",
+        "spaceLines": 5,
+        "solution": "Potassium hydroxide (KOH) chemically absorbs all carbon dioxide gas present inside the enclosed conical flask, creating a completely CO2-free internal environment."
+      },
+      {
+        "qNo": "Q2 (Experimental Comparison)",
+        "marks": "4",
+        "q": "Why does the leaf portion inside the KOH flask fail the starch test, while the leaf outside passes?",
+        "hint": "One had CO2, the other had zero CO2.",
+        "spaceLines": 6,
+        "solution": "The leaf outside had abundant access to atmospheric CO2 and synthesized starch (turns blue-black). The leaf inside lacked CO2, could not perform photosynthesis, and produced no starch."
+      },
+      {
+        "qNo": "Q3 (General Principle)",
+        "marks": "3",
+        "q": "State the word conclusion established by the bell jar / conical flask KOH experiment.",
+        "hint": "Carbon dioxide is essential for photosynthesis.",
+        "spaceLines": 5,
+        "solution": "Carbon dioxide from atmospheric air is an indispensable raw material for plants to carry out photosynthesis and manufacture starch."
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "tbPage": 144,
+    "topic": "10.2 Four Indispensable Raw Materials for Photosynthesis",
+    "summary": "Summarizes the four essential components of photosynthesis: sunlight, water, carbon dioxide, and chlorophyll, and outlines the synthesis of carbohydrates.",
+    "questions": [
+      {
+        "qNo": "Q1 (Essential Quartet)",
+        "marks": "3",
+        "q": "List the four essential conditions/raw materials needed by green plants to manufacture food.",
+        "hint": "Two from nature/soil, two inside leaf and sky.",
+        "spaceLines": 5,
+        "solution": "1. Sunlight (Solar radiation)\n2. Chlorophyll (Green pigment in chloroplasts)\n3. Carbon Dioxide (from air through stomata)\n4. Water and dissolved minerals (absorbed by roots from soil)."
+      },
+      {
+        "qNo": "Q2 (Conversion & Byproducts)",
+        "marks": "3",
+        "q": "What form of food is immediately produced in photosynthesis, and in what form is it permanently stored?",
+        "hint": "Simple sugar vs complex polysaccharide.",
+        "spaceLines": 5,
+        "solution": "Simple sugars (Glucose) are synthesized first during photosynthesis. Excess glucose is rapidly converted and stored in leaves, roots, and stems as insoluble Starch."
+      },
+      {
+        "qNo": "Q3 (Environmental Significance)",
+        "marks": "4",
+        "q": "Explain why photosynthesis is called the foundational energy bridge of planet Earth.",
+        "hint": "Sun energy converted into chemical food for all life, releasing oxygen.",
+        "spaceLines": 6,
+        "solution": "Photosynthesis captures solar energy and converts it into usable chemical energy (food) that supports all living beings on Earth, while simultaneously replenishing oxygen in the atmosphere."
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "tbPage": 145,
+    "topic": "10.3 Do Plants Release Water? Transpiration Experiment (Activity 10.5)",
+    "summary": "Demonstrates the release of water vapor from leaf surfaces through transpiration by enclosing a leafy branch in a clear polythene bag.",
+    "questions": [
+      {
+        "qNo": "Q1 (Observation in Polythene Bag)",
+        "marks": "3",
+        "q": "What visible evidence is observed on the inner walls of the tied transparent polythene bag after a few hours in sunlight?",
+        "hint": "Look for condensation droplets.",
+        "spaceLines": 5,
+        "solution": "Tiny droplets of condensed water appear on the inside walls of the tied clear polythene bag covering the leafy twig."
+      },
+      {
+        "qNo": "Q2 (Control Setup)",
+        "marks": "3",
+        "q": "Why is an empty tied polythene bag placed in the same sunlight as an experimental control?",
+        "hint": "Prove droplets came from leaves, not moisture in bag air.",
+        "spaceLines": 5,
+        "solution": "The empty tied bag serves as a control to prove that water droplets do not condense from surrounding air, but are released exclusively by the living leaves of the plant."
+      },
+      {
+        "qNo": "Q3 (Scientific Definition)",
+        "marks": "4",
+        "q": "Define Transpiration and state two vital benefits it offers to tall trees.",
+        "hint": "Loss of water vapor + cooling effect + suction pull.",
+        "spaceLines": 6,
+        "solution": "Transpiration is the evaporative loss of water vapor from aerial plant parts, mainly leaf stomata.\nBenefits: (1) Generates a powerful suction pull lifting water to tall tree tops, and (2) Produces evaporative cooling preventing leaf scorching in hot weather."
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "tbPage": 146,
+    "topic": "10.2.3 Photosynthesis in a Nutshell: Equation & Gas Release",
+    "summary": "Formalizes the biochemical reaction of photosynthesis through word and chemical equations, identifying oxygen as the vital byproduct gas.",
+    "questions": [
+      {
+        "qNo": "Q1 (Balanced Chemical Equation)",
+        "marks": "3",
+        "q": "Write both the word equation and balanced chemical formula for the process of photosynthesis.",
+        "hint": "Carbon Dioxide + Water + Light -> Glucose + Oxygen.",
+        "spaceLines": 5,
+        "solution": "Word Equation:\nCarbon Dioxide + Water --[Sunlight / Chlorophyll]--> Glucose + Oxygen\nChemical Formula:\n6CO2 + 6H2O --[Light / Chlorophyll]--> C6H12O6 + 6O2"
+      },
+      {
+        "qNo": "Q2 (Gas Released)",
+        "marks": "3",
+        "q": "Which life-sustaining gas is released as a byproduct during photosynthesis, and how is it tested?",
+        "hint": "Oxygen gas rekindles a glowing splinter.",
+        "spaceLines": 5,
+        "solution": "Oxygen (O2) gas is released as a byproduct. In submerged aquatic plant experiments (Hydrilla), collected gas rekindles a glowing wooden splinter, confirming it is pure oxygen."
+      },
+      {
+        "qNo": "Q3 (Role of Chlorophyll)",
+        "marks": "4",
+        "q": "Explain the role of chlorophyll acting as a solar energy collector in plant chloroplasts.",
+        "hint": "Traps photon energy to split water molecules.",
+        "spaceLines": 6,
+        "solution": "Chlorophyll absorbs specific red and blue wavelengths of solar light energy. It utilizes this absorbed photon energy to split water molecules (photolysis) and synthesize energy-rich carbohydrate molecules."
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "tbPage": 147,
+    "topic": "10.3 Microscopic Leaf Anatomy: Stomata & Guard Cells (Activity 10.6)",
+    "summary": "Examines a leaf peel under a microscope to observe minute stomatal pores and kidney-shaped guard cells regulating transpiration and gas exchange.",
+    "questions": [
+      {
+        "qNo": "Q1 (Stomata Definition & Distribution)",
+        "marks": "3",
+        "q": "What are stomata? On which surface of a terrestrial leaf are they usually more numerous?",
+        "hint": "Microscopic pores; lower epidermis reduction of water loss.",
+        "spaceLines": 5,
+        "solution": "Stomata are microscopic pores located primarily on the leaf epidermis. In most terrestrial plants, they are more abundant on the lower epidermis to minimize excessive water loss from direct sunlight."
+      },
+      {
+        "qNo": "Q2 (Guard Cell Mechanics)",
+        "marks": "4",
+        "q": "Describe the structure and functioning of Guard Cells surrounding each stomatal pore.",
+        "hint": "Pair of kidney/bean-shaped cells controlling opening and closing.",
+        "spaceLines": 6,
+        "solution": "Each stomatal pore is flanked by two specialized bean/kidney-shaped Guard Cells. When guard cells absorb water, they swell and curve outward, opening the pore. When they lose water, they shrink and become flaccid, closing the pore."
+      },
+      {
+        "qNo": "Q3 (Dual Biological Function)",
+        "marks": "3",
+        "q": "State the two primary biological roles played by stomata in plant survival.",
+        "hint": "Gas exchange (CO2/O2) and release of water vapor.",
+        "spaceLines": 5,
+        "solution": "1. Gas Exchange: Inward diffusion of CO2 for photosynthesis and outward diffusion of O2.\n2. Transpiration: Facilitating controlled evaporation of water vapor to drive upward sap flow and leaf cooling."
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "tbPage": 148,
+    "topic": "10.3 Upward Transport of Water: The Balsam Stem Experiment (Activity 10.7)",
+    "summary": "Demonstrates the role of xylem vessels in conducting water from roots to leaves using a tender plant placed in red ink water.",
+    "questions": [
+      {
+        "qNo": "Q1 (Demonstration Observation)",
+        "marks": "3",
+        "q": "In Activity 10.7, what happens to the stem and leaf veins of a white-flowered Balsam twig kept in red-colored water?",
+        "hint": "Red streaks appear along conducting channels.",
+        "spaceLines": 5,
+        "solution": "Thin red streaks become visible along the length of the stem, petiole, and throughout the network of leaf veins, turning delicate white petals pinkish-red."
+      },
+      {
+        "qNo": "Q2 (Microscopic Cross-Section)",
+        "marks": "3",
+        "q": "When a thin cross-section of the Balsam stem is cut, which specific circular dots stain red under a hand lens?",
+        "hint": "Vascular bundles / Xylem vessels.",
+        "spaceLines": 5,
+        "solution": "Only the circular ring of Xylem vessels inside the vascular bundles stains intense red, demonstrating that water travels upward strictly through these dedicated pipeline conduits."
+      },
+      {
+        "qNo": "Q3 (Suction Mechanism)",
+        "marks": "4",
+        "q": "How does water reach the top of giant trees without any mechanical heart or pump? Explain the transpiration pull.",
+        "hint": "Continuous water column and negative pressure from stomatal evaporation.",
+        "spaceLines": 6,
+        "solution": "Continuous water evaporation from leaf stomata creates negative pressure (tension) in leaf xylem. Due to strong cohesion between water molecules, this pulls a continuous unbroken column of water upward from roots, like drinking through a straw."
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "tbPage": 149,
+    "topic": "10.4 Do Plants Respire? Germinating Seeds & Limewater Test (Activity 10.8)",
+    "summary": "Investigates cellular respiration in plants using germinating moong seeds, proving that living plant tissues take in oxygen and release carbon dioxide.",
+    "questions": [
+      {
+        "qNo": "Q1 (Limewater Indicator Test)",
+        "marks": "3",
+        "q": "What happens to the clear limewater tube placed inside a sealed flask containing germinating moong seeds?",
+        "hint": "Formation of insoluble calcium carbonate precipitate.",
+        "spaceLines": 5,
+        "solution": "The clear limewater turns milky/cloudy. This chemical change proves that germinating seeds actively release Carbon Dioxide ($CO_2$) gas, which reacts to form calcium carbonate precipitate."
+      },
+      {
+        "qNo": "Q2 (Day vs Night Respiration)",
+        "marks": "4",
+        "q": "Compare the respiratory and photosynthetic gas exchange of a green plant during daytime versus nighttime.",
+        "hint": "Photosynthesis is day-only; respiration is 24/7 continuous.",
+        "spaceLines": 6,
+        "solution": "Daytime: Both photosynthesis and respiration occur. Rate of photosynthesis exceeds respiration, resulting in net uptake of CO2 and net release of O2.\nNighttime: No photosynthesis occurs without light. Only respiration continues, taking in O2 and releasing CO2."
+      },
+      {
+        "qNo": "Q3 (Root Aeration)",
+        "marks": "3",
+        "q": "How do underground root cells obtain oxygen for cellular respiration, and why does overwatering harm plants?",
+        "hint": "Soil pore spaces; waterlogged soil suffocates roots.",
+        "spaceLines": 5,
+        "solution": "Roots absorb oxygen gas trapped in tiny pore spaces between soil particles via root hairs. In waterlogged soil, water replaces all air pores, suffocating root cells and causing root rot."
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "tbPage": 150,
+    "topic": "10.5 In a Nutshell: Xylem vs Phloem & Complete Plant Nutrition Cycle",
+    "summary": "Provides a comprehensive comparative synthesis of plant vascular pipelines (Xylem vs Phloem) and the unified cycle of plant metabolism.",
+    "questions": [
+      {
+        "qNo": "Q1 (Comparative Analysis)",
+        "marks": "4",
+        "q": "Construct a concise comparative table contrasting Xylem and Phloem tissues across 3 parameters.",
+        "hint": "Substance transported, direction of flow, and cellular nature (dead vs living).",
+        "spaceLines": 6,
+        "solution": "1. Substance Transported: Xylem conducts water and inorganic minerals; Phloem translocates organic food (sugars).\n2. Direction: Xylem flow is strictly unidirectional (upward); Phloem flow is bidirectional (upward and downward to all parts).\n3. Nature: Mature xylem vessels are thick-walled dead cells; phloem sieve tubes are living cells."
+      },
+      {
+        "qNo": "Q2 (Translocation Definition)",
+        "marks": "3",
+        "q": "What is Translocation, and to which plant organs does the phloem deliver food?",
+        "hint": "Transport of soluble photosynthetic products to sinks.",
+        "spaceLines": 5,
+        "solution": "Translocation is the biological process of transporting dissolved food (sucrose/amino acids) synthesized in green leaves via phloem to growing regions (shoot tips, young leaves) and storage organs (tubers, fruits, seeds)."
+      },
+      {
+        "qNo": "Q3 (Synthesis Question)",
+        "marks": "3",
+        "q": "Summarize how green plants act as universal solar power transformers for the living biosphere.",
+        "hint": "Light to chemical energy conversion supporting all trophic levels.",
+        "spaceLines": 5,
+        "solution": "Plants capture solar light energy via chlorophyll and transform it into stable chemical potential energy stored in glucose and starch, providing the universal food foundation and oxygen supply for all terrestrial life."
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "tbPage": 151,
+    "topic": "10.6 Exercises & Conceptual Mastery: Questions 1 to 5",
+    "summary": "NCERT end-of-chapter exercise questions assessing experimental setup analysis, starch presence conditions, and physiological pathways.",
+    "questions": [
+      {
+        "qNo": "Q1 (Exercise Analysis)",
+        "marks": "3",
+        "q": "In Exercise 6, Krishna placed one potted plant in sunlight and another in darkness for 3 days. What will the iodine leaf test show?",
+        "hint": "Sunlit leaf has starch; dark leaf is destarched.",
+        "spaceLines": 5,
+        "solution": "The leaf from the sunlit plant will turn blue-black with iodine, indicating high starch synthesis. The leaf from the darkened plant will show no blue-black color, proving complete starch consumption in darkness."
+      },
+      {
+        "qNo": "Q2 (Drought Adaptation)",
+        "marks": "3",
+        "q": "Why do desert plants (xerophytes) have modified spines instead of leaves and perform photosynthesis with green fleshy stems?",
+        "hint": "Minimizing transpiration water loss.",
+        "spaceLines": 5,
+        "solution": "Spines minimize leaf surface area to virtually eliminate transpiration water loss in arid environments. The thick, green, waxy fleshy stem takes over photosynthesis while storing precious water."
+      },
+      {
+        "qNo": "Q3 (Temperature Effect on Transpiration)",
+        "marks": "4",
+        "q": "How does an increase in surrounding air temperature influence the rate of transpiration and water uptake by roots?",
+        "hint": "Higher temperature accelerates kinetic evaporation.",
+        "spaceLines": 6,
+        "solution": "Higher temperatures increase the kinetic energy of water molecules, accelerating transpiration from stomata. This creates a steeper suction pull in xylem, thereby speeding up the rate of water and mineral uptake by roots."
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "tbPage": 152,
+    "topic": "10.7 Interdisciplinary Inquiry & Bottle Garden Ecosystem",
+    "summary": "Explores closed bottle garden terrariums, water cycling in closed environments, and holistic connections between botany, geography, and technology.",
+    "questions": [
+      {
+        "qNo": "Q1 (Bottle Garden Ecosystem)",
+        "marks": "4",
+        "q": "How can a plant sealed inside a transparent bottle garden survive for months without opening the lid to add water?",
+        "hint": "Continuous cycle of transpiration, condensation, and precipitation.",
+        "spaceLines": 6,
+        "solution": "The closed bottle operates as a self-sustaining miniature biosphere: water released by leaf transpiration evaporates, condenses on the cool glass walls, and trickles down as 'rain' back into the soil for root reabsorption."
+      },
+      {
+        "qNo": "Q2 (Gas Recycling in Closed Bottle)",
+        "marks": "3",
+        "q": "Explain how oxygen and carbon dioxide gases remain in balance inside a sealed illuminated bottle garden.",
+        "hint": "Reciprocal relationship between photosynthesis and respiration.",
+        "spaceLines": 5,
+        "solution": "Photosynthesis by day absorbs CO2 and generates O2; cellular respiration by day and night consumes O2 and regenerates CO2, establishing a balanced closed gas equilibrium under adequate sunlight."
+      },
+      {
+        "qNo": "Q3 (Historical Botanical Insights)",
+        "marks": "3",
+        "q": "Why were Wardian cases (early sealed bottle terrariums) historically critical for transporting exotic plants across oceans?",
+        "hint": "Protected plants from sea spray and maintained internal moisture.",
+        "spaceLines": 5,
+        "solution": "Wardian cases protected sensitive living plants from toxic salty ocean spray while recycling internal moisture on long voyages, enabling the global transport of tea, rubber, and spice plants."
+      }
+    ]
+  }
+]

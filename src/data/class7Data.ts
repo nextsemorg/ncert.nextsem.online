@@ -829,6 +829,63 @@ export const CLASS_7_DATA: ClassStageInfo = {
               explanation: 'Ruminants store partially swallowed grass in the rumen, returning it as cud for rumination.'
             }
           ]
+        },
+        {
+          id: 'c7-sci-ch10',
+          chapterNumber: 10,
+          title: 'Life Processes in Plants (पादपों में जैव प्रक्रम)',
+          nepHighlights: 'Vascular transportation through Xylem and Phloem, transpiration pull & cooling mechanism, stomatal regulation, root respiration & cellular respiration day and night.',
+          summaryTextbook: 'New NCERT Curiosity Grade 7 Chapter 10 (gecu110): Comprehensive exploration of how plants transport water, minerals, and synthesized food. Covers Xylem vessels moving water unidirectionally driven by transpiration suction pull, Phloem sieve tubes transporting organic carbohydrates bidirectionally, stomatal gas exchange, and respiration occurring continuously day and night.',
+          officialBookCode: 'gecu1',
+          officialPdfUrl: '/pdf/Class 07/7th Curiosity/gecu110.pdf',
+          googleDriveFileId: '',
+          exerciseSolutions: [
+            {
+              id: 'c7-sci-ch10-q1',
+              questionNo: 'Page 144 Q1',
+              questionText: 'Name the raw materials required by plants for photosynthesis and the substances released during the process.',
+              difficulty: 'Easy',
+              type: 'Exercise',
+              stepByStepSolution: [
+                'Step 1: Plants absorb Carbon Dioxide from the air via stomata and Water/Minerals from soil via roots.',
+                'Step 2: Using sunlight trapped by chlorophyll, plants synthesize carbohydrates (glucose/starch).',
+                'Step 3: Oxygen gas is released as a vital byproduct along with water vapour via transpiration.'
+              ],
+              finalAnswer: 'Raw Materials: Carbon Dioxide, Water, Sunlight, Chlorophyll. Released: Oxygen and Water Vapour.',
+              keyTakeaway: 'Photosynthesis equation: 6CO2 + 6H2O -> C6H12O6 + 6O2'
+            },
+            {
+              id: 'c7-sci-ch10-q2',
+              questionNo: 'Activity 10.6 Q2',
+              questionText: 'Why did the white flowers or stem turns red in the red ink balsam experiment?',
+              difficulty: 'Medium',
+              type: 'Exercise',
+              stepByStepSolution: [
+                'Step 1: Stems contain microscopic tube-like conducting vessels called Xylem.',
+                'Step 2: Transpiration from the leaves creates a continuous upward suction pull.',
+                'Step 3: This suction draws the colored water upward through the xylem tubes into the stem, leaves, and flower petals.'
+              ],
+              finalAnswer: 'Water with red ink is carried upwards by the xylem vessels due to transpiration pull.',
+              keyTakeaway: 'Xylem transports water and dissolved minerals unidirectionally from roots to all upper plant organs.'
+            }
+          ],
+          competencyQuestions: [],
+          quiz: [
+            {
+              id: 'c7-sci-ch10-qz1',
+              question: 'Which plant tissue conducts water and dissolved minerals upwards from roots to leaves?',
+              options: ['Phloem', 'Xylem', 'Cortex', 'Pith'],
+              correctIndex: 1,
+              explanation: 'Xylem forms a continuous system of water-conducting channels reaching every leaf.'
+            },
+            {
+              id: 'c7-sci-ch10-qz2',
+              question: 'At what time does cellular respiration occur in living plant cells?',
+              options: ['Only during daytime', 'Only at nighttime', 'Both day and night continuously', 'Only during sunlight'],
+              correctIndex: 2,
+              explanation: 'Unlike photosynthesis which needs light, cellular respiration occurs continuously day and night to sustain living cells.'
+            }
+          ]
         }
       ]
     },

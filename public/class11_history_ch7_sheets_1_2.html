@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 11 History Theme 7 Worksheet (Sheets 1 & 2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .sheet-page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto 20px;
+      background: #ffffff;
+      padding: 14mm 14mm 12mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      position: relative;
+      border: 1px solid #cbd5e1;
+    }
+    @media print {
+      body { background: transparent; }
+      .sheet-page { margin: 0; border: none; }
+    }
+
+    /* Top Brand Bar */
+    .brand-header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-box {
+      background: #ea580c;
+      color: #fff;
+      font-weight: 900;
+      font-size: 14px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+    }
+    .brand-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+    .brand-sub {
+      font-size: 9px;
+      color: #94a3b8;
+    }
+    .badge-right {
+      background: #ea580c;
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 5px;
+    }
+
+    /* Sub Header */
+    .meta-bar {
+      margin-top: 8px;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 6px;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 10px;
+      font-weight: 700;
+      color: #9a3412;
+    }
+
+    .student-info-strip {
+      margin-top: 6px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 6px 12px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: #334155;
+    }
+
+    /* Topic Title Box */
+    .topic-card {
+      margin-top: 8px;
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      padding: 8px 12px;
+    }
+    .topic-heading {
+      font-size: 13px;
+      font-weight: 800;
+      color: #1e3a8a;
+    }
+    .topic-desc {
+      font-size: 10.5px;
+      color: #334155;
+      margin-top: 2px;
+      line-height: 1.45;
+    }
+
+    /* Section 1: Core Concepts */
+    .section-title {
+      font-size: 11px;
+      font-weight: 900;
+      color: #0f172a;
+      text-transform: uppercase;
+      margin-top: 10px;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .concept-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .concept-box {
+      background: #fafafa;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      padding: 7px 10px;
+    }
+    .concept-term {
+      font-size: 11px;
+      font-weight: 800;
+      color: #b45309;
+    }
+    .concept-def {
+      font-size: 10px;
+      color: #4b5563;
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    /* Section 2: Question Cards */
+    .question-block {
+      margin-top: 8px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 8px 12px;
+    }
+    .q-head {
+      font-size: 11px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .opt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      margin: 4px 0 6px;
+    }
+    .opt-item {
+      font-size: 10px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 4px 8px;
+      border-radius: 4px;
+      color: #334155;
+    }
+    .opt-correct {
+      background: #dcfce7;
+      border-color: #86efac;
+      color: #166534;
+      font-weight: 800;
+    }
+    .fill-box {
+      background: #fefce8;
+      border: 1px dashed #ca8a04;
+      border-radius: 4px;
+      padding: 5px 10px;
+      font-size: 10.5px;
+      color: #854d0e;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .thought-box {
+      background: #f0fdf4;
+      border-left: 3px solid #16a34a;
+      padding: 6px 10px;
+      font-size: 10px;
+      color: #14532d;
+      margin-top: 4px;
+      line-height: 1.45;
+    }
+
+    /* Footer */
+    .sheet-footer {
+      border-top: 1px solid #e2e8f0;
+      padding-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 9px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= SHEET 1 ================= -->
+  <div class="sheet-page">
+    <div>
+      <div class="brand-header">
+        <div class="brand-left">
+          <div class="logo-box">NS</div>
+          <div>
+            <div class="brand-title">नेक्स्टसेम स्टडीगाइड (NextSem StudyGuide)</div>
+            <div class="brand-sub">एनसीईआरटी कक्षा 11 इतिहास इन-सिटू कार्यपुस्तिका | शुद्ध व स्पष्ट देवनागरी मुद्रण</div>
+          </div>
+        </div>
+        <div class="badge-right">पत्रक 1 / 2 (SHEET 1 OF 2)</div>
+      </div>
+
+      <div class="meta-bar">
+        <span>विषय: इतिहास (विश्व इतिहास के कुछ विषय)</span>
+        <span>अध्याय 7: आधुनिकीकरण के रास्ते (Paths to Modernisation)</span>
+        <span>पाठ्यपुस्तक पृष्ठ संख्या: 154</span>
+      </div>
+
+      <div class="student-info-strip">
+        <span>विद्यार्थी का नाम: ___________________________</span>
+        <span>अनुक्रमांक (Roll No): _________</span>
+        <span>दिनांक: _____________</span>
+      </div>
+
+      <div class="topic-card">
+        <div class="topic-heading">भाग 1: पूर्वी एशिया की दो अलग-अलग छवियाँ — जापान एवं चीन की पृष्ठभूमि</div>
+        <div class="topic-desc">
+          19वीं और 20वीं शताब्दी के प्रारंभ में पूर्वी एशिया के दो प्रमुख राष्ट्रों—जापान और चीन ने आधुनिक विश्व की चुनौतियों का सामना बिल्कुल अलग-अलग तरीकों से किया। जहाँ जापान ने अपनी स्वतंत्रता बचाते हुए तीव्र औद्योगिक व सैन्य विकास किया, वहीं चीन पश्चिमी व जापानी साम्राज्यवाद का शिकार बना।
+        </div>
+      </div>
+
+      <div class="section-title">📌 खंड 1: महत्वपूर्ण ऐतिहासिक संकल्पनाएँ एवं शब्दावली</div>
+      <div class="concept-grid">
+        <div class="concept-box">
+          <div class="concept-term">1. आधुनिकीकरण (Modernisation)</div>
+          <div class="concept-def">पारंपरिक समाज से विज्ञान, आधुनिक उद्योग, सार्वभौमिक शिक्षा और कुशल केंद्रीय प्रशासनिक व्यवस्था की ओर ऐतिहासिक संक्रमण।</div>
+        </div>
+        <div class="concept-box">
+          <div class="concept-term">2. तोकुगावा शोगुन (Tokugawa Shogunate)</div>
+          <div class="concept-def">जापान में 1603 से 1867 तक तोकुगावा वंश के सैन्य शासकों (शोगुन) का शासन, जिन्होंने देश को बाहरी दुनिया से अलग-थलग रखा।</div>
+        </div>
+      </div>
+
+      <div class="section-title">✍️ खंड 2: बोर्ड परीक्षा हेतु वस्तुनिष्ठ एवं विश्लेषणात्मक प्रश्न</div>
+
+      <!-- Q1 MCQ -->
+      <div class="question-block">
+        <div class="q-head">प्रश्न 1 (बहुविकल्पीय प्रश्न - MCQ):</div>
+        <div style="font-size: 11px; color: #1e293b;">जापान में 1603 से 1867 तक वास्तविक राजनीतिक सत्ता सम्राट के स्थान पर किसके हाथों में केंद्रित थी?</div>
+        <div class="opt-grid">
+          <div class="opt-item">(A) सामुराई योद्धाओं के पास</div>
+          <div class="opt-item opt-correct">(B) तोकुगावा शोगुन (सैन्य शासक) [सही उत्तर]</div>
+          <div class="opt-item">(C) ब्रिटिश ईस्ट इंडिया कंपनी</div>
+          <div class="opt-item">(D) मेइजी सुधारकों के पास</div>
+        </div>
+        <div style="font-size: 9.5px; color: #047857;">व्याख्या: तोकुगावा शोगुन वास्तव में सर्वोच्च सैन्य कमांडर थे जो सम्राट के नाम पर एदो (आधुनिक टोक्यो) से देश पर पूर्ण नियंत्रण रखते थे।</div>
+      </div>
+
+      <!-- Q2 Fill in the blanks -->
+      <div class="question-block">
+        <div class="q-head">प्रश्न 2 (रिक्त स्थान भरिए):</div>
+        <div style="font-size: 11px; color: #1e293b;">तोकुगावा काल में जापान की राजधानी एदो थी, जिसे आज आधुनिक काल में ________ के नाम से जाना जाता है।</div>
+        <div class="fill-box">उत्तर: टोक्यो (Tokyo) — 1868 में मेइजी पुनर्स्थापना के बाद एदो का नाम बदलकर टोक्यो (पूर्वी राजधानी) कर दिया गया।</div>
+      </div>
+
+      <!-- Q3 Analytical Thought Question -->
+      <div class="question-block">
+        <div class="q-head">प्रश्न 3 (ऐतिहासिक कारण एवं विश्लेषण):</div>
+        <div style="font-size: 11px; color: #1e293b;">19वीं सदी के मध्य में चीन और जापान द्वारा पश्चिमी उपनिवेशवाद का सामना करने के तरीकों में क्या बुनियादी अंतर था?</div>
+        <div class="thought-box">
+          <strong>आदर्श उत्तर:</strong> चीन अपनी पारंपरिक व्यवस्था और विदेशी मंचू राजवंश (किंग वंश) की कमजोरियों के कारण पश्चिमी शक्तियों के सामने पराजित हुआ और अर्ध-औपनिवेशिक नियंत्रण में चला गया। इसके विपरीत, जापान ने पश्चिमी खतरे को भांपकर अपनी राजनीतिक व्यवस्था का आधुनिकीकरण (मेइजी पुनर्स्थापना 1868) किया और औपनिवेशिक होने से बच गया।
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-footer">
+      <span>नेक्स्टसेम एजुकेशनल ट्रायड (NextSem Ecosystem) | पुस्तक + कार्यपुस्तिका + अध्ययन नोट्स</span>
+      <span>कक्षा 11 इतिहास — पत्रक 1 (NCERT पृष्ठ 154)</span>
+    </div>
+  </div>
+
+
+  <!-- ================= SHEET 2 ================= -->
+  <div class="sheet-page">
+    <div>
+      <div class="brand-header">
+        <div class="brand-left">
+          <div class="logo-box">NS</div>
+          <div>
+            <div class="brand-title">नेक्स्टसेम स्टडीगाइड (NextSem StudyGuide)</div>
+            <div class="brand-sub">एनसीईआरटी कक्षा 11 इतिहास इन-सिटू कार्यपुस्तिका | शुद्ध व स्पष्ट देवनागरी मुद्रण</div>
+          </div>
+        </div>
+        <div class="badge-right">पत्रक 2 / 2 (SHEET 2 OF 2)</div>
+      </div>
+
+      <div class="meta-bar">
+        <span>विषय: इतिहास (विश्व इतिहास के कुछ विषय)</span>
+        <span>अध्याय 7: आधुनिकीकरण के रास्ते (Paths to Modernisation)</span>
+        <span>पाठ्यपुस्तक पृष्ठ संख्या: 155</span>
+      </div>
+
+      <div class="student-info-strip">
+        <span>विद्यार्थी का नाम: ___________________________</span>
+        <span>अनुक्रमांक (Roll No): _________</span>
+        <span>दिनांक: _____________</span>
+      </div>
+
+      <div class="topic-card">
+        <div class="topic-heading">भाग 2: तोकुगावा व्यवस्था की सामाजिक संरचना एवं सामुराई वर्ग की स्थिति</div>
+        <div class="topic-desc">
+          तोकुगावा काल में समाज चार प्रमुख वर्गों में बँटा हुआ था: सामुराई (योद्धा), किसान, कारीगर और व्यापारी। देश लगभग 250 से अधिक स्वायत्त रियासतों (हान) में विभाजित था, जिन पर दायम्यो (सामंती जागीरदार) शासन करते थे।
+        </div>
+      </div>
+
+      <div class="section-title">📌 खंड 1: महत्वपूर्ण ऐतिहासिक संकल्पनाएँ एवं शब्दावली</div>
+      <div class="concept-grid">
+        <div class="concept-box">
+          <div class="concept-term">1. दायम्यो (Daimyo)</div>
+          <div class="concept-def">जापान के शक्तिशाली क्षेत्रीय सामंत जो अपनी रियासतों पर कर वसूलते थे और जिनकी सेवा में सामुराई योद्धा रहते थे।</div>
+        </div>
+        <div class="concept-box">
+          <div class="concept-term">2. सामुराई (Samurai)</div>
+          <div class="concept-def">जापान का पारंपरिक योद्धा वर्ग, जो तलवार धारण करने का विशेषाधिकार रखता था और बाद में प्रशासनिक अधिकारी बना।</div>
+        </div>
+      </div>
+
+      <div class="section-title">✍️ खंड 2: बोर्ड परीक्षा हेतु वस्तुनिष्ठ एवं विश्लेषणात्मक प्रश्न</div>
+
+      <!-- Q1 MCQ -->
+      <div class="question-block">
+        <div class="q-head">प्रश्न 1 (बहुविकल्पीय प्रश्न - MCQ):</div>
+        <div style="font-size: 11px; color: #1e293b;">तोकुगावा जापान में समाज के चार वर्गों में सर्वोच्च प्रतिष्ठा किस वर्ग को प्राप्त थी?</div>
+        <div class="opt-grid">
+          <div class="opt-item opt-correct">(A) सामुराई (योद्धा वर्ग) [सही उत्तर]</div>
+          <div class="opt-item">(B) धनी व्यापारी वर्ग</div>
+          <div class="opt-item">(C) कृषक वर्ग</div>
+          <div class="opt-item">(D) विदेशी व्यापारिक प्रतिनिधि</div>
+        </div>
+        <div style="font-size: 9.5px; color: #047857;">व्याख्या: सामाजिक पदानुक्रम में सामुराई शीर्ष पर थे, उसके बाद किसान (खाद्य उत्पादक), कारीगर और सबसे नीचे व्यापारी रखे गए थे।</div>
+      </div>
+
+      <!-- Q2 Fill in the blanks -->
+      <div class="question-block">
+        <div class="q-head">प्रश्न 2 (रिक्त स्थान भरिए):</div>
+        <div style="font-size: 11px; color: #1e293b;">1853 में अमेरिकी कमोडोर ________ ने अपने युद्धपोतों (ब्लैक शिप्स) के साथ जापान पहुँचकर उसे व्यापारिक संधियों के लिए बाध्य किया।</div>
+        <div class="fill-box">उत्तर: मैथ्यू पेरी (Matthew C. Perry) — इस घटना ने तोकुगावा शोगुन के एकांतवास (साकोकू) की नीति को समाप्त कर दिया।</div>
+      </div>
+
+      <!-- Q3 Analytical Thought Question -->
+      <div class="question-block">
+        <div class="q-head">प्रश्न 3 (ऐतिहासिक कारण एवं विश्लेषण):</div>
+        <div style="font-size: 11px; color: #1e293b;">तोकुगावा शासनकाल में शांति स्थापित होने के बाद सामुराई योद्धाओं की भूमिका किस प्रकार बदल गई?</div>
+        <div class="thought-box">
+          <strong>आदर्श उत्तर:</strong> 250 वर्षों के आंतरिक शांति काल (पैक्स तोकुगावा) में युद्ध बंद हो गए, जिससे सामुराई वर्ग युद्ध लड़ने के स्थान पर शोगुन और दायम्यो की नौकरशाही, कर वसूली और नगर प्रशासन में सिविल अधिकारियों और विद्वानों के रूप में कार्यरत हो गया।
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-footer">
+      <span>नेक्स्टसेम एजुकेशनल ट्रायड (NextSem Ecosystem) | पुस्तक + कार्यपुस्तिका + अध्ययन नोट्स</span>
+      <span>कक्षा 11 इतिहास — पत्रक 2 (NCERT पृष्ठ 155)</span>
+    </div>
+  </div>
+
+</body>
+</html>

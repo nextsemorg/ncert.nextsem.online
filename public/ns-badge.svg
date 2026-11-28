@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 144" width="176" height="144">
+  <rect x="2" y="2" width="172" height="140" rx="36" ry="36" fill="#07141f" stroke="#10b981" stroke-width="3.5"/>
+  <g font-family="'Arial Rounded MT Bold', 'Nunito', 'Segoe UI', system-ui, sans-serif" font-weight="900" font-size="94" text-anchor="middle" dominant-baseline="central">
+    <text x="56" y="72" fill="#00d084">N</text>
+    <text x="118" y="72" fill="#ffffff">S</text>
+  </g>
+</svg>
