@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 12 History - Content Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: 595.28pt 841.89pt;
+      margin: 12pt 16pt;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', -apple-system, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      width: 563.28pt;
+      height: 817.89pt;
+      margin: 0 auto;
+    }
+
+    .index-page {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .master-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 5pt 10pt;
+      background: #ffffff;
+      margin-bottom: 8pt;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10pt;
+    }
+    .header-logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .header-logo-badge {
+      width: 38pt;
+      height: 24pt;
+      background: #07141f;
+      border: 1.5pt solid #10b981;
+      border-radius: 6pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1pt;
+    }
+    .logo-w {
+      color: #00d084;
+      font-weight: 900;
+      font-size: 13pt;
+      line-height: 1;
+    }
+    .logo-s {
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 14pt;
+      line-height: 1;
+    }
+    .logo-ws-text {
+      font-size: 5.5pt;
+      font-weight: 900;
+      letter-spacing: 1.5pt;
+      color: #000000;
+      margin-top: 1pt;
+      text-align: center;
+    }
+    .header-titles {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+    .header-main-title {
+      font-size: 11pt;
+      font-weight: 900;
+      letter-spacing: 0.2pt;
+      color: #000000;
+    }
+    .header-sub-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #000000;
+    }
+    .header-badge {
+      background: #000000;
+      color: #ffffff;
+      font-size: 8pt;
+      font-weight: 800;
+      padding: 3pt 10pt;
+      border-radius: 4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.3pt;
+    }
+
+    .hero-banner {
+      background: #f8fafc;
+      border: 1.2pt solid #000000;
+      border-radius: 6pt;
+      padding: 7pt 10pt;
+      margin-bottom: 7pt;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .hero-text {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #000000;
+      line-height: 1.35;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 6pt;
+    }
+    .stat-pill {
+      background: #ffffff;
+      border: 1pt solid #000000;
+      border-radius: 4pt;
+      padding: 2.5pt 7pt;
+      font-size: 7.5pt;
+      font-weight: 800;
+      color: #000000;
+    }
+
+    .table-container {
+      flex: 1;
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .tracker-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 7.6pt;
+    }
+    .tracker-table th {
+      background: #000000;
+      color: #ffffff;
+      font-weight: 800;
+      padding: 4pt 6pt;
+      border: 1pt solid #000000;
+      font-size: 7.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.2pt;
+    }
+    .tracker-table td {
+      padding: 3.5pt 6pt;
+      border: 1pt solid #000000;
+      font-weight: 600;
+      color: #000000;
+      line-height: 1.22;
+    }
+    .tracker-table tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    .tracker-table tr.completed-row {
+      background: #f0fdf4;
+      font-weight: 700;
+    }
+    .status-badge-done {
+      background: #10b981;
+      color: #ffffff;
+      font-size: 6.5pt;
+      font-weight: 800;
+      padding: 1.5pt 4.5pt;
+      border-radius: 3pt;
+      display: inline-block;
+    }
+
+    .page-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1.2pt solid #000000;
+      padding-top: 4pt;
+      margin-top: 6pt;
+      font-size: 8pt;
+      font-weight: 800;
+      color: #000000;
+    }
+  </style>
+</head>
+<body>
+  <div class="index-page">
+    
+    <header class="master-header">
+      <div class="header-left">
+        <div class="header-logo-container">
+          <div class="header-logo-badge">
+            <span class="logo-w">W</span>
+            <span class="logo-s">S</span>
+          </div>
+          <span class="logo-ws-text">WORKSHEET</span>
+        </div>
+
+        <div class="header-titles">
+          <div class="header-main-title">NEXTSEM STUDYGUIDE | NCERT CLASS 12 HISTORY (इतिहास)</div>
+          <div class="header-sub-title">अध्याय 10 (भाग 4): देहात में विद्रोह • लाइव कंटेंट ट्रैकर एवं विषय सूची</div>
+        </div>
+      </div>
+
+      <div class="header-badge">📋 CONTENT TRACKER</div>
+    </header>
+
+    <div class="hero-banner">
+      <div class="hero-text">
+        <strong>फेसिंग वर्कबुक निर्देश:</strong> बायां पृष्ठ = NCERT मूल पाठ्यपुस्तक पृष्ठ। दायां पृष्ठ = उसी पृष्ठ का 1 सिंगल 150-शब्द मास्टर प्रश्न अभ्यास (मुख्य बिंदु + उत्तर की शुरुआत + 18 रूल्ड लाइनें)।
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill">कुल भाग: 12 शीट्स</div>
+        <div class="stat-pill" style="border-color: #10b981; color: #047857; background: #ecfdf5;">प्रगति: 12/12 पूर्ण</div>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table class="tracker-table">
+        <thead>
+          <tr>
+            <th style="width: 25pt; text-align: center;">क्र.</th>
+            <th>अध्याय उप-विषय (NCERT Topic Focus)</th>
+            <th style="width: 65pt; text-align: center;">NCERT पृष्ठ</th>
+            <th style="width: 70pt; text-align: center;">वर्कबुक पृष्ठ</th>
+            <th style="width: 75pt; text-align: center;">अभ्यास प्रकार</th>
+            <th style="width: 55pt; text-align: center;">स्थिति</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">01</td>
+            <td><strong>देहात में विद्रोह:</strong> सुपा विपणन केंद्र, 12 मई 1875, बही-खाते और बंधपत्र जलाना</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 246 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 1 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">02</td>
+            <td><strong>नई राजस्व प्रणाली:</strong> बंबई दक्कन में रयतवाड़ी बंदोबस्त, रिकॉर्डियन लगान सिद्धांत</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 247 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 2 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">03</td>
+            <td><strong>राजस्व की मांग और कर्ज:</strong> 1830 का दशक, अकाल, गिरती कीमतें और साहूकारों का शिकंजा</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 248 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 3 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">04</td>
+            <td><strong>कपास में तेजी:</strong> अमेरिकी गृहयुद्ध (1861), ब्रिटेन की मांग और अग्रिम ऋण व्यवस्था</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 249 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 4 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">05</td>
+            <td><strong>ऋण का सूखना:</strong> गृहयुद्ध समाप्ति, कपास में मंदी और नए ऋण पर प्रतिबंध</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 250 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 5 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">06</td>
+            <td><strong>अन्याय का अनुभव:</strong> साहूकारों द्वारा नैतिक सीमाओं का उल्लंघन, अत्यधिक ब्याज और फर्जीवाड़ा</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 251 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 6 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">07</td>
+            <td><strong>परिसीमन कानून (1859):</strong> 3-वर्षीय ऋण बांड और साहूकारों द्वारा दुरुपयोग</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 252 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 7 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">08</td>
+            <td><strong>दक्कन दंगा आयोग:</strong> 1878 की रिपोर्ट, सरकारी राजस्व का बचाव और साहूकारों पर दोष</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 253 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 8 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">09</td>
+            <td><strong>आधिकारिक स्रोतों का मूल्यांकन:</strong> औपनिवेशिक अभिलेखों की सीमाएं और पूर्वाग्रह</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 254 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 9 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">10</td>
+            <td><strong>स्रोत 1 व 2:</strong> रैयतों की गवाही, संपत्ति कुर्की और हल-बैल की नीलामी</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 255 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 10 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">11</td>
+            <td><strong>स्रोत 3 व 4:</strong> राजस्व अधिकारियों की रिपोर्ट, किसानों की विपन्नता और अकाल</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 256 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 11 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">12</td>
+            <td><strong>कालक्रम एवं निष्कर्ष:</strong> 1879 का दक्कन कृषक राहत अधिनियम और सारांश</td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 257 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 12 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="page-footer">
+      <span>नेक्स्टसेम स्टडीगाइड | ncert.nextsem.online | कक्षा 12 इतिहास — विषय सूची एवं प्रगति ट्रैकर</span>
+      <span>पृष्ठ 2 (Content Index)</span>
+    </footer>
+
+  </div>
+</body>
+</html>

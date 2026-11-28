@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 12 History - Worksheet 9</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: 595.28pt 841.89pt;
+      margin: 12pt 16pt;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', -apple-system, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      width: 563.28pt;
+      height: 817.89pt;
+      margin: 0 auto;
+    }
+
+    .worksheet-page {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .master-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 5pt 10pt;
+      background: #ffffff;
+      margin-bottom: 8pt;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10pt;
+    }
+    .header-logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .header-logo-badge {
+      width: 38pt;
+      height: 24pt;
+      background: #07141f;
+      border: 1.5pt solid #10b981;
+      border-radius: 6pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1pt;
+    }
+    .logo-w {
+      color: #00d084;
+      font-weight: 900;
+      font-size: 13pt;
+      line-height: 1;
+    }
+    .logo-s {
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 14pt;
+      line-height: 1;
+    }
+    .logo-ws-text {
+      font-size: 5.5pt;
+      font-weight: 900;
+      letter-spacing: 1.5pt;
+      color: #000000;
+      margin-top: 1pt;
+      text-align: center;
+    }
+    .header-titles {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+    .header-main-title {
+      font-size: 11pt;
+      font-weight: 900;
+      letter-spacing: 0.2pt;
+      color: #000000;
+    }
+    .header-sub-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #000000;
+    }
+    .header-badges {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3pt;
+    }
+    .header-pill {
+      background: #000000;
+      color: #ffffff;
+      font-size: 7.5pt;
+      font-weight: 800;
+      padding: 2.5pt 8pt;
+      border-radius: 4pt;
+    }
+    .header-meta {
+      font-size: 7.5pt;
+      font-weight: 800;
+      color: #000000;
+    }
+
+    .student-meta-strip {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1.2pt solid #000000;
+      padding-bottom: 4pt;
+      margin-bottom: 8pt;
+      font-size: 8.5pt;
+      font-weight: 800;
+      color: #000000;
+    }
+    .meta-field {
+      border-bottom: 1.2pt dashed #000000;
+      display: inline-block;
+      width: 110pt;
+    }
+
+    .content-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .q-container {
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 7pt 10pt;
+      margin-bottom: 8pt;
+      background: #ffffff;
+    }
+    .q-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1pt solid #000000;
+      padding-bottom: 3.5pt;
+      margin-bottom: 5pt;
+    }
+    .q-title {
+      font-size: 9pt;
+      font-weight: 900;
+      color: #000000;
+    }
+    .q-score {
+      font-size: 8pt;
+      font-weight: 800;
+      background: #000000;
+      color: #ffffff;
+      padding: 1.5pt 7pt;
+      border-radius: 3pt;
+    }
+    .q-body {
+      font-size: 8.5pt;
+      font-weight: 700;
+      line-height: 1.38;
+      color: #000000;
+      margin-bottom: 5pt;
+      text-align: justify;
+    }
+
+    .hint-box {
+      background: #f0fdf4;
+      border-left: 3pt solid #10b981;
+      border-top: 0.8pt solid #000000;
+      border-right: 0.8pt solid #000000;
+      border-bottom: 0.8pt solid #000000;
+      padding: 4pt 7pt;
+      border-radius: 0 4pt 4pt 0;
+      font-size: 8pt;
+      line-height: 1.32;
+      color: #000000;
+      margin-bottom: 5pt;
+    }
+
+    .starter-box {
+      background: #fffbeb;
+      border-left: 3pt solid #f59e0b;
+      border-top: 0.8pt solid #000000;
+      border-right: 0.8pt solid #000000;
+      border-bottom: 0.8pt solid #000000;
+      padding: 4pt 7pt;
+      border-radius: 0 4pt 4pt 0;
+      font-size: 8pt;
+      line-height: 1.34;
+      color: #000000;
+    }
+
+    .writing-lines-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 4pt 0;
+      min-height: 380pt;
+    }
+    .ruled-line {
+      width: 100%;
+      height: 20pt;
+      border-bottom: 1pt solid #1e293b; /* Solid dark line for high-contrast laser printing */
+    }
+
+    .page-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1.2pt solid #000000;
+      padding-top: 4pt;
+      margin-top: 6pt;
+      font-size: 8pt;
+      font-weight: 800;
+      color: #000000;
+    }
+  </style>
+</head>
+<body>
+  <div class="worksheet-page">
+    
+    <header class="master-header">
+      <div class="header-left">
+        <div class="header-logo-container">
+          <div class="header-logo-badge">
+            <span class="logo-w">W</span>
+            <span class="logo-s">S</span>
+          </div>
+          <span class="logo-ws-text">WORKSHEET</span>
+        </div>
+
+        <div class="header-titles">
+          <div class="header-main-title">NEXTSEM STUDYGUIDE | NCERT CLASS 12 HISTORY (इतिहास)</div>
+          <div class="header-sub-title">अध्याय 10: देहात में विद्रोह • 4.1 आधिकारिक स्रोतों का आलोचनात्मक मूल्यांकन</div>
+        </div>
+      </div>
+
+      <div class="header-badges">
+        <span class="header-pill">RIGHT FACING PAGE (कार्यपत्रक 9)</span>
+        <span class="header-meta">दीर्घ उत्तरीय अभ्यास (150 शब्द) | पूर्णांक: 10 अंक</span>
+      </div>
+    </header>
+
+    <div class="student-meta-strip">
+      <span>विद्यार्थी का नाम: <span class="meta-field"></span></span>
+      <span>अनुक्रमांक (Roll No): <span class="meta-field" style="width: 80pt;"></span></span>
+      <span>दिनांक: <span class="meta-field" style="width: 80pt;"></span></span>
+    </div>
+
+    <div class="content-area">
+      <div class="q-container">
+        <div class="q-head-row">
+          <span class="q-title">प्रश्न 9 [दीर्घ उत्तरीय विश्लेषणात्मक प्रश्न]:</span>
+          <span class="q-score">10 अंक | शब्द सीमा: 150 शब्द</span>
+        </div>
+
+        <div class="q-body">
+          बाएं पृष्ठ (NCERT पृष्ठ 254: 'आधिकारिक स्रोतों का मूल्यांकन') के संदर्भ में विवेचना कीजिए कि एक इतिहासकार को दक्कन दंगा आयोग जैसी सरकारी रिपोर्टों का अध्ययन करते समय किन सावधानियों और सीमाओं का ध्यान रखना चाहिए? आधिकारिक रिकॉर्ड किस प्रकार औपनिवेशिक शासकों की पूर्वाग्रहयुक्त मानसिकता और आत्म-रक्षा की प्रवृत्ति को दर्शाते हैं? (150 शब्द)
+        </div>
+
+        <div class="hint-box">
+          💡 <strong>मुख्य बिंदु (Hints):</strong> आधिकारिक स्रोत सरकार के दृष्टिकोण को दर्शाते हैं, निष्पक्ष सत्य नहीं • सरकारी अधिकारियों द्वारा स्वयं की राजस्व नीति को निर्दोष ठहराने का प्रयास • साहूकारों को 'लालची और कपटी' बताकर सारा दोष उन पर मढ़ना • किसानों की वास्तविक पीड़ा और गरीबी को केवल असावधानी बताना • अन्य गैर-सरकारी स्रोतों, समाचार पत्रों व लोक साक्ष्यों से मिलान की आवश्यकता।
+        </div>
+
+        <div class="starter-box">
+          ✍️ <strong>उत्तर की शुरुआत (पूर्व-लिखित संकेत):</strong> प्रस्तुत पाठ्यांश इतिहास लेखन की एक अत्यंत महत्वपूर्ण पद्धति की ओर हमारा ध्यान आकर्षित करता है कि सरकारी या आधिकारिक दस्तावेजों को बिना आलोचनात्मक परीक्षण के स्वीकार नहीं किया जा सकता। दक्कन दंगा आयोग की रिपोर्ट औपनिवेशिक नौकरशाही द्वारा तैयार की गई थी, जिनका प्राथमिक उद्देश्य यह सिद्ध करना था कि किसानों का आक्रोश ब्रिटिश सरकार की कठोर भू-राजस्व नीतियों के कारण नहीं था, बल्कि...
+        </div>
+      </div>
+
+      <div class="writing-lines-container">
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>नेक्स्टसेम स्टडीगाइड | ncert.nextsem.online | कक्षा 12 इतिहास — देहात में विद्रोह (दक्कन दंगा)</span>
+      <span>प्रिन्ट हेतु आदर्श A4 कार्यपुस्तिका | दायां पृष्ठ (Sheet 9)</span>
+    </footer>
+
+  </div>
+</body>
+</html>
