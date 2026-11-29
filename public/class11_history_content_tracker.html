@@ -35,7 +35,7 @@
       justify-content: space-between;
     }
 
-    /* Header */
+    /* Header with WS Badge */
     .master-header {
       display: flex;
       align-items: center;
@@ -68,24 +68,24 @@
       justify-content: center;
       gap: 1pt;
     }
-    .logo-n {
+    .logo-w {
       color: #00d084;
       font-weight: 900;
-      font-size: 15pt;
+      font-size: 13pt;
       line-height: 1;
       font-family: -apple-system, sans-serif;
     }
     .logo-s {
       color: #ffffff;
       font-weight: 900;
-      font-size: 15pt;
+      font-size: 14pt;
       line-height: 1;
       font-family: -apple-system, sans-serif;
     }
-    .logo-ncert-text {
-      font-size: 6.5pt;
+    .logo-ws-text {
+      font-size: 5.5pt;
       font-weight: 900;
-      letter-spacing: 2pt;
+      letter-spacing: 1.5pt;
       color: #000000;
       margin-top: 1pt;
       text-align: center;
@@ -122,28 +122,28 @@
       background: #f8fafc;
       border: 1.2pt solid #000000;
       border-radius: 6pt;
-      padding: 8pt 12pt;
-      margin-bottom: 8pt;
+      padding: 7pt 10pt;
+      margin-bottom: 7pt;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
     .hero-text {
-      font-size: 8.5pt;
+      font-size: 8.2pt;
       font-weight: 700;
       color: #1e293b;
-      line-height: 1.4;
+      line-height: 1.35;
     }
     .hero-stats {
       display: flex;
-      gap: 8pt;
+      gap: 6pt;
     }
     .stat-pill {
       background: #ffffff;
       border: 1pt solid #cbd5e1;
       border-radius: 4pt;
-      padding: 3pt 8pt;
-      font-size: 8pt;
+      padding: 2.5pt 7pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #0f172a;
     }
@@ -161,24 +161,24 @@
       width: 100%;
       border-collapse: collapse;
       text-align: left;
-      font-size: 8pt;
+      font-size: 7.8pt;
     }
     .tracker-table th {
       background: #0f172a;
       color: #ffffff;
       font-weight: 800;
-      padding: 5pt 7pt;
+      padding: 4.5pt 6pt;
       border: 1pt solid #334155;
-      font-size: 7.8pt;
+      font-size: 7.5pt;
       text-transform: uppercase;
       letter-spacing: 0.2pt;
     }
     .tracker-table td {
-      padding: 4.5pt 7pt;
+      padding: 4pt 6pt;
       border: 1pt solid #cbd5e1;
       font-weight: 600;
       color: #1e293b;
-      line-height: 1.28;
+      line-height: 1.25;
     }
     .tracker-table tr:nth-child(even) {
       background: #f8fafc;
@@ -190,25 +190,20 @@
     .status-badge-done {
       background: #10b981;
       color: #ffffff;
-      font-size: 6.8pt;
+      font-size: 6.5pt;
       font-weight: 800;
-      padding: 1.5pt 5pt;
+      padding: 1.5pt 4.5pt;
       border-radius: 3pt;
       display: inline-block;
     }
     .status-badge-pending {
       background: #e2e8f0;
       color: #475569;
-      font-size: 6.8pt;
+      font-size: 6.5pt;
       font-weight: 800;
-      padding: 1.5pt 5pt;
+      padding: 1.5pt 4.5pt;
       border-radius: 3pt;
       display: inline-block;
-    }
-    .tag-facing {
-      font-size: 7pt;
-      font-weight: 800;
-      color: #2563eb;
     }
 
     /* Footer */
@@ -228,52 +223,49 @@
 <body>
   <div class="index-page">
     
-    <!-- Top Header with NS + NCERT Branding -->
     <header class="master-header">
       <div class="header-left">
         <div class="header-logo-container">
           <div class="header-logo-badge">
-            <span class="logo-n">N</span>
+            <span class="logo-w">W</span>
             <span class="logo-s">S</span>
           </div>
-          <span class="logo-ncert-text">NCERT</span>
+          <span class="logo-ws-text">WORKSHEET</span>
         </div>
 
         <div class="header-titles">
           <div class="header-main-title">NEXTSEM STUDYGUIDE | NCERT CLASS 11 HISTORY (इतिहास)</div>
-          <div class="header-sub-title">अध्याय 1: लेखन कला और शहरी जीवन (Writing and City Life) • कार्य प्रगति एवं विषय सूची</div>
+          <div class="header-sub-title">अध्याय 1: लेखन कला और शहरी जीवन • कार्य प्रगति एवं विषय सूची</div>
         </div>
       </div>
 
-      <div class="header-badge">📋 CONTENT TRACKER (विषय सूची)</div>
+      <div class="header-badge">📋 CONTENT TRACKER</div>
     </header>
 
-    <!-- Hero Tracker Banner -->
     <div class="hero-banner">
       <div class="hero-text">
-        <strong>इंटरलीव्ड फेसिंग वर्कबुक निर्देश:</strong> प्रत्येक विषय के लिए बायां पृष्ठ (Left Page) NCERT की मूल पाठ्यपुस्तक का पूर्ण पृष्ठ होगा और दायां पृष्ठ (Right Page) उसी पृष्ठ से संबंधित 150-शब्द दीर्घ उत्तरीय अभ्यास कार्यपुस्तिका होगी। जैसे-जैसे प्रत्येक पृष्ठ का कार्य तैयार होगा, यह सूची अपडेट होती रहेगी।
+        <strong>फेसिंग वर्कबुक निर्देश:</strong> प्रत्येक विषय के लिए बायां पृष्ठ (Left Page) NCERT की मूल पाठ्यपुस्तक का पूर्ण पृष्ठ है और दायां पृष्ठ (Right Page) उसी पृष्ठ का 150-शब्द का 1 सिंगल मास्टर प्रश्न अभ्यास है।
       </div>
       <div class="hero-stats">
-        <div class="stat-pill">कुल विषय: 12 भाग</div>
-        <div class="stat-pill" style="border-color: #10b981; color: #047857; background: #ecfdf5;">प्रगति: 02 भाग पूर्ण</div>
+        <div class="stat-pill">कुल विषय: 10 भाग</div>
+        <div class="stat-pill" style="border-color: #10b981; color: #047857; background: #ecfdf5;">प्रगति: 05 भाग पूर्ण</div>
       </div>
     </div>
 
-    <!-- Live Content Tracker Table -->
     <div class="table-container">
       <table class="tracker-table">
         <thead>
           <tr>
-            <th style="width: 32pt; text-align: center;">क्र.</th>
+            <th style="width: 28pt; text-align: center;">क्र.</th>
             <th>अध्याय उप-विषय (NCERT Topic)</th>
             <th style="width: 70pt; text-align: center;">NCERT पृष्ठ</th>
-            <th style="width: 80pt; text-align: center;">वर्कबुक पृष्ठ</th>
-            <th style="width: 75pt; text-align: center;">अभ्यास प्रकार</th>
-            <th style="width: 60pt; text-align: center;">स्थिति</th>
+            <th style="width: 75pt; text-align: center;">वर्कबुक पृष्ठ</th>
+            <th style="width: 80pt; text-align: center;">अभ्यास प्रकार</th>
+            <th style="width: 55pt; text-align: center;">स्थिति</th>
           </tr>
         </thead>
         <tbody>
-          <!-- Topic 1: COMPLETED -->
+          <!-- Topic 1 -->
           <tr class="completed-row">
             <td style="text-align: center; font-weight: 900;">01</td>
             <td>
@@ -281,67 +273,67 @@
             </td>
             <td style="text-align: center; font-weight: 800;">पृष्ठ 2 (Left)</td>
             <td style="text-align: center; font-weight: 800;">कार्यपत्रक 1 (Right)</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
             <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
           </tr>
 
-          <!-- Topic 2: COMPLETED -->
+          <!-- Topic 2 -->
           <tr class="completed-row">
             <td style="text-align: center; font-weight: 900;">02</td>
             <td><strong>मेसोपोटामिया और उसका भूगोल:</strong> दजला-फरात नदियां, रेगिस्तानी भाग में उपजाऊ गाद, कृषि अधिशेष और प्रारंभिक बस्तियां</td>
             <td style="text-align: center; font-weight: 800;">पृष्ठ 3 (Left)</td>
             <td style="text-align: center; font-weight: 800;">कार्यपत्रक 2 (Right)</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
             <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
           </tr>
 
-          <!-- Topic 3: NEXT IN PROGRESS -->
-          <tr>
+          <!-- Topic 3 -->
+          <tr class="completed-row">
             <td style="text-align: center; font-weight: 900;">03</td>
             <td><strong>शहरीकरण का महत्व एवं श्रम विभाजन:</strong> नगरों में खाद्य उत्पादन के अलावा विनिर्माण, व्यापार व सेवाओं का जटिल सामाजिक संगठन</td>
-            <td style="text-align: center;">पृष्ठ 4-5</td>
-            <td style="text-align: center;">कार्यपत्रक 3</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
-            <td style="text-align: center;"><span class="status-badge-pending" style="background: #fef3c7; color: #92400e;">⏳ प्रक्रिया में</span></td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 4 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 3 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
           </tr>
 
           <!-- Topic 4 -->
-          <tr>
-            <td style="text-align: center;">04</td>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">04</td>
             <td><strong>शहरी माल की आवाजाही एवं जल परिवहन:</strong> धातु, पत्थर, लकड़ी का अभाव एवं फरात नदी जलमार्ग द्वारा व्यापार का संचालन</td>
-            <td style="text-align: center;">पृष्ठ 6-7</td>
-            <td style="text-align: center;">कार्यपत्रक 4</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
-            <td style="text-align: center;"><span class="status-badge-pending">प्रतीक्षित</span></td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 5 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 4 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
           </tr>
 
           <!-- Topic 5 -->
-          <tr>
-            <td style="text-align: center;">05</td>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">05</td>
             <td><strong>लेखन कला का विकास एवं मिट्टी की पट्टिकाएं:</strong> कीलाकार (Cuneiform) लिपि का प्रादुर्भाव, प्रतीकों के अर्थ और हिसाब-किताब</td>
-            <td style="text-align: center;">पृष्ठ 8-9</td>
-            <td style="text-align: center;">कार्यपत्रक 5</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
-            <td style="text-align: center;"><span class="status-badge-pending">प्रतीक्षित</span></td>
+            <td style="text-align: center; font-weight: 800;">पृष्ठ 6 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">कार्यपत्रक 5 (Right)</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ तैयार</span></td>
           </tr>
 
           <!-- Topic 6 -->
           <tr>
-            <td style="text-align: center;">06</td>
+            <td style="text-align: center; font-weight: 900;">06</td>
             <td><strong>लेखन प्रणाली का प्रयोग एवं साक्षरता:</strong> लिपिकों का महत्व, राजाओं द्वारा लिखित संदेश भेजने की परंपरा (एन्मरकर की कथा)</td>
-            <td style="text-align: center;">पृष्ठ 10-11</td>
+            <td style="text-align: center;">पृष्ठ 7-8</td>
             <td style="text-align: center;">कार्यपत्रक 6</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
-            <td style="text-align: center;"><span class="status-badge-pending">प्रतीक्षित</span></td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
+            <td style="text-align: center;"><span class="status-badge-pending" style="background: #fef3c7; color: #92400e;">⏳ प्रक्रिया में</span></td>
           </tr>
 
           <!-- Topic 7 -->
           <tr>
             <td style="text-align: center;">07</td>
             <td><strong>दक्षिणी मेसोपोटामिया का शहरीकरण - मंदिर एवं राजा:</strong> उरुक शहर, चन्द्र देवता 'उर' व 'इनान्ना' के मंदिर, श्रम की अनिवार्यता</td>
-            <td style="text-align: center;">पृष्ठ 12-14</td>
+            <td style="text-align: center;">पृष्ठ 9-11</td>
             <td style="text-align: center;">कार्यपत्रक 7</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
             <td style="text-align: center;"><span class="status-badge-pending">प्रतीक्षित</span></td>
           </tr>
 
@@ -349,9 +341,9 @@
           <tr>
             <td style="text-align: center;">08</td>
             <td><strong>उर नगर में जनजीवन एवं आवासीय संरचना:</strong> संकरी व घुमावदार गलियां, जल निकासी व्यवस्था, अंधविश्वास एवं पारिवारिक जीवन</td>
-            <td style="text-align: center;">पृष्ठ 15-17</td>
+            <td style="text-align: center;">पृष्ठ 12-14</td>
             <td style="text-align: center;">कार्यपत्रक 8</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
             <td style="text-align: center;"><span class="status-badge-pending">प्रतीक्षित</span></td>
           </tr>
 
@@ -359,9 +351,9 @@
           <tr>
             <td style="text-align: center;">09</td>
             <td><strong>मारी का एक व्यापारिक नगर के रूप में उत्थान:</strong> राजा जिम्रीलिम का राजमहल, कांस्य व तांबे का अंतरक्षेत्रीय व्यापार, पशुचारक संघर्ष</td>
-            <td style="text-align: center;">पृष्ठ 18-20</td>
+            <td style="text-align: center;">पृष्ठ 15-18</td>
             <td style="text-align: center;">कार्यपत्रक 9</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
             <td style="text-align: center;"><span class="status-badge-pending">प्रतीक्षित</span></td>
           </tr>
 
@@ -369,16 +361,15 @@
           <tr>
             <td style="text-align: center;">10</td>
             <td><strong>मेसोपोटामियाई सभ्यता की विश्व को देन:</strong> काल गणना (वर्ष, माह, दिन, घंटे का विभाजन), गणितीय सारणियां एवं पुस्तकालय परंपरा</td>
-            <td style="text-align: center;">पृष्ठ 21-23</td>
+            <td style="text-align: center;">पृष्ठ 19-21</td>
             <td style="text-align: center;">कार्यपत्रक 10</td>
-            <td style="text-align: center;">150 शब्द दीर्घ उत्तरीय</td>
+            <td style="text-align: center;">150 शब्द (1 प्रश्न)</td>
             <td style="text-align: center;"><span class="status-badge-pending">प्रतीक्षित</span></td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <!-- Footer -->
     <footer class="page-footer">
       <span>नेक्स्टसेम स्टडीगाइड | ncert.nextsem.online | कक्षा 11 इतिहास — अध्याय 1: विषय सूची एवं प्रगति ट्रैकर</span>
       <span>पृष्ठ 2 (Content Index)</span>

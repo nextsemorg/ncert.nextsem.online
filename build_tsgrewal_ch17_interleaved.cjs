@@ -362,6 +362,16 @@ async function buildTSGrewalCh17InterleavedPdf() {
     });
   }
 
+  if (fs.existsSync('public/test_acc17_cover.pdf') && fs.existsSync('public/test_acc17_tracker.pdf')) {
+    const coverDoc = await PDFDocument.load(fs.readFileSync('public/test_acc17_cover.pdf'));
+    const trackerDoc = await PDFDocument.load(fs.readFileSync('public/test_acc17_tracker.pdf'));
+    const [covP] = await interleavedDoc.copyPages(coverDoc, [0]);
+    interleavedDoc.addPage(covP);
+    const [trP] = await interleavedDoc.copyPages(trackerDoc, [0]);
+    interleavedDoc.addPage(trP);
+    console.log('Prepended Page 1 Cover and Page 2 Tracker successfully!');
+  }
+
   // Iterate over all 36 pages
   for (let i = 0; i < pageCount; i++) {
     const pageData = workbookData[i];

@@ -38,10 +38,10 @@ async function buildHistoryWorkbook() {
     const { width, height } = page.getSize();
     const { fontReg, fontB, fontOb } = fonts;
 
-    const brandDark = rgb(0.12, 0.16, 0.24); // Professional Deep Navy/Slate
+    const brandDark = rgb(0, 0, 0); // 100% Solid Jet Black for Laser Sharpness // Professional Deep Navy/Slate
     const brandAccent = rgb(0.85, 0.47, 0.03); // Warm Ochre/Gold for History
-    const borderGrey = rgb(0.75, 0.78, 0.82);
-    const lightBg = rgb(0.97, 0.98, 0.99);
+    const borderGrey = rgb(0, 0, 0); // Solid Black Borders
+    const lightBg = rgb(1, 1, 1);
 
     // Outer framing box
     page.drawRectangle({
@@ -50,7 +50,7 @@ async function buildHistoryWorkbook() {
       width: width - 40,
       height: height - 40,
       borderColor: borderGrey,
-      borderWidth: 1.2,
+      borderWidth: 1.8,
       color: rgb(1, 1, 1),
     });
 
@@ -62,7 +62,7 @@ async function buildHistoryWorkbook() {
       height: 55,
       color: lightBg,
       borderColor: borderGrey,
-      borderWidth: 1,
+      borderWidth: 1.5,
     });
 
     // Brand Logo Pill
@@ -108,7 +108,7 @@ async function buildHistoryWorkbook() {
       height: 18,
       color: isTeacher ? rgb(0.98, 0.92, 0.85) : rgb(0.9, 0.94, 0.98),
       borderColor: isTeacher ? brandAccent : brandDark,
-      borderWidth: 1,
+      borderWidth: 1.5,
       borderRadius: 3,
     });
     page.drawText(badgeText, {
@@ -213,7 +213,7 @@ async function buildHistoryWorkbook() {
         width: width - 50,
         height: boxH,
         borderColor: borderGrey,
-        borderWidth: 1,
+        borderWidth: 1.5,
         color: rgb(1, 1, 1),
       });
 
@@ -328,7 +328,7 @@ async function buildHistoryWorkbook() {
           page.drawLine({
             start: { x: 32, y: ruleY },
             end: { x: width - 32, y: ruleY },
-            color: rgb(0.88, 0.9, 0.92),
+            color: rgb(0.2, 0.2, 0.2), // Dark Crisp Ruled Lines
             thickness: 0.6,
           });
           ruleY -= 13;
@@ -343,7 +343,7 @@ async function buildHistoryWorkbook() {
       start: { x: 25, y: 35 },
       end: { x: width - 25, y: 35 },
       color: borderGrey,
-      thickness: 0.8,
+      thickness: 1.2,
     });
 
     page.drawText(

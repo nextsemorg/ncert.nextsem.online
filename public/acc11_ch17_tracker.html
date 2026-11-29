@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 11 Accountancy Ch 17 - Content Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: 595.28pt 841.89pt;
+      margin: 12pt 16pt;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      width: 563.28pt;
+      height: 817.89pt;
+      margin: 0 auto;
+    }
+
+    .index-page {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .master-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      padding: 5pt 10pt;
+      background: #ffffff;
+      margin-bottom: 8pt;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10pt;
+    }
+    .header-logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .header-logo-badge {
+      width: 38pt;
+      height: 24pt;
+      background: #07141f;
+      border: 1.5pt solid #10b981;
+      border-radius: 6pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1pt;
+    }
+    .logo-w {
+      color: #00d084;
+      font-weight: 900;
+      font-size: 13pt;
+      line-height: 1;
+    }
+    .logo-s {
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 14pt;
+      line-height: 1;
+    }
+    .logo-ws-text {
+      font-size: 5.5pt;
+      font-weight: 900;
+      letter-spacing: 1.5pt;
+      color: #000000;
+      margin-top: 1pt;
+      text-align: center;
+    }
+    .header-titles {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+    .header-main-title {
+      font-size: 11pt;
+      font-weight: 900;
+      letter-spacing: 0.2pt;
+      color: #000000;
+    }
+    .header-sub-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #334155;
+    }
+    .header-badge {
+      background: #000000;
+      color: #ffffff;
+      font-size: 8pt;
+      font-weight: 800;
+      padding: 3pt 10pt;
+      border-radius: 4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.3pt;
+    }
+
+    .hero-banner {
+      background: #f8fafc;
+      border: 1.2pt solid #000000;
+      border-radius: 6pt;
+      padding: 7pt 10pt;
+      margin-bottom: 7pt;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .hero-text {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.35;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 6pt;
+    }
+    .stat-pill {
+      background: #ffffff;
+      border: 1pt solid #cbd5e1;
+      border-radius: 4pt;
+      padding: 2.5pt 7pt;
+      font-size: 7.5pt;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .table-container {
+      flex: 1;
+      border: 1.5pt solid #000000;
+      border-radius: 6pt;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .tracker-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 7.8pt;
+    }
+    .tracker-table th {
+      background: #0f172a;
+      color: #ffffff;
+      font-weight: 800;
+      padding: 4.5pt 6pt;
+      border: 1pt solid #334155;
+      font-size: 7.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.2pt;
+    }
+    .tracker-table td {
+      padding: 4pt 6pt;
+      border: 1pt solid #cbd5e1;
+      font-weight: 600;
+      color: #1e293b;
+      line-height: 1.25;
+    }
+    .tracker-table tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    .tracker-table tr.completed-row {
+      background: #f0fdf4;
+      font-weight: 700;
+    }
+    .status-badge-done {
+      background: #10b981;
+      color: #ffffff;
+      font-size: 6.5pt;
+      font-weight: 800;
+      padding: 1.5pt 4.5pt;
+      border-radius: 3pt;
+      display: inline-block;
+    }
+    .status-badge-pending {
+      background: #e2e8f0;
+      color: #475569;
+      font-size: 6.5pt;
+      font-weight: 800;
+      padding: 1.5pt 4.5pt;
+      border-radius: 3pt;
+      display: inline-block;
+    }
+
+    .page-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1.2pt solid #000000;
+      padding-top: 4pt;
+      margin-top: 6pt;
+      font-size: 8pt;
+      font-weight: 700;
+      color: #334155;
+    }
+  </style>
+</head>
+<body>
+  <div class="index-page">
+    
+    <header class="master-header">
+      <div class="header-left">
+        <div class="header-logo-container">
+          <div class="header-logo-badge">
+            <span class="logo-w">W</span>
+            <span class="logo-s">S</span>
+          </div>
+          <span class="logo-ws-text">WORKSHEET</span>
+        </div>
+
+        <div class="header-titles">
+          <div class="header-main-title">NEXTSEM STUDYGUIDE | CLASS 11 ACCOUNTANCY (T.S. GREWAL)</div>
+          <div class="header-sub-title">Chapter 17: Rectification of Errors • Live Content Tracker & Progress Index</div>
+        </div>
+      </div>
+
+      <div class="header-badge">📋 CONTENT TRACKER</div>
+    </header>
+
+    <div class="hero-banner">
+      <div class="hero-text">
+        <strong>Facing Layout Structure:</strong> Even Page (Left) = Full T.S. Grewal Textbook page. Odd Page (Right) = Corresponding Full A4 Worksheet with conceptual starter journal entries, hints, and structured ruled lines.
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill">Total Textbook Pages: 36</div>
+        <div class="stat-pill" style="border-color: #10b981; color: #047857; background: #ecfdf5;">Total Interleaved Pages: 74</div>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table class="tracker-table">
+        <thead>
+          <tr>
+            <th style="width: 28pt; text-align: center;">No.</th>
+            <th>Curriculum Topic / Illustration Scope</th>
+            <th style="width: 70pt; text-align: center;">Book Page</th>
+            <th style="width: 75pt; text-align: center;">Sheet Page</th>
+            <th style="width: 80pt; text-align: center;">Exercise Focus</th>
+            <th style="width: 55pt; text-align: center;">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">01</td>
+            <td><strong>Introduction & Meaning of Errors:</strong> Stages of errors (Recording, Posting, Balancing, Trial Balance)</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.1 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 1 (Right)</td>
+            <td style="text-align: center;">Theoretical & Concept</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">02</td>
+            <td><strong>Classification of Errors:</strong> Errors of Omission (Partial & Complete), Errors of Commission</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.2 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 2 (Right)</td>
+            <td style="text-align: center;">Classification Analysis</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">03</td>
+            <td><strong>Errors of Principle & Compensating Errors:</strong> Capital vs Revenue distinction and compensating mechanisms</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.3 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 3 (Right)</td>
+            <td style="text-align: center;">Principle Journaling</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">04</td>
+            <td><strong>Rectification Before Trial Balance:</strong> Single-sided errors rectified without Suspense Account</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.4 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 4 (Right)</td>
+            <td style="text-align: center;">Direct Ledger Adjustment</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">05</td>
+            <td><strong>Two-Sided Errors Rectification:</strong> Rectifying entry via Reverse & Correct Entry methodology</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.5 (Left)</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 5 (Right)</td>
+            <td style="text-align: center;">3-Step Journal Entry</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">06</td>
+            <td><strong>Suspense Account Mechanism:</strong> Rectification after Trial Balance preparation (Illustrations 1-5)</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.6-17.8</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 6-8</td>
+            <td style="text-align: center;">Suspense Postings</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">07</td>
+            <td><strong>Comprehensive Illustrations:</strong> Casting, Carry-forward, and Posting Errors (Illustrations 6-15)</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.9-17.20</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 9-20</td>
+            <td style="text-align: center;">Full Problem Solving</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+          <tr class="completed-row">
+            <td style="text-align: center; font-weight: 900;">08</td>
+            <td><strong>Advanced Practical Problems:</strong> Rectification after Final Accounts and P&L Adjustment (Illus 16-25)</td>
+            <td style="text-align: center; font-weight: 800;">Page 17.21-17.36</td>
+            <td style="text-align: center; font-weight: 800;">Sheet 21-36</td>
+            <td style="text-align: center;">HOTS & Board Problems</td>
+            <td style="text-align: center;"><span class="status-badge-done">✅ Ready</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="page-footer">
+      <span>NextSem StudyGuide • worksheet.nextsem.online • T.S. Grewal Chapter 17</span>
+      <span>Page 2 (Content Index & Progress Tracker)</span>
+    </footer>
+
+  </div>
+</body>
+</html>
