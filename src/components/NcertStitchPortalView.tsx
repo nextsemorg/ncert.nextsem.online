@@ -884,29 +884,60 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
                 </div>
 
                 {/* Full A4 Printable Workbook Button */}
-                <a
-                  href={getChapterWorksheetOrPaperUrl(activeChapterForModal.chapter, activeChapterForModal.bookTitle) || "https://ncert.nextsem.online/class11_accountancy_ch17_workbook.pdf"}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    height: '46px',
-                    borderRadius: '14px',
-                    background: 'linear-gradient(135deg, #00d084 0%, #10b981 100%)',
-                    color: '#07141f',
-                    fontWeight: 900,
-                    fontSize: '13px',
-                    textDecoration: 'none',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: '8px',
-                    boxShadow: '0 6px 20px rgba(0, 208, 132, 0.3)',
-                    cursor: 'pointer'
-                  }}
-                >
-                  <FileCheck2 size={16} />
-                  <span>Open Full Interleaved A4 Printable Workbook</span>
-                </a>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  <a
+                    href={getChapterWorksheetOrPaperUrl(activeChapterForModal.chapter, activeChapterForModal.bookTitle) || "https://ncert.nextsem.online/class11_accountancy_ch17_workbook.pdf"}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      height: '46px',
+                      borderRadius: '14px',
+                      background: 'linear-gradient(135deg, #00d084 0%, #10b981 100%)',
+                      color: '#07141f',
+                      fontWeight: 900,
+                      fontSize: '13px',
+                      textDecoration: 'none',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      boxShadow: '0 6px 20px rgba(0, 208, 132, 0.3)',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <FileCheck2 size={16} />
+                    <span>Open Student Interleaved Workbook (Without Hints)</span>
+                  </a>
+
+                  {/* Teacher Solved Key Button */}
+                  <a
+                    href={
+                      (activeChapterForModal.bookTitle.toUpperCase().includes('VIGYAN') || activeChapterForModal.chapter.id.includes('jhsc'))
+                        ? "/worksheets/class-10/teacher-keys/class10_vigyan_ch01_teacher_key.pdf"
+                        : "/worksheets/class-10/teacher-keys/class10_science_ch01_teacher_key.pdf"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      height: '44px',
+                      borderRadius: '14px',
+                      background: 'linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%)',
+                      color: '#07141f',
+                      fontWeight: 900,
+                      fontSize: '13px',
+                      textDecoration: 'none',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      boxShadow: '0 6px 20px rgba(245, 158, 11, 0.3)',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <Key size={16} />
+                    <span>🔑 Teacher Solved Key (Pass: nextsem2026)</span>
+                  </a>
+                </div>
               </div>
 
             </div>

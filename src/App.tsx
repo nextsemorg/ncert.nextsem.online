@@ -18,6 +18,7 @@ import { AdminPortalView } from './components/AdminPortalView';
 import { Footer } from './components/Footer';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { getMergedClassesData } from './utils/customChaptersStorage';
+import { getSubjectSlug, buildPermanentUrl } from './utils/slugHelper';
 
 // Dedicated Drawer Pages
 import { InbuiltReaderInfoView } from './components/pages/InbuiltReaderInfoView';
@@ -109,15 +110,67 @@ function getInitialStateFromUrl() {
   let initialViewMode: ViewMode = 'DASHBOARD';
   const normalizedPath = pathname.replace(/\/$/, '');
 
-  if (normalizedPath === '/class11' || normalizedPath === '/class-11' || pathname === '/class11.html' || (classParam === '11' && !subjectParam && !viewParam)) {
-    initialViewMode = 'CLASS_11_HUB';
-    initialClass = 11;
-    initialSubject = null;
-  } else if (normalizedPath === '/class9' || normalizedPath === '/class-9' || (classParam === '9' && !subjectParam && !viewParam)) {
-    initialViewMode = 'CLASS_9_HUB';
-    initialClass = 9;
-    initialSubject = null;
-  } else if (normalizedPath === '/class9/maths-part2' || normalizedPath === '/class9/maths2' || (classParam === '9' && (subjectParam === 'c9-maths-part2' || subjectParam === 'maths-part2' || subjectParam === 'maths2' || (subjectParam === 'c9-maths' && bookParam === 'part-2')))) {
+  // 1. Hierarchical Semantic URL Parsing (/classN, /classN/subject, /classN/subject/ch-X-slug)
+  const pathParts = normalizedPath.split('/').filter(Boolean);
+  const classMatch = pathParts[0]?.match(/^class-?(\d+)$/i);
+
+  if (classMatch) {
+    const parsedClassNum = Number(classMatch[1]);
+    const targetClass = classesData.find(c => c.classNumber === parsedClassNum);
+    if (targetClass) {
+      initialClass = parsedClassNum;
+      
+      // If path has subject segment: /classN/:subjectSlug
+      if (pathParts[1]) {
+        const subSlug = pathParts[1].toLowerCase();
+        const matchedSubject = targetClass.subjects.find(s => {
+          const sSlug = getSubjectSlug(s);
+          const sIdClean = s.id.toLowerCase().replace(/^c\d+-/, '');
+          return sSlug === subSlug || sIdClean === subSlug || s.name.toLowerCase().includes(subSlug);
+        });
+
+        if (matchedSubject) {
+          initialSubject = matchedSubject;
+          initialBookTitle = `${matchedSubject.name} (Class ${parsedClassNum})`;
+
+          // If path has chapter segment: /classN/:subjectSlug/ch-:chapterNum-:chapterSlug
+          if (pathParts[2]) {
+            const chMatch = pathParts[2].match(/^ch-?(\d+)/i);
+            const chNum = chMatch ? Number(chMatch[1]) : Number(chapterParam);
+            if (chNum) {
+              const matchedCh = matchedSubject.chapters.find(ch => ch.chapterNumber === chNum);
+              if (matchedCh) {
+                initialChapter = matchedCh;
+                initialViewMode = 'PDF_READER';
+              }
+            }
+          }
+
+          if (!initialChapter) {
+            initialViewMode = 'BOOK_CHAPTERS';
+          }
+        } else {
+          initialViewMode = parsedClassNum === 11 ? 'CLASS_11_HUB' : parsedClassNum === 9 ? 'CLASS_9_HUB' : 'CLASS_SUBJECTS';
+        }
+      } else {
+        // Just /classN
+        if (parsedClassNum === 11) initialViewMode = 'CLASS_11_HUB';
+        else if (parsedClassNum === 9) initialViewMode = 'CLASS_9_HUB';
+        else initialViewMode = 'CLASS_SUBJECTS';
+      }
+    }
+  }
+
+  if (initialViewMode === 'DASHBOARD') {
+    if (normalizedPath === '/class11' || normalizedPath === '/class-11' || pathname === '/class11.html' || (classParam === '11' && !subjectParam && !viewParam)) {
+      initialViewMode = 'CLASS_11_HUB';
+      initialClass = 11;
+      initialSubject = null;
+    } else if (normalizedPath === '/class9' || normalizedPath === '/class-9' || (classParam === '9' && !subjectParam && !viewParam)) {
+      initialViewMode = 'CLASS_9_HUB';
+      initialClass = 9;
+      initialSubject = null;
+    } else if (normalizedPath === '/class9/maths-part2' || normalizedPath === '/class9/maths2' || (classParam === '9' && (subjectParam === 'c9-maths-part2' || subjectParam === 'maths-part2' || subjectParam === 'maths2' || (subjectParam === 'c9-maths' && bookParam === 'part-2')))) {
     initialClass = 9;
     const c9Info = classesData.find(c => c.classNumber === 9);
     initialSubject = c9Info?.subjects.find((s: Subject) => s.id === 'c9-maths-part2') || c9Info?.subjects.find((s: Subject) => s.id === 'c9-maths') || null;
@@ -316,6 +369,7 @@ function getInitialStateFromUrl() {
   else if (initialSubject) initialViewMode = 'BOOK_CHAPTERS';
   else if (classParam) initialViewMode = 'CLASS_SUBJECTS';
   else if (viewParam === 'classes') initialViewMode = 'CLASSES';
+  }
 
   return {
     initialClass,
@@ -479,6 +533,21 @@ export function App() {
 
   // Keep Browser URL in sync with App State
   useEffect(() => {
+    // 1. Permanent Hierarchical Semantic URLs (/classN, /classN/subject, /classN/subject/ch-X-slug)
+    if (viewMode === 'PDF_READER' && selectedSubject && selectedChapter && selectedClass) {
+      const permUrl = buildPermanentUrl(selectedClass, selectedSubject, selectedChapter);
+      window.history.replaceState(null, '', permUrl);
+      return;
+    }
+    if ((viewMode === 'BOOK_CHAPTERS' || viewMode === 'SUBJECT_BOOKS') && selectedSubject && selectedClass) {
+      const permUrl = buildPermanentUrl(selectedClass, selectedSubject);
+      window.history.replaceState(null, '', permUrl);
+      return;
+    }
+    if (viewMode === 'CLASS_SUBJECTS' && selectedClass) {
+      window.history.replaceState(null, '', `/class${selectedClass}`);
+      return;
+    }
     if (viewMode === 'CLASS_11_HUB') {
       window.history.replaceState(null, '', '/class11');
       return;
@@ -487,22 +556,8 @@ export function App() {
       window.history.replaceState(null, '', '/class9');
       return;
     }
-
-    if (selectedClass === 9 && selectedSubject) {
-      let slug = 'maths';
-      if (selectedSubject.id === 'c9-maths') slug = 'maths';
-      else if (selectedSubject.id === 'c9-science') slug = 'science';
-      else if (selectedSubject.id === 'c9-english') slug = 'english';
-      else if (selectedSubject.id === 'c9-hindi') slug = 'hindi';
-      else if (selectedSubject.id === 'c9-social-science') slug = 'social-science';
-      else if (selectedSubject.id === 'c9-hindi-grammar') slug = 'hindi-grammar';
-      else slug = selectedSubject.id.replace(/^c9-/, '');
-
-      if (viewMode === 'PDF_READER' && selectedChapter) {
-        window.history.replaceState(null, '', `/class9/${slug}?chapter=${selectedChapter.chapterNumber}`);
-      } else {
-        window.history.replaceState(null, '', `/class9/${slug}`);
-      }
+    if (viewMode === 'DASHBOARD') {
+      window.history.replaceState(null, '', '/');
       return;
     }
 

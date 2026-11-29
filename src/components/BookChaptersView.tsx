@@ -19,6 +19,14 @@ export function getChapterWorksheetOrPaperUrl(ch: Chapter, bookTitle?: string): 
   const id = ch.id.toLowerCase();
   const num = ch.chapterNumber;
 
+  // Class 10 Science & Vigyan Ch 1 Interleaved Workbooks
+  if (num === 1 && (id.includes('c10-s') || id.includes('jesc101') || id.includes('jhsc101') || titleUpper.includes('SCIENCE') || titleUpper.includes('VIGYAN'))) {
+    if (titleUpper.includes('VIGYAN') || id.includes('jhsc')) {
+      return '/worksheets/class-10/vigyan/class10_vigyan_ch01_workbook.pdf';
+    }
+    return '/worksheets/class-10/science/class10_science_ch01_workbook.pdf';
+  }
+
   // Class 1 English (Mridang) Ch 1: Two Little Hands (28-page Interleaved Worksheet)
   if (id === 'c1-eng-ch1' || id.includes('aemr101') || (num === 1 && (titleUpper.includes('MRIDANG') || (titleUpper.includes('ENGLISH') && titleUpper.includes('CLASS 1'))))) {
     return '/worksheets/class-01/worksheet_aemr101.pdf';
