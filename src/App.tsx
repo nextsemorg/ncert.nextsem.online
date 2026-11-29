@@ -4,6 +4,7 @@ import type { Subject, Chapter, QuestionSolution } from './data/ncertData';
 import { Navbar } from './components/Navbar';
 import { BreadcrumbAddressBar } from './components/BreadcrumbAddressBar';
 import { AppDashboard } from './components/AppDashboard';
+import { NcertStitchPortalView } from './components/NcertStitchPortalView';
 import { NavigationDrawer } from './components/NavigationDrawer';
 import { ClassGrid, type AcademicSection } from './components/ClassGrid';
 import { SubjectList } from './components/SubjectList';
@@ -1073,6 +1074,42 @@ export function App() {
             
             {/* Page 1: Dashboard First View */}
             {viewMode === 'DASHBOARD' && (
+              <NcertStitchPortalView 
+                classesData={activeClassesData}
+                initialClass={selectedClass || 12}
+                onOpenPdfReader={(ch, subj, bTitle) => {
+                  navigateTo({
+                    viewMode: 'PDF_READER',
+                    selectedSubject: subj,
+                    selectedChapter: ch,
+                    selectedBookTitle: bTitle,
+                    selectedClass: selectedClass || 12
+                  });
+                }}
+                onSelectSubjectBooks={(clsNum, subj) => {
+                  if (clsNum <= 5) {
+                    navigateTo({
+                      viewMode: 'BOOK_CHAPTERS',
+                      selectedClass: clsNum,
+                      selectedSubject: subj,
+                      selectedBookPartId: 'part-1',
+                      selectedBookTitle: subj.name
+                    });
+                  } else {
+                    navigateTo({
+                      viewMode: 'SUBJECT_BOOKS',
+                      selectedClass: clsNum,
+                      selectedSubject: subj
+                    });
+                  }
+                }}
+                onOpenWorksheetStudio={() => {
+                  window.open('https://worksheet.nextsem.online', '_blank');
+                }}
+              />
+            )}
+
+            {false && (
               <AppDashboard 
                 selectedClass={selectedClass}
                 classesData={activeClassesData}
