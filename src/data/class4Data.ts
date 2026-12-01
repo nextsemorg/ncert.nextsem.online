@@ -412,7 +412,7 @@ export const CLASS_4_DATA: ClassStageInfo = {
           chapterNumber: 8,
           title: 'The Lagori Champions',
           officialBookCode: 'desa1',
-          officialPdfUrl: 'https://ncert.nic.in/textbook/pdf/desa108.pdf',
+          officialPdfUrl: '/pdf/Class 04/English_Santoor/desa108.pdf',
           nepHighlights: 'Traditional Indian sports, indigenous games (Satoliya / Lagori / 7 stones), sportsmanship.',
           summaryTextbook: 'A thrilling inter-school tournament of Lagori (Seven Stones) where team coordination, agility, and fair play lead to a memorable finish.',
           exerciseSolutions: [],

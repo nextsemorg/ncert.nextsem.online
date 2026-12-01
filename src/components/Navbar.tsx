@@ -151,19 +151,8 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             <div className="brand-logo-text" style={{ display: 'flex', flexDirection: 'column', textAlign: 'left', lineHeight: 1.15 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <span style={{ fontWeight: 900, fontSize: '1.22rem', letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
+                <span style={{ fontWeight: 900, fontSize: '1.25rem', letterSpacing: '-0.02em', color: 'var(--text-primary)' }}>
                   NCERT
-                </span>
-                <span style={{
-                  fontSize: '0.62rem',
-                  fontWeight: 800,
-                  background: 'linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%)',
-                  color: '#ffffff',
-                  padding: '1px 6px',
-                  borderRadius: '4px',
-                  letterSpacing: '0.04em'
-                }}>
-                  PRO
                 </span>
               </div>
               <span style={{ color: 'var(--accent-primary, #4f46e5)', fontSize: '0.68rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '1px' }}>

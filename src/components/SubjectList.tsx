@@ -132,6 +132,7 @@ export function getSubjectCoverImage(subject: Subject, classNum?: number): strin
 
   // Class 10 Covers (NCERT Edition)
   if (classNum === 10 || clean.includes('c10-')) {
+    if (clean.includes('vigyan') || clean.includes('विज्ञान')) return '/book-covers/class10-vigyan.jpg';
     if (clean.includes('math')) return '/book-covers/class10-maths.png';
     if (clean.includes('sci')) return '/book-covers/class10-science.png';
     if (clean.includes('social') || clean.includes('contemporary') || clean.includes('history') || clean.includes('civic') || clean.includes('pol') || clean.includes('eco')) return '/book-covers/class10-social-science.png';

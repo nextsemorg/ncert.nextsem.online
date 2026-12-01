@@ -1,16 +1,12 @@
-import React, { useState } from 'react';
-import { 
-  ArrowLeft, Download, Eye, HardDriveDownload, Bookmark, FolderOpen, 
-  FileText, ArrowRight 
+import React from 'react';
+import {
+  ArrowLeft, Download, Eye, HardDriveDownload, Bookmark, FolderOpen,
+  ArrowRight, BookOpen
 } from 'lucide-react';
 import type { Chapter } from '../data/ncertData';
-import { savePdfBlobToDB } from '../utils/pdfStorage';
 import { checkChapterWorksheetAvailability } from '../utils/worksheetRegistry';
-import { 
-  SHARED_NCERT_DRIVE_FOLDER_ID, 
-  SHARED_NCERT_DRIVE_FOLDER_URL, 
-  getDriveDownloadUrl,
-  getChapterDirectDrivePdfUrl 
+import {
+  SHARED_NCERT_DRIVE_FOLDER_URL
 } from '../utils/googleDriveHelper';
 
 
@@ -22,9 +18,9 @@ export function getChapterWorksheetOrPaperUrl(ch: Chapter, bookTitle?: string): 
   // Class 10 Science & Vigyan Ch 1 Interleaved Workbooks
   if (num === 1 && (id.includes('c10-s') || id.includes('jesc101') || id.includes('jhsc101') || titleUpper.includes('SCIENCE') || titleUpper.includes('VIGYAN'))) {
     if (titleUpper.includes('VIGYAN') || id.includes('jhsc')) {
-      return '/worksheets/class-10/vigyan/class10_vigyan_ch01_workbook.pdf';
+      return '/class-10/vigyan/class10_vigyan_ch01_workbook.pdf';
     }
-    return '/worksheets/class-10/science/class10_science_ch01_workbook.pdf';
+    return '/class-10/science/class10_science_ch01_workbook.pdf';
   }
 
   // Class 1 English (Mridang) Ch 1: Two Little Hands (28-page Interleaved Worksheet)
@@ -48,6 +44,7 @@ export function getChapterWorksheetOrPaperUrl(ch: Chapter, bookTitle?: string): 
   }
   // Class 11 Accountancy Navyug Exam Solutions
   if (id.includes('c11-acc') || id.includes('keac')) {
+    if (id === 'c11-acc-ch17-tsg' || num === 17) return '/class-11/accountancy/class11_accountancy_ch17_workbook.pdf';
     if (num === 3) return '/accountancy/accounting-equation-full-problems-notes-solutions.html';
     if (num === 4) return '/financial-accounting-cash-book-numericals-studio.html';
     if (num === 5) return '/financial-accounting-ch5-bank-reconciliation-statement-studio.html';
@@ -61,6 +58,26 @@ export function getChapterWorksheetOrPaperUrl(ch: Chapter, bookTitle?: string): 
   // Class 11 Maths Permutations & Combinations
   if ((id.includes('c11-m') || id.includes('kemh')) && num === 6) {
     return '/class11-maths-permutations-combinations-ch6-difficult-questions.html';
+  }
+
+  // Class 4 English Ch 8 The Lagori Champions Master Workbook
+  if (id === 'c4-e-ch8' || (num === 8 && (id.includes('c4-e') || id.includes('desa108') || titleUpper.includes('LAGORI')))) {
+    return '/class-4/english/class04_english_ch08_workbook.pdf';
+  }
+
+  // Class 5 Maths Ch 12 Racing Seconds (दौड़ते सेकंड) Master Workbook
+  if (id === 'c5-m-ch12' || (num === 12 && (id.includes('c5-m') || id.includes('eemm112') || titleUpper.includes('RACING SECONDS') || titleUpper.includes('दौड़ते सेकंड')))) {
+    return '/class-5/maths/class05_maths_ch12_workbook.pdf';
+  }
+
+  // Class 7 Vigyan (Hindi Science) Ch 9 Master Workbook
+  if (id === 'c7-vig-ch9' || (num === 9 && (id.includes('c7-vig') || id.includes('ghcu1') || ch.title.includes('जंतुओं में जीवन')))) {
+    return '/class-7/vigyan/class07_vigyan_ch09_workbook.pdf';
+  }
+
+  // Class 7 Maths Part II Ch 2 Operations with Integers (पूर्णांकों पर संक्रियाएँ) Master Workbook
+  if (id === 'c7-m2-ch2' || (num === 2 && (id.includes('c7-m2') || id.includes('gegp202') || titleUpper.includes('OPERATIONS WITH INTEGERS') || titleUpper.includes('पूर्णांकों पर संक्रियाएँ')))) {
+    return '/class-7/maths/class07_maths2_ch02_workbook.pdf';
   }
 
   // Class 5 Maths Ch 6 Dairy Farm Worksheet
@@ -222,6 +239,7 @@ export function getOfficialNcertPdfUrl(ch: Chapter, bookTitle?: string): string 
 
 interface BookChaptersViewProps {
   bookTitle: string;
+  bookCoverUrl?: string;
   chapters: Chapter[];
   onOpenPdfReader?: (chapter: Chapter) => void;
   onOpenInteractiveEuclid?: (chapter: Chapter) => void;
@@ -239,6 +257,7 @@ interface BookChaptersViewProps {
 
 export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
   bookTitle,
+  bookCoverUrl,
   chapters,
   onOpenPdfReader,
   onOpenInteractiveEuclid,
@@ -253,59 +272,11 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
   onToggleBookmarkChapter,
   isChapterBookmarked
 }) => {
-  const [downloadedIds, setDownloadedIds] = useState<string[]>(() => {
-    const saved = localStorage.getItem('nextsem_offline_chapters');
-    return saved ? JSON.parse(saved) : [];
-  });
-  const [downloadingId, setDownloadingId] = useState<string | null>(null);
-  
-
-  const handleDownloadOffline = async (ch: Chapter) => {
-    setDownloadingId(ch.id);
-    
-    // Check if chapter has specific file ID or URL
-    const hasSpecificFileId = ch.googleDriveFileId && ch.googleDriveFileId !== SHARED_NCERT_DRIVE_FOLDER_ID;
-    const driveDownloadUrl = hasSpecificFileId 
-      ? getDriveDownloadUrl(ch.googleDriveFileId!)
-      : ch.googleDriveUrl && !ch.googleDriveUrl.includes('folders')
-        ? getDriveDownloadUrl(ch.googleDriveUrl)
-        : null;
-
-    const exactPdfUrl = driveDownloadUrl || getOfficialNcertPdfUrl(ch, bookTitle);
-    const updatedCh = { ...ch, officialPdfUrl: exactPdfUrl, googleDriveUrl: ch.googleDriveUrl || SHARED_NCERT_DRIVE_FOLDER_URL };
-    localStorage.setItem(`nextsem_offline_ch_${ch.id}`, JSON.stringify(updatedCh));
-
-    try {
-      const res = await fetch(exactPdfUrl, { mode: 'cors' });
-      if (res.ok) {
-        const blob = await res.blob();
-        await savePdfBlobToDB(ch.id, blob);
-      }
-    } catch (e) {
-      console.log('Direct CORS fetch failed on NCERT, triggering browser download:', e);
-    }
-
-    // Always trigger direct device download so the user has the file locally
-    const link = document.createElement('a');
-    link.href = exactPdfUrl;
-    link.download = `${ch.officialBookCode || 'ncert'}-${ch.chapterNumber}.pdf`;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-
-    setDownloadedIds((prev) => {
-      const next = [...new Set([...prev, ch.id])];
-      localStorage.setItem('nextsem_offline_chapters', JSON.stringify(next));
-      return next;
-    });
-    setDownloadingId(null);
-  };
-
   const activeBookCode = chapters[0]?.officialBookCode || (() => {
     const titleUpper = (bookTitle || '').toUpperCase();
-    const isPart2 = titleUpper.includes('PART-II') || titleUpper.includes('PART 2');
+    const isPart2 = titleUpper.includes('PART-II') || titleUpper.includes('PART 2') || titleUpper.includes('PART II');
+    if (titleUpper.includes('GANITA') && isPart2) return 'gegp2';
+    if (titleUpper.includes('GANITA')) return 'gegp1';
     if (titleUpper.includes('KALEIDOSCOPE')) return 'lekl1';
     if (titleUpper.includes('VISTAS')) return 'levt1';
     if (titleUpper.includes('PHYSIC')) return isPart2 ? 'leph2' : 'leph1';
@@ -321,7 +292,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
 
   const prelimsPdfUrl = `https://ncert.nic.in/textbook/pdf/${activeBookCode}ps.pdf`;
   const officialPortalUrl = `https://ncert.nic.in/textbook.php?${activeBookCode}=1-${chapters.length || 9}`;
-  
+
   const isPrimaryKidMode = (() => {
     const t = (bookTitle || '').toUpperCase();
     return chapters.some(c => c.id.startsWith('c1-') || c.id.startsWith('c2-') || c.id.startsWith('c3-') || c.id.startsWith('c4-') || c.id.startsWith('c5-')) ||
@@ -330,7 +301,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
       t.includes('MRIDANG') || t.includes('SARANGI') || t.includes('JOYFUL') || t.includes('SANTOOR') || t.includes('VEENA') || t.includes('MATHS MELA') || t.includes('WONDROUS');
   })();
 
-  const coverUrl = activeBookCode ? `https://ncert.nic.in/textbook/pdf/${activeBookCode}cc.jpg` : null;
+  const coverUrl = bookCoverUrl || (activeBookCode ? `https://ncert.nic.in/textbook/pdf/${activeBookCode}cc.jpg` : null);
 
   return (
     <div style={{ maxWidth: '680px', margin: '0 auto', padding: '0.5rem 0 2rem' }}>
@@ -435,56 +406,101 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
         gap: '8px',
         flexWrap: 'wrap'
       }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '0.85rem', fontWeight: 800, flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
           <a
             href={prelimsPdfUrl}
             target="_blank"
             rel="noopener noreferrer"
             style={{
-              color: 'var(--text-muted)',
+              background: 'rgba(255, 255, 255, 0.05)',
+              border: '1px solid rgba(255, 255, 255, 0.1)',
+              color: 'var(--text-secondary)',
               textDecoration: 'none',
               display: 'inline-flex',
               alignItems: 'center',
-              gap: '4px'
+              gap: '6px',
+              padding: '6px 12px',
+              borderRadius: '8px',
+              fontSize: '0.8rem',
+              fontWeight: 700,
+              transition: 'all 0.15s ease'
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = '#4f46e5')}
-            onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--text-muted)')}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.color = '#ffffff';
+              e.currentTarget.style.borderColor = 'rgba(79, 70, 229, 0.5)';
+              e.currentTarget.style.background = 'rgba(79, 70, 229, 0.15)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.color = 'var(--text-secondary)';
+              e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+              e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
+            }}
             title="Read Preface & Prelims PDF"
           >
             <span>📖 Preface</span>
           </a>
-          <span style={{ color: 'var(--text-muted)' }}>•</span>
+
           <a
             href={officialPortalUrl}
             target="_blank"
             rel="noopener noreferrer"
             style={{
-              color: 'var(--text-muted)',
+              background: 'rgba(255, 255, 255, 0.05)',
+              border: '1px solid rgba(255, 255, 255, 0.1)',
+              color: 'var(--text-secondary)',
               textDecoration: 'none',
               display: 'inline-flex',
               alignItems: 'center',
-              gap: '4px'
+              gap: '6px',
+              padding: '6px 12px',
+              borderRadius: '8px',
+              fontSize: '0.8rem',
+              fontWeight: 700,
+              transition: 'all 0.15s ease'
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = '#4f46e5')}
-            onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--text-muted)')}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.color = '#7bd0ff';
+              e.currentTarget.style.borderColor = 'rgba(123, 208, 255, 0.5)';
+              e.currentTarget.style.background = 'rgba(123, 208, 255, 0.15)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.color = 'var(--text-secondary)';
+              e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+              e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
+            }}
             title="Open NCERT Official Online Reader (ncert.nic.in)"
           >
             <span>🌐 NCERT Portal ({activeBookCode})</span>
           </a>
-          <span style={{ color: 'var(--text-muted)' }}>•</span>
+
           <a
             href={SHARED_NCERT_DRIVE_FOLDER_URL}
             target="_blank"
             rel="noopener noreferrer"
             style={{
-              color: 'var(--text-muted)',
+              background: 'rgba(20, 184, 166, 0.08)',
+              border: '1px solid rgba(20, 184, 166, 0.3)',
+              color: '#14b8a6',
               textDecoration: 'none',
               display: 'inline-flex',
               alignItems: 'center',
-              gap: '4px'
+              gap: '6px',
+              padding: '6px 12px',
+              borderRadius: '8px',
+              fontSize: '0.8rem',
+              fontWeight: 700,
+              transition: 'all 0.15s ease'
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = '#14b8a6')}
-            onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--text-muted)')}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.color = '#ffffff';
+              e.currentTarget.style.borderColor = '#14b8a6';
+              e.currentTarget.style.background = 'rgba(20, 184, 166, 0.25)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.color = '#14b8a6';
+              e.currentTarget.style.borderColor = 'rgba(20, 184, 166, 0.3)';
+              e.currentTarget.style.background = 'rgba(20, 184, 166, 0.08)';
+            }}
             title="Direct Access to Google Drive PDF Folder"
           >
             <FolderOpen size={14} style={{ color: '#14b8a6' }} />
@@ -508,90 +524,90 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
         </button>
       </div>
 
-        {/* Chapters Rows List */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '2rem' }}>
-          {/* Preliminary Pages & Preface Card */}
-          <div
-            className="glass-card"
-            style={{
-              padding: '16px 18px',
-              borderRadius: '14px',
-              background: 'var(--bg-card)',
-              border: '1px solid var(--border-color)',
-              boxShadow: 'var(--shadow-card)'
-            }}
-          >
-            <div style={{ fontWeight: 800, fontSize: isPrimaryKidMode ? '1.14rem' : '0.98rem', color: 'var(--text-primary)', marginBottom: '12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
-              <span style={{ display: 'flex', flexDirection: 'column', gap: isPrimaryKidMode ? '6px' : '4px', flex: 1, minWidth: 0 }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <span style={{
-                    fontSize: isPrimaryKidMode ? '0.78rem' : '0.72rem',
-                    fontWeight: 900,
-                    color: '#60a5fa',
-                    letterSpacing: '0.04em',
-                    textTransform: 'uppercase',
-                    background: 'rgba(59, 130, 246, 0.12)',
-                    border: '1px solid rgba(59, 130, 246, 0.35)',
-                    padding: '3px 10px',
-                    borderRadius: '8px',
-                    display: 'inline-block',
-                    width: 'fit-content'
-                  }}>
-                    PRELIMINARY PAGES
-                  </span>
-                </div>
-                <span style={{ fontSize: isPrimaryKidMode ? '1.14rem' : '1rem', fontWeight: 900, color: 'var(--text-primary)', wordBreak: 'break-word' }}>
-                  Preface, Foreword &amp; Textbook Guide
+      {/* Chapters Rows List */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '2rem' }}>
+        {/* Preliminary Pages & Preface Card */}
+        <div
+          className="glass-card"
+          style={{
+            padding: '16px 18px',
+            borderRadius: '14px',
+            background: 'var(--bg-card)',
+            border: '1px solid var(--border-color)',
+            boxShadow: 'var(--shadow-card)'
+          }}
+        >
+          <div style={{ fontWeight: 800, fontSize: isPrimaryKidMode ? '1.14rem' : '0.98rem', color: 'var(--text-primary)', marginBottom: '12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+            <span style={{ display: 'flex', flexDirection: 'column', gap: isPrimaryKidMode ? '6px' : '4px', flex: 1, minWidth: 0 }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                <span style={{
+                  fontSize: isPrimaryKidMode ? '0.78rem' : '0.72rem',
+                  fontWeight: 900,
+                  color: '#60a5fa',
+                  letterSpacing: '0.04em',
+                  textTransform: 'uppercase',
+                  background: 'rgba(59, 130, 246, 0.12)',
+                  border: '1px solid rgba(59, 130, 246, 0.35)',
+                  padding: '3px 10px',
+                  borderRadius: '8px',
+                  display: 'inline-block',
+                  width: 'fit-content'
+                }}>
+                  PRELIMINARY PAGES
                 </span>
+              </div>
+              <span style={{ fontSize: isPrimaryKidMode ? '1.14rem' : '1rem', fontWeight: 900, color: 'var(--text-primary)', wordBreak: 'break-word' }}>
+                Preface, Foreword &amp; Textbook Guide
               </span>
-            </div>
-
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '8px' }}>
-              <a
-                href={chapters[0]?.id?.startsWith('c1-eng') ? '/pdf/Class 01/Class_1_English_Mridang_NEW_NCERT/aemr1ps.pdf' : prelimsPdfUrl}
-                download={`${activeBookCode}-preface.pdf`}
-                className="btn"
-                style={{
-                  background: 'rgba(79, 70, 229, 0.12)',
-                  border: '1px solid rgba(79, 70, 229, 0.4)',
-                  color: '#4f46e5',
-                  padding: '8px 8px',
-                  fontWeight: 800,
-                  fontSize: '0.78rem',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '5px',
-                  textDecoration: 'none',
-                  borderRadius: '8px'
-                }}
-              >
-                <Download size={14} /> <span>Download</span>
-              </a>
-
-              <a
-                href={chapters[0]?.id?.startsWith('c1-eng') ? '/pdf/Class 01/Class_1_English_Mridang_NEW_NCERT/aemr1ps.pdf' : prelimsPdfUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-outline"
-                style={{
-                  padding: '8px 8px',
-                  fontSize: '0.78rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '5px',
-                  cursor: 'pointer',
-                  textDecoration: 'none',
-                  borderRadius: '8px'
-                }}
-              >
-                <Eye size={14} /> <span>Online</span>
-              </a>
-            </div>
+            </span>
           </div>
-          {chapters.map((ch) => {
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '8px' }}>
+            <a
+              href={chapters[0]?.id?.startsWith('c1-eng') ? '/pdf/Class 01/Class_1_English_Mridang_NEW_NCERT/aemr1ps.pdf' : prelimsPdfUrl}
+              download={`${activeBookCode}-preface.pdf`}
+              className="btn"
+              style={{
+                background: 'rgba(79, 70, 229, 0.12)',
+                border: '1px solid rgba(79, 70, 229, 0.4)',
+                color: '#4f46e5',
+                padding: '8px 8px',
+                fontWeight: 800,
+                fontSize: '0.78rem',
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '5px',
+                textDecoration: 'none',
+                borderRadius: '8px'
+              }}
+            >
+              <Download size={14} /> <span>Download</span>
+            </a>
+
+            <a
+              href={chapters[0]?.id?.startsWith('c1-eng') ? '/pdf/Class 01/Class_1_English_Mridang_NEW_NCERT/aemr1ps.pdf' : prelimsPdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline"
+              style={{
+                padding: '8px 8px',
+                fontSize: '0.78rem',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '5px',
+                cursor: 'pointer',
+                textDecoration: 'none',
+                borderRadius: '8px'
+              }}
+            >
+              <Eye size={14} /> <span>Online</span>
+            </a>
+          </div>
+        </div>
+        {chapters.map((ch) => {
           const _pdfUrl = getOfficialNcertPdfUrl(ch, bookTitle);
           void _pdfUrl;
           const isBookmarked = isChapterBookmarked ? isChapterBookmarked(ch.id) : false;
@@ -661,18 +677,8 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
           const isHistory12Ch9 = ch.id === 'c12-hist-ch9' || ch.id.includes('lehs301') || (ch.officialBookCode === 'lehs3' && ch.chapterNumber === 9) || ch.title.toLowerCase().includes('colonialism and the countryside') || ch.title.includes('उपनिवेशवाद और देहात');
           const isTSGrewal11Ch17 = ch.id === 'c11-acc-ch17-tsg' || ch.title.toLowerCase().includes('rectification') || (ch.chapterNumber === 17 && (titleUpper.includes('ACCOUNT') || titleUpper.includes('GREWAL')));
           const isCuriosity7Ch10 = ch.id === 'c7-sci-ch10' || ch.id.includes('gecu110') || (ch.officialBookCode === 'gecu1' && ch.chapterNumber === 10) || ch.title.toLowerCase().includes('plants') || ch.title.includes('पादप');
-          const isCuriosity7Ch9 = ch.id === 'c7-sci-ch9' || ch.id.includes('gecu109') || (ch.officialBookCode === 'gecu1' && ch.chapterNumber === 9) || (isScience && (titleUpper.includes('7') || titleUpper.includes('VII') || titleUpper.includes('CURIOSITY')) && ch.chapterNumber === 9);
+          const isCuriosity7Ch9 = ch.id === 'c7-sci-ch9' || ch.id.includes('gecu109') || (ch.officialBookCode === 'gecu1' && ch.chapterNumber === 9);
           const isCuriosity7Ch7 = ch.id === 'c7-sci-ch7' || ch.id.includes('gecu107') || (ch.officialBookCode === 'gecu1' && ch.chapterNumber === 7) || ch.title.toLowerCase().includes('heat transfer');
-          // Stage & Class Detection for Action Deck (Class 1 to 5: Worksheet, Class 6 to 12: Sample Paper)
-          const isPrimaryStage = 
-            ch.id.startsWith('c1-') || ch.id.startsWith('c2-') || ch.id.startsWith('c3-') || ch.id.startsWith('c4-') || ch.id.startsWith('c5-') ||
-            titleUpper.includes('(I)') || titleUpper.includes('(II)') || titleUpper.includes('(III)') || titleUpper.includes('(IV)') || titleUpper.includes('(V)') ||
-            titleUpper.includes('CLASS 1') || titleUpper.includes('CLASS 2') || titleUpper.includes('CLASS 3') || titleUpper.includes('CLASS 4') || titleUpper.includes('CLASS 5') ||
-            titleUpper.includes('MRIDANG') || titleUpper.includes('SARANGI') || titleUpper.includes('JOYFUL') || titleUpper.includes('SANTOOR') || titleUpper.includes('VEENA') || titleUpper.includes('MATHS MELA') || titleUpper.includes('WONDROUS');
-
-          const thirdActionLabel = isPrimaryStage ? 'Worksheet' : 'Sample Paper';
-          const thirdActionTitle = isPrimaryStage ? 'Open Practice Worksheet & Exercises' : 'Open Sample Paper & Model Questions';
-
           // Extract unit information if present in title for Class 1
           const unitMatch = ch.title.match(/\((Unit\s*\d+[^)]*|इकाई\s*\d+[^)]*)\)/i);
           const unitBadgeText = unitMatch
@@ -713,209 +719,197 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
               `}</style>
 
               <div>
-                  <div style={{ fontWeight: 800, fontSize: isPrimaryKidMode ? '1.14rem' : '0.98rem', color: 'var(--text-primary)', marginBottom: '12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
-                    <span style={{ display: 'flex', flexDirection: 'column', gap: isPrimaryKidMode ? '6px' : '4px', flex: 1, minWidth: 0 }}>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        {coverUrl ? (
-                          <img
-                            src={coverUrl}
-                            alt="Chapter Book"
-                            style={{ width: '22px', height: '28px', objectFit: 'cover', borderRadius: '4px', boxShadow: '0 2px 5px rgba(0,0,0,0.3)' }}
-                          />
-                        ) : (
-                          <span style={{ fontSize: '1rem' }}>📖</span>
-                        )}
-                        <span style={{
-                          fontSize: isPrimaryKidMode ? '0.78rem' : '0.72rem',
-                          fontWeight: 900,
-                          color: isPrimaryKidMode ? '#d97706' : 'var(--accent-primary, #4f46e5)',
-                          letterSpacing: '0.04em',
-                          textTransform: 'uppercase',
-                          background: isPrimaryKidMode ? 'rgba(245, 158, 11, 0.15)' : 'rgba(79, 70, 229, 0.1)',
-                          border: isPrimaryKidMode ? '1px solid rgba(245, 158, 11, 0.35)' : 'none',
-                          padding: '3px 10px',
-                          borderRadius: '8px',
-                          display: 'inline-block',
-                          width: 'fit-content'
-                        }}>
-                          {unitBadgeText}
-                        </span>
-
-                        {/* Chapter Worksheet Availability Badge */}
-                        {(() => {
-                          const ws = checkChapterWorksheetAvailability(ch);
-                          return (
-                            <span style={{
-                              fontSize: '0.66rem',
-                              fontWeight: 800,
-                              padding: '2px 8px',
-                              borderRadius: '6px',
-                              display: 'inline-flex',
-                              alignItems: 'center',
-                              gap: '4px',
-                              background: ws.available 
-                                ? 'linear-gradient(135deg, rgba(16, 185, 129, 0.18) 0%, rgba(5, 150, 105, 0.12) 100%)' 
-                                : 'rgba(148, 163, 184, 0.08)',
-                              color: ws.available ? '#10b981' : 'var(--text-muted)',
-                              border: ws.available 
-                                ? '1px solid rgba(16, 185, 129, 0.45)' 
-                                : '1px solid rgba(148, 163, 184, 0.2)'
-                            }}>
-                              {ws.available ? '✓ Worksheet Available' : '• Worksheet Coming Soon'}
-                            </span>
-                          );
-                        })()}
-                      </div>
-                      <span style={{ fontSize: isPrimaryKidMode ? '1.14rem' : '1rem', fontWeight: 900, color: 'var(--text-primary)', wordBreak: 'break-word', letterSpacing: isPrimaryKidMode ? '-0.01em' : 'normal' }}>
-                        {displayTitleText}
-                      </span>
-                    </span>
-                    {onToggleBookmarkChapter && (
-                      <button
-                        onClick={() => onToggleBookmarkChapter(ch)}
-                        className="animated-bookmark-btn"
-                        style={{
-                          background: isBookmarked ? 'rgba(79, 70, 229, 0.18)' : 'rgba(255, 255, 255, 0.05)',
-                          border: isBookmarked ? '1.5px solid #4f46e5' : '1px solid var(--border-color)',
-                          cursor: 'pointer',
-                          padding: '8px',
-                          borderRadius: '10px',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          position: 'relative',
-                          transition: 'all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1)'
-                        }}
-                        title={isBookmarked ? "Remove Bookmark" : "Bookmark Unit"}
-                      >
-                        <Bookmark
-                          size={19}
-                          style={{
-                            color: isBookmarked ? '#4f46e5' : 'var(--text-muted)',
-                            transition: 'transform 0.3s ease, color 0.3s ease',
-                            animation: isBookmarked ? 'bookmarkPop 0.4s ease' : 'none'
-                          }}
-                          fill={isBookmarked ? '#4f46e5' : 'none'}
+                <div style={{ fontWeight: 800, fontSize: isPrimaryKidMode ? '1.14rem' : '0.98rem', color: 'var(--text-primary)', marginBottom: '12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+                  <span style={{ display: 'flex', flexDirection: 'column', gap: isPrimaryKidMode ? '6px' : '4px', flex: 1, minWidth: 0 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      {coverUrl ? (
+                        <img
+                          src={coverUrl}
+                          alt="Chapter Book"
+                          style={{ width: '22px', height: '28px', objectFit: 'cover', borderRadius: '4px', boxShadow: '0 2px 5px rgba(0,0,0,0.3)' }}
                         />
-                      </button>
-                    )}
-                  </div>
+                      ) : (
+                        <span style={{ fontSize: '1rem' }}>📖</span>
+                      )}
+                      <span style={{
+                        fontSize: isPrimaryKidMode ? '0.78rem' : '0.72rem',
+                        fontWeight: 900,
+                        color: isPrimaryKidMode ? '#d97706' : 'var(--accent-primary, #4f46e5)',
+                        letterSpacing: '0.04em',
+                        textTransform: 'uppercase',
+                        background: isPrimaryKidMode ? 'rgba(245, 158, 11, 0.15)' : 'rgba(79, 70, 229, 0.1)',
+                        border: isPrimaryKidMode ? '1px solid rgba(245, 158, 11, 0.35)' : 'none',
+                        padding: '3px 10px',
+                        borderRadius: '8px',
+                        display: 'inline-block',
+                        width: 'fit-content'
+                      }}>
+                        {unitBadgeText}
+                      </span>
 
-                  {/* 4 Action Buttons below: [Saved/Download], [Online/View], [Worksheet], and [Drive Cloud] */}
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '6px' }}>
-                    {downloadedIds.includes(ch.id) ? (
-                      <button
-                        onClick={() => {
-                          if (onOpenPdfReader) onOpenPdfReader(ch);
+                      {/* Chapter Worksheet Availability Badge */}
+                      {(() => {
+                        const ws = checkChapterWorksheetAvailability(ch);
+                        return (
+                          <span style={{
+                            fontSize: '0.66rem',
+                            fontWeight: 800,
+                            padding: '2px 8px',
+                            borderRadius: '6px',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '4px',
+                            background: ws.available
+                              ? 'linear-gradient(135deg, rgba(16, 185, 129, 0.18) 0%, rgba(5, 150, 105, 0.12) 100%)'
+                              : 'rgba(148, 163, 184, 0.08)',
+                            color: ws.available ? '#10b981' : 'var(--text-muted)',
+                            border: ws.available
+                              ? '1px solid rgba(16, 185, 129, 0.45)'
+                              : '1px solid rgba(148, 163, 184, 0.2)'
+                          }}>
+                            {ws.available ? '✓ Worksheet Available' : '• Worksheet Coming Soon'}
+                          </span>
+                        );
+                      })()}
+                    </div>
+                    <span style={{ fontSize: isPrimaryKidMode ? '1.14rem' : '1rem', fontWeight: 900, color: 'var(--text-primary)', wordBreak: 'break-word', letterSpacing: isPrimaryKidMode ? '-0.01em' : 'normal' }}>
+                      {displayTitleText}
+                    </span>
+                  </span>
+                  {onToggleBookmarkChapter && (
+                    <button
+                      onClick={() => onToggleBookmarkChapter(ch)}
+                      className="animated-bookmark-btn"
+                      style={{
+                        background: isBookmarked ? 'rgba(79, 70, 229, 0.18)' : 'rgba(255, 255, 255, 0.05)',
+                        border: isBookmarked ? '1.5px solid #4f46e5' : '1px solid var(--border-color)',
+                        cursor: 'pointer',
+                        padding: '8px',
+                        borderRadius: '10px',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        position: 'relative',
+                        transition: 'all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1)'
+                      }}
+                      title={isBookmarked ? "Remove Bookmark" : "Bookmark Unit"}
+                    >
+                      <Bookmark
+                        size={19}
+                        style={{
+                          color: isBookmarked ? '#4f46e5' : 'var(--text-muted)',
+                          transition: 'transform 0.3s ease, color 0.3s ease',
+                          animation: isBookmarked ? 'bookmarkPop 0.4s ease' : 'none'
                         }}
-                        className="btn btn-primary"
-                        title="Downloaded for Offline Viewing"
-                        style={{ padding: '8px 4px', fontSize: '0.74rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '4px' }}
-                      >
-                        <HardDriveDownload size={13} /> <span>Saved</span>
-                      </button>
-                    ) : (
-                      <button
-                        onClick={() => handleDownloadOffline(ch)}
-                        disabled={downloadingId === ch.id}
+                        fill={isBookmarked ? '#4f46e5' : 'none'}
+                      />
+                    </button>
+                  )}
+                </div>
+
+                {/* Exact 3 Standard Action Buttons: [📖 Read Chapter] + [📝 Read Worksheet] + [📥 Print / Save] */}
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(110px, 1fr))', gap: '8px', marginTop: '6px' }}>
+                  {/* 1. Read Chapter (In-App Reader) */}
+                  <button
+                    onClick={() => {
+                      if (onOpenPdfReader) {
+                        onOpenPdfReader(ch);
+                      } else {
+                        window.open(ch.officialPdfUrl || '#', '_blank');
+                      }
+                    }}
+                    className="btn"
+                    style={{
+                      background: 'linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(37, 99, 235, 0.12) 100%)',
+                      border: '1.5px solid #3b82f6',
+                      color: '#60a5fa',
+                      padding: '10px 8px',
+                      fontWeight: 900,
+                      fontSize: '0.8rem',
+                      cursor: 'pointer',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '6px',
+                      borderRadius: '10px',
+                      boxShadow: '0 2px 10px rgba(59, 130, 246, 0.15)',
+                      transition: 'all 0.18s ease'
+                    }}
+                    title="Read Chapter inside NextSem App"
+                  >
+                    <BookOpen size={14} /> <span>Read Chapter</span>
+                  </button>
+
+                  {/* 2. Read Worksheet (In-App Interleaved A4 - Green when complete, Greyed when incomplete) */}
+                  {(() => {
+                    const wsStatus = checkChapterWorksheetAvailability(ch);
+                    const wsUrl = getChapterWorksheetOrPaperUrl(ch, bookTitle) || (wsStatus.available ? wsStatus.url : null);
+                    const isWsReady = Boolean(wsStatus.available || wsUrl);
+                    return (
+                      <a
+                        href={isWsReady ? (wsUrl || '#') : '#'}
+                        target={isWsReady ? '_blank' : undefined}
+                        rel={isWsReady ? 'noopener noreferrer' : undefined}
+                        onClick={!isWsReady ? (e) => e.preventDefault() : undefined}
                         className="btn"
                         style={{
-                          background: 'rgba(79, 70, 229, 0.12)',
-                          border: '1px solid rgba(79, 70, 229, 0.4)',
-                          color: '#4f46e5',
-                          padding: '8px 4px',
-                          fontWeight: 800,
-                          fontSize: '0.74rem',
-                          cursor: 'pointer',
+                          background: isWsReady
+                            ? 'linear-gradient(135deg, rgba(0, 208, 132, 0.2) 0%, rgba(16, 185, 129, 0.12) 100%)'
+                            : 'rgba(148, 163, 184, 0.08)',
+                          border: isWsReady
+                            ? '1.5px solid #00d084'
+                            : '1.5px solid rgba(148, 163, 184, 0.25)',
+                          color: isWsReady ? '#00d084' : '#64748b',
+                          opacity: isWsReady ? 1 : 0.6,
+                          padding: '10px 8px',
+                          fontWeight: 900,
+                          fontSize: '0.8rem',
+                          cursor: isWsReady ? 'pointer' : 'not-allowed',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
-                          gap: '4px',
-                          opacity: downloadingId === ch.id ? 0.7 : 1
+                          gap: '6px',
+                          borderRadius: '10px',
+                          textDecoration: 'none',
+                          boxShadow: isWsReady ? '0 2px 10px rgba(0, 208, 132, 0.15)' : 'none',
+                          transition: 'all 0.18s ease'
                         }}
+                        title={isWsReady ? 'Read Master Interleaved Worksheet & NCERT Book' : 'Worksheet Coming Soon'}
                       >
-                        <Download size={13} /> <span>{downloadingId === ch.id ? '...' : 'Download'}</span>
-                      </button>
-                    )}
+                        <BookOpen size={14} /> <span>Read Worksheet</span>
+                      </a>
+                    );
+                  })()}
 
-                    <button
-                      type="button"
-                      onClick={() => {
-                        if (onOpenPdfReader) onOpenPdfReader(ch);
-                      }}
-                      className="btn btn-outline"
-                      title="Read Chapter Online (In-App)"
-                      style={{
-                        padding: '8px 4px',
-                        fontSize: '0.74rem',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '4px',
-                        cursor: 'pointer'
-                      }}
-                    >
-                      <Eye size={13} /> <span>Online</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={() => {
-                        const targetUrl = getChapterWorksheetOrPaperUrl(ch, bookTitle);
-                        if (targetUrl) {
-                          window.location.href = targetUrl;
-                        } else if (onOpenPdfReader) {
-                          onOpenPdfReader(ch);
-                        }
-                      }}
-                      className="btn"
-                      style={{
-                        background: isPrimaryStage 
-                          ? 'linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(6, 182, 212, 0.1) 100%)'
-                          : 'linear-gradient(135deg, rgba(245, 158, 11, 0.16) 0%, rgba(217, 119, 6, 0.1) 100%)',
-                        border: isPrimaryStage ? '1px solid #10b981' : '1px solid #f59e0b',
-                        color: isPrimaryStage ? '#10b981' : '#f59e0b',
-                        padding: '8px 4px',
-                        fontWeight: 800,
-                        fontSize: '0.74rem',
-                        cursor: 'pointer',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '4px',
-                        borderRadius: '8px'
-                      }}
-                      title={thirdActionTitle}
-                    >
-                      <FileText size={13} /> <span>{thirdActionLabel}</span>
-                    </button>
-
-                    <a
-                      href={getChapterDirectDrivePdfUrl(ch, activeBookCode)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn"
-                      style={{
-                        background: 'rgba(20, 184, 166, 0.12)',
-                        border: '1px solid rgba(20, 184, 166, 0.45)',
-                        color: '#14b8a6',
-                        padding: '8px 4px',
-                        fontWeight: 800,
-                        fontSize: '0.74rem',
-                        cursor: 'pointer',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '4px',
-                        borderRadius: '8px',
-                        textDecoration: 'none'
-                      }}
-                      title="Direct Google Drive Cloud PDF Preview (100% Online & Fast)"
-                    >
-                      <FolderOpen size={13} /> <span>Drive</span>
-                    </a>
-                  </div>
+                  {/* 3. Print / Save (Laser Print / Offline Save) */}
+                  <a
+                    href={getChapterWorksheetOrPaperUrl(ch, bookTitle) || ch.officialPdfUrl || '#'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    download
+                    className="btn"
+                    style={{
+                      background: 'rgba(255, 255, 255, 0.05)',
+                      border: '1.5px solid rgba(255, 255, 255, 0.18)',
+                      color: '#ffffff',
+                      padding: '10px 8px',
+                      fontWeight: 800,
+                      fontSize: '0.8rem',
+                      cursor: 'pointer',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '6px',
+                      borderRadius: '10px',
+                      textDecoration: 'none',
+                      transition: 'all 0.18s ease'
+                    }}
+                    title="Print or Save PDF"
+                  >
+                    <Download size={14} /> <span>Print / Save</span>
+                  </a>
                 </div>
+              </div>
 
               {/* 🌟 Interactive Action Deck: Notes, Quizzes, Fill-ups & Labs */}
               {/* Class 9 Hindi Grammar Masterclass Studio */}
@@ -3135,41 +3129,15 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                 </div>
               ) : isTSGrewal11Ch17 ? (
                 <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                  {/* Primary 72-page Interleaved Workbook Button */}
-                  <a
-                    href="/class11_accountancy_ch17_workbook.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn"
-                    style={{
-                      width: '100%',
-                      background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(79, 70, 229, 0.15) 100%)',
-                      border: '1.5px solid #6366f1',
-                      color: '#818cf8',
-                      borderRadius: '10px',
-                      padding: '10px 14px',
-                      fontWeight: 800,
-                      fontSize: '0.84rem',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      gap: '8px',
-                      textDecoration: 'none',
-                      boxShadow: '0 4px 14px rgba(99, 102, 241, 0.25)'
-                    }}
-                  >
-                    <span>📐 TS Grewal Ch 17: 72-Page In-Situ Interleaved Workbook (Text + Space)</span>
-                  </a>
-
-                  {/* Student Worksheet & Teacher Reference Buttons */}
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                  {/* Student Workbook & Teacher Key Buttons (Errors & Rectification Questions Q1-Q5) */}
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '8px' }}>
                     <a
-                      href="/class11_accountancy_ch17_worksheet.pdf"
+                      href="/class-11/accountancy/class11_accountancy_ch17_workbook.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn"
                       style={{
-                        background: 'rgba(16, 185, 129, 0.12)',
+                        background: 'rgba(16, 185, 129, 0.14)',
                         border: '1.5px solid #10b981',
                         color: '#34d399',
                         borderRadius: '8px',
@@ -3184,16 +3152,16 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         textAlign: 'center'
                       }}
                     >
-                      <span>📝 Student Worksheet (36p)</span>
+                      <span>📝 Student Workbook (24p)</span>
                     </a>
 
                     <a
-                      href="/class11_accountancy_ch17_teacher_reference.pdf"
+                      href="/class-11/teacher-keys/class11_accountancy_ch17_teacher_key.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn"
                       style={{
-                        background: 'rgba(245, 158, 11, 0.12)',
+                        background: 'rgba(245, 158, 11, 0.14)',
                         border: '1.5px solid #f59e0b',
                         color: '#fbbf24',
                         borderRadius: '8px',
@@ -3208,7 +3176,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                         textAlign: 'center'
                       }}
                     >
-                      <span>🔑 Teacher Key (Solutions)</span>
+                      <span>🔑 Teacher Key (Q1–Q5 Solved)</span>
                     </a>
                   </div>
 
@@ -3338,6 +3306,110 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
                   >
                     <span>📖 Open Inbuilt Chapter PDF Viewer</span>
                   </button>
+                </div>
+              ) : (ch.id === 'c4-e-ch8' || (ch.chapterNumber === 8 && (ch.id.includes('c4-e') || ch.title.toLowerCase().includes('lagori')))) ? (
+                <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '8px' }}>
+                    <a
+                      href="/class-4/english/class04_english_ch08_workbook.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(16, 185, 129, 0.14)',
+                        border: '1.5px solid #10b981',
+                        color: '#34d399',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>📝 Student Workbook (32p)</span>
+                    </a>
+
+                    <a
+                      href="/class-4/teacher-keys/class04_english_ch08_teacher_key.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(245, 158, 11, 0.14)',
+                        border: '1.5px solid #f59e0b',
+                        color: '#fbbf24',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>🔑 Teacher Key (32p Solutions)</span>
+                    </a>
+                  </div>
+                </div>
+              ) : (ch.id === 'c7-vig-ch9' || (ch.chapterNumber === 9 && (ch.id.includes('c7-vig') || ch.officialBookCode === 'ghcu1'))) ? (
+                <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '8px' }}>
+                    <a
+                      href="/class-7/vigyan/class07_vigyan_ch09_workbook.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(16, 185, 129, 0.14)',
+                        border: '1.5px solid #10b981',
+                        color: '#34d399',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>📝 Student Workbook (32p Hindi)</span>
+                    </a>
+
+                    <a
+                      href="/class-7/teacher-keys/class07_vigyan_ch09_teacher_key.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                      style={{
+                        background: 'rgba(245, 158, 11, 0.14)',
+                        border: '1.5px solid #f59e0b',
+                        color: '#fbbf24',
+                        borderRadius: '8px',
+                        padding: '9px 10px',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '6px',
+                        textDecoration: 'none',
+                        textAlign: 'center'
+                      }}
+                    >
+                      <span>🔑 Teacher Key (32p Solutions)</span>
+                    </a>
+                  </div>
                 </div>
               ) : isCuriosity7Ch9 ? (
                 <div style={{ marginTop: '10px', display: 'flex', flexDirection: 'column', gap: '8px' }}>

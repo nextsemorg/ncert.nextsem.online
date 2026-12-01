@@ -10,11 +10,7 @@ import {
   ShieldCheck,
   Share2,
   MessageSquare,
-  Star,
-  ChevronRight,
-  RefreshCw,
-  Sparkles,
-  Layers
+  ChevronRight
 } from 'lucide-react';
 
 export type ThemePreference = 'system' | 'dark' | 'light';
@@ -48,7 +44,6 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
   totalBookmarksCount = 0,
   onOpenLogin,
   totalOfflineCount = 0,
-  onCheckUpdates
 }) => {
   if (!isOpen) return null;
 
@@ -406,24 +401,17 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
             </button>
           </div>
 
-          {/* Section 1: Academy Academic Curriculum */}
+          {/* Section 1: Library & Storage */}
           <div>
-            <div style={sectionLabelStyle}>Academic Ecosystem</div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
-              </div>
-          </div>
-
-          {/* Section 2: Library & Offline Files */}
-          <div>
-            <div style={sectionLabelStyle}>Your Library &amp; Storage</div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+            <div style={sectionLabelStyle}>My Study Space</div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
               
               <NavItem
                 icon={<Bookmark size={17} />}
                 iconColor="#ec4899"
                 iconBg="rgba(236, 72, 153, 0.12)"
                 title="Saved Bookmarks"
-                subtitle="Marked subjects, chapters &amp; formulas"
+                subtitle="Marked subjects, chapters & formulas"
                 badge={totalBookmarksCount > 0 ? `${totalBookmarksCount} SAVED` : undefined}
                 badgeColor="#ec4899"
                 badgeBg="rgba(236, 72, 153, 0.16)"
@@ -434,28 +422,12 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
               />
 
               <NavItem
-                icon={<Sparkles size={17} />}
-                iconColor="#f59e0b"
-                iconBg="rgba(245, 158, 11, 0.16)"
-                title="Class 6–8 Doubt Studio"
-                subtitle="Chapterwise topic doubts &amp; diagnostic checks"
-                badge="NEW"
-                badgeColor="#f59e0b"
-                badgeBg="rgba(245, 158, 11, 0.16)"
-                highlight
-                onClick={() => {
-                  onClose();
-                  onNavigate('DOUBT_STUDIO');
-                }}
-              />
-
-              <NavItem
                 icon={<FolderDown size={17} />}
                 iconColor="#10b981"
                 iconBg="rgba(16, 185, 129, 0.12)"
-                title="Offline Downloaded Files"
-                subtitle="Cached chapter notes &amp; textbooks"
-                badge={totalOfflineCount > 0 ? `${totalOfflineCount} READY` : 'STORAGE'}
+                title="Protected Offline Files"
+                subtitle="Saved chapters for offline viewing in app"
+                badge={totalOfflineCount > 0 ? `${totalOfflineCount} READY` : 'OFFLINE'}
                 badgeColor="#10b981"
                 badgeBg="rgba(16, 185, 129, 0.16)"
                 onClick={() => {
@@ -467,57 +439,17 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
             </div>
           </div>
 
-          {/* Section 3: Administration */}
+          {/* Section 2: Quick Community & Feedback */}
           <div>
-            <div style={sectionLabelStyle}>Administration &amp; Storage</div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
-              
-              <NavItem
-                icon={<ShieldCheck size={17} />}
-                iconColor="#4f46e5"
-                iconBg="rgba(79, 70, 229, 0.16)"
-                title="Admin PDF Upload Portal"
-                subtitle="Upload textbook chapters &amp; verify cloud sync"
-                badge="SECURE"
-                badgeColor="#4f46e5"
-                badgeBg="rgba(79, 70, 229, 0.16)"
-                highlight
-                onClick={() => {
-                  onClose();
-                  onNavigate('ADMIN');
-                }}
-              />
-
-              <NavItem
-                icon={<Layers size={17} />}
-                iconColor="#10b981"
-                iconBg="rgba(16, 185, 129, 0.16)"
-                title="Bilingual PDF Merger Studio"
-                subtitle="Merge English &amp; Hindi Medium chapter PDFs"
-                badge="STUDIO"
-                badgeColor="#10b981"
-                badgeBg="rgba(16, 185, 129, 0.16)"
-                highlight
-                onClick={() => {
-                  onClose();
-                  onNavigate('BILINGUAL_PDF_MERGER');
-                }}
-              />
-
-            </div>
-          </div>
-
-          {/* Section 4: Community & Settings */}
-          <div>
-            <div style={sectionLabelStyle}>Community &amp; Support</div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+            <div style={sectionLabelStyle}>Community & Support</div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
               
               <NavItem
                 icon={<Share2 size={17} />}
                 iconColor="#38bdf8"
                 iconBg="rgba(56, 189, 248, 0.12)"
-                title="Share with Classmates"
-                subtitle="Invite study peers on WhatsApp &amp; Telegram"
+                title="Share App"
+                subtitle="Invite study peers on WhatsApp & Telegram"
                 onClick={() => {
                   onClose();
                   onNavigate('SHARE_APP');
@@ -528,7 +460,7 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
                 icon={<MessageSquare size={17} />}
                 iconColor="#10b981"
                 iconBg="rgba(16, 185, 129, 0.12)"
-                title="Feedback &amp; Support"
+                title="Feedback & Support"
                 subtitle="Direct teacher support by Er. Manoj Kumar"
                 onClick={() => {
                   onClose();
@@ -540,41 +472,11 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
                 icon={<ShieldCheck size={17} />}
                 iconColor="#94a3b8"
                 iconBg="rgba(148, 163, 184, 0.12)"
-                title="Privacy &amp; Terms Policy"
-                subtitle="Student safety &amp; data compliance"
+                title="Privacy & Terms Policy"
+                subtitle="Student safety & data compliance"
                 onClick={() => {
                   onClose();
                   onNavigate('PRIVACY_POLICY');
-                }}
-              />
-
-              <NavItem
-                icon={<Star size={17} />}
-                iconColor="#f59e0b"
-                iconBg="rgba(245, 158, 11, 0.12)"
-                title="Rate Us on Google Play"
-                subtitle="Support 100% free open school education"
-                badge="5.0 ★"
-                badgeColor="#f59e0b"
-                badgeBg="rgba(245, 158, 11, 0.18)"
-                onClick={() => {
-                  onClose();
-                  onNavigate('RATE_US');
-                }}
-              />
-
-              <NavItem
-                icon={<RefreshCw size={17} />}
-                iconColor="#818cf8"
-                iconBg="rgba(99, 102, 241, 0.14)"
-                title="Check for App Updates"
-                subtitle="Google Play Store release • v1.2.2"
-                badge="NEW"
-                badgeColor="#818cf8"
-                badgeBg="rgba(99, 102, 241, 0.16)"
-                onClick={() => {
-                  onClose();
-                  if (onCheckUpdates) onCheckUpdates();
                 }}
               />
 

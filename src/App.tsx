@@ -120,25 +120,43 @@ function getInitialStateFromUrl() {
     if (targetClass) {
       initialClass = parsedClassNum;
       
-      // If path has subject segment: /classN/:subjectSlug
+      // If path has subject segment: /classN/:subjectSlug(/partP)?(/chX)?
       if (pathParts[1]) {
         const subSlug = pathParts[1].toLowerCase();
-        const matchedSubject = targetClass.subjects.find(s => {
+        const seg2 = pathParts[2]?.toLowerCase() || '';
+        const seg3 = pathParts[3]?.toLowerCase() || '';
+        const partMatch = seg2.match(/^part-?(\d+)$/i);
+        const requestedPart = partMatch ? partMatch[1] : null;
+
+        const matchingSubjects = targetClass.subjects.filter(s => {
           const sSlug = getSubjectSlug(s);
           const sIdClean = s.id.toLowerCase().replace(/^c\d+-/, '');
           return sSlug === subSlug || sIdClean === subSlug || s.name.toLowerCase().includes(subSlug);
         });
 
+        let matchedSubject = matchingSubjects[0];
+        if (requestedPart && matchingSubjects.length > 1) {
+          matchedSubject = matchingSubjects.find(s => {
+            const n = s.name.toLowerCase();
+            const sid = s.id.toLowerCase();
+            return requestedPart === '2'
+              ? (sid.includes('part2') || n.includes('part ii') || n.includes('part 2') || n.includes('भाग 2'))
+              : (!sid.includes('part2') && (n.includes('part i') || n.includes('part 1') || n.includes('भाग 1') || sid.endsWith(subSlug)));
+          }) || matchingSubjects[0];
+        }
+
         if (matchedSubject) {
           initialSubject = matchedSubject;
           initialBookTitle = `${matchedSubject.name} (Class ${parsedClassNum})`;
 
-          // If path has chapter segment: /classN/:subjectSlug/ch-:chapterNum-:chapterSlug
-          if (pathParts[2]) {
-            const chMatch = pathParts[2].match(/^ch-?(\d+)/i);
+          // If path has chapter segment: /classN/:subjectSlug(/partP)?/chX
+          const chSegment = requestedPart ? seg3 : seg2;
+          if (chSegment) {
+            const chMatch = chSegment.match(/^ch-?(\d+)/i);
             const chNum = chMatch ? Number(chMatch[1]) : Number(chapterParam);
             if (chNum) {
-              const matchedCh = matchedSubject.chapters.find(ch => ch.chapterNumber === chNum);
+              const matchedCh = matchedSubject.chapters.find(ch => ch.chapterNumber === chNum)
+                || (requestedPart === '2' ? matchedSubject.chapters.find(ch => ch.title.toLowerCase().includes(`ch ${chNum}:`) || ch.title.toLowerCase().includes(`part ii • ch ${chNum}`)) : undefined);
               if (matchedCh) {
                 initialChapter = matchedCh;
                 initialViewMode = 'PDF_READER';
@@ -218,6 +236,44 @@ function getInitialStateFromUrl() {
     initialSubject = c9Info?.subjects.find((s: Subject) => s.id === 'c9-hindi-grammar') || null;
     initialBookTitle = 'हिंदी व्याकरण मास्टरक्लास (IX)';
     initialViewMode = 'HINDI_GRAMMAR_STUDIO';
+  } else if (normalizedPath === '/class7/maths-part2' || normalizedPath === '/class7/maths2' || (classParam === '7' && (subjectParam === 'c7-maths-part2' || subjectParam === 'maths-part2' || subjectParam === 'maths2'))) {
+    initialClass = 7;
+    const c7Info = classesData.find(c => c.classNumber === 7);
+    initialSubject = c7Info?.subjects.find((s: Subject) => s.id === 'c7-maths-part2') || null;
+    initialBookPartId = 'part-2';
+    initialBookTitle = 'Ganita Prakash Part II (Class VII)';
+    initialViewMode = initialChapter ? 'PDF_READER' : 'BOOK_CHAPTERS';
+  } else if (normalizedPath === '/class7/maths' || normalizedPath === '/class7/math' || (classParam === '7' && (subjectParam === 'c7-maths' || subjectParam === 'maths' || subjectParam === 'math'))) {
+    initialClass = 7;
+    const c7Info = classesData.find(c => c.classNumber === 7);
+    initialSubject = c7Info?.subjects.find((s: Subject) => s.id === 'c7-maths') || null;
+    initialBookPartId = 'part-1';
+    initialBookTitle = 'Mathematics Part I (Ganita Prakash)';
+    initialViewMode = initialChapter ? 'PDF_READER' : 'BOOK_CHAPTERS';
+  } else if (normalizedPath === '/class7/science' || (classParam === '7' && (subjectParam === 'c7-science' || subjectParam === 'science'))) {
+    initialClass = 7;
+    const c7Info = classesData.find(c => c.classNumber === 7);
+    initialSubject = c7Info?.subjects.find((s: Subject) => s.id === 'c7-science') || null;
+    initialBookTitle = 'Science (Curiosity / जिज्ञासा)';
+    initialViewMode = initialChapter ? 'PDF_READER' : 'BOOK_CHAPTERS';
+  } else if (normalizedPath === '/class7/social-science' || normalizedPath === '/class7/sst' || (classParam === '7' && (subjectParam === 'c7-social-science' || subjectParam === 'social-science' || subjectParam === 'sst'))) {
+    initialClass = 7;
+    const c7Info = classesData.find(c => c.classNumber === 7);
+    initialSubject = c7Info?.subjects.find((s: Subject) => s.id === 'c7-social-science') || null;
+    initialBookTitle = 'Social Science (भारत और उसके आगे)';
+    initialViewMode = initialChapter ? 'PDF_READER' : 'BOOK_CHAPTERS';
+  } else if (normalizedPath === '/class7/english' || (classParam === '7' && (subjectParam === 'c7-english' || subjectParam === 'english'))) {
+    initialClass = 7;
+    const c7Info = classesData.find(c => c.classNumber === 7);
+    initialSubject = c7Info?.subjects.find((s: Subject) => s.id === 'c7-english') || null;
+    initialBookTitle = 'English Poorvi (Class VII)';
+    initialViewMode = initialChapter ? 'PDF_READER' : 'BOOK_CHAPTERS';
+  } else if (normalizedPath === '/class7/hindi' || (classParam === '7' && (subjectParam === 'c7-hindi' || subjectParam === 'hindi'))) {
+    initialClass = 7;
+    const c7Info = classesData.find(c => c.classNumber === 7);
+    initialSubject = c7Info?.subjects.find((s: Subject) => s.id === 'c7-hindi') || null;
+    initialBookTitle = 'Hindi Malhar (Class VII)';
+    initialViewMode = initialChapter ? 'PDF_READER' : 'BOOK_CHAPTERS';
   } else if (pathname.includes('santoor-class5-ch6-what-a-tank-worksheet')) {
     window.location.replace('/santoor-class5-ch6-what-a-tank-worksheet.html');
   } else if (pathname.includes('curiosity-class7-ch6-adolescence-worksheet')) {
@@ -1258,7 +1314,7 @@ export function App() {
                   <Class11PageView
                     subjects={currentClassInfo.subjects}
                     onSelectSubject={(subj) => {
-                      navigateTo({ viewMode: 'SUBJECT_BOOKS', selectedSubject: subj });
+                      navigateTo({ viewMode: 'BOOK_CHAPTERS', selectedSubject: subj, selectedBookPartId: 'part-1', selectedBookTitle: subj.name });
                     }}
                     onBackToClasses={handleGoBack}
                   />
@@ -1266,7 +1322,7 @@ export function App() {
                   <Class9PageView
                     subjects={currentClassInfo.subjects}
                     onSelectSubject={(subj) => {
-                      navigateTo({ viewMode: 'SUBJECT_BOOKS', selectedSubject: subj });
+                      navigateTo({ viewMode: 'BOOK_CHAPTERS', selectedSubject: subj, selectedBookPartId: 'part-1', selectedBookTitle: subj.name });
                     }}
                     onBackToClasses={handleGoBack}
                   />
@@ -1275,16 +1331,13 @@ export function App() {
                     subjects={currentClassInfo.subjects}
                     selectedSubject={selectedSubject}
                     onSelectSubject={(subj) => {
-                      if (selectedClass <= 5) {
-                        navigateTo({
-                          viewMode: 'BOOK_CHAPTERS',
-                          selectedSubject: subj,
-                          selectedBookPartId: 'part-1',
-                          selectedBookTitle: subj.name
-                        });
-                      } else {
-                        navigateTo({ viewMode: 'SUBJECT_BOOKS', selectedSubject: subj });
-                      }
+                      // Always navigate directly to Chapter List (BOOK_CHAPTERS) for a direct, seamless experience
+                      navigateTo({
+                        viewMode: 'BOOK_CHAPTERS',
+                        selectedSubject: subj,
+                        selectedBookPartId: 'part-1',
+                        selectedBookTitle: subj.name
+                      });
                     }}
                     selectedClassNum={selectedClass}
                     onToggleBookmarkSubject={handleToggleBookmarkSubject}
@@ -1330,7 +1383,7 @@ export function App() {
                   if (selectedBookPartId === 'part-2') return ch.officialBookCode === 'lehs2' || ch.officialBookCode === 'lhhs2' || (ch.chapterNumber >= 5 && ch.chapterNumber <= 8);
                   if (selectedBookPartId === 'part-3') return ch.officialBookCode === 'lehs3' || ch.officialBookCode === 'lhhs3' || ch.chapterNumber >= 9;
                 }
-                if (selectedSubject.id === 'c9-maths-part2') {
+                if (selectedSubject.id === 'c9-maths-part2' || selectedSubject.id === 'c7-maths-part2') {
                   return true;
                 }
                 if (selectedSubject.id === 'c7-social-science') {
@@ -1372,6 +1425,7 @@ export function App() {
               return (
                 <BookChaptersView
                   bookTitle={selectedBookTitle}
+                  bookCoverUrl={selectedSubject.coverImageUrl}
                   chapters={displayChapters}
                   onOpenPdfReader={(ch) => {
                     navigateTo({ viewMode: 'PDF_READER', selectedChapter: ch });
@@ -1494,7 +1548,7 @@ export function App() {
                       selectedBookTitle: subj.name
                     });
                   } else {
-                    navigateTo({ viewMode: 'SUBJECT_BOOKS', selectedSubject: subj });
+                    navigateTo({ viewMode: 'BOOK_CHAPTERS', selectedSubject: subj, selectedBookPartId: 'part-1', selectedBookTitle: subj.name });
                   }
                 }}
                 onSelectChapter={(subj, ch) => {

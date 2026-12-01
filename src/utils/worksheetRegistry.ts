@@ -1,4 +1,4 @@
-﻿import type { Subject, Chapter } from '../data/ncertData';
+import type { Subject, Chapter } from '../data/ncertData';
 
 export interface WorksheetStatus {
   available: boolean;
@@ -14,6 +14,27 @@ export interface WorksheetStatus {
 export function checkSubjectWorksheetAvailability(subject: Subject, classNum: number): WorksheetStatus {
   const subjId = (subject.id || '').toLowerCase();
   const subjName = (subject.name || '').toLowerCase();
+
+  // Class 1 English (Mridang)
+  if (classNum === 10 && (subjId.includes('c10-science') || subjName.includes('science'))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 10 Science Ch 1 Master Interleaved Workbook',
+      url: '/class-10/science/class10_science_ch01_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
+
+  if (classNum === 10 && (subjId.includes('c10-vigyan') || subjName.includes('vigyan') || subjName.includes('विज्ञान'))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 10 Vigyan Ch 1 Master Interleaved Workbook',
+      url: '/class-10/vigyan/class10_vigyan_ch01_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
 
   // Class 1 English (Mridang)
   if (classNum === 1 && (subjId.includes('eng') || subjName.includes('english') || subjName.includes('mridang'))) {
@@ -162,8 +183,8 @@ export function checkSubjectWorksheetAvailability(subject: Subject, classNum: nu
       return {
         available: true,
         type: 'interleaved-workbook',
-        title: 'Class 11 Accountancy TS Grewal 72p Interleaved Workbook',
-        url: '/class11_accountancy_ch17_workbook.pdf',
+        title: 'Class 11 Accountancy TS Grewal Ch 17 Workbook (Q1-Q5 Solved)',
+        url: '/class-11/accountancy/class11_accountancy_ch17_workbook.pdf',
         badgeLabel: 'Worksheet Available'
       };
     }
@@ -240,6 +261,72 @@ export function checkChapterWorksheetAvailability(chapter: Chapter): WorksheetSt
   const num = chapter.chapterNumber;
   const title = (chapter.title || '').toLowerCase();
 
+  // Class 10 Science Chapter 1
+  if (id === 'c10-s-ch1' || (num === 1 && (id.includes('c10-s') || id.includes('jesc101') || title.includes('chemical reactions')))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 10 Science Ch 1 Master Interleaved Workbook',
+      url: '/class-10/science/class10_science_ch01_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
+
+  // Class 10 Vigyan Chapter 1
+  if (id === 'c10-v-ch1' || (num === 1 && (id.includes('c10-v') || id.includes('jhsc101') || title.includes('रासायनिक अभिक्रियाएं')))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 10 Vigyan Ch 1 Master Interleaved Workbook',
+      url: '/class-10/vigyan/class10_vigyan_ch01_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
+
+  // Class 4 English (Santoor) Ch 8: The Lagori Champions
+  if (id === 'c4-e-ch8' || (num === 8 && (id.includes('c4-e') || id.includes('desa108') || title.includes('lagori')))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 4 English Ch 8 The Lagori Champions 32p Workbook',
+      url: '/class-4/english/class04_english_ch08_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
+
+  // Class 5 Maths Chapter 12: Racing Seconds (दौड़ते सेकंड)
+  if (id === 'c5-m-ch12' || (num === 12 && (id.includes('c5-m') || id.includes('eemm112') || title.includes('racing seconds') || title.includes('दौड़ते सेकंड')))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 5 Maths Ch 12 Racing Seconds Master Workbook',
+      url: '/class-5/maths/class05_maths_ch12_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
+
+  // Class 7 Vigyan (Hindi Science) Ch 9: जंतुओं में जीवन प्रक्रियाएँ
+  if (id === 'c7-vig-ch9' || (num === 9 && (id.includes('c7-vig') || id.includes('ghcu1') || title.includes('जंतुओं में जीवन')))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 7 Vigyan Ch 9 (जंतुओं में जैव प्रक्रम) 32p Workbook',
+      url: '/class-7/vigyan/class07_vigyan_ch09_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
+
+  // Class 7 Maths Part II Chapter 2: Operations with Integers (पूर्णांकों पर संक्रियाएँ)
+  if (id === 'c7-m2-ch2' || (num === 2 && (id.includes('c7-m2') || id.includes('gegp202') || title.includes('operations with integers') || title.includes('पूर्णांकों पर संक्रियाएँ')))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 7 Maths Part II Ch 2 Operations with Integers Master Workbook',
+      url: '/class-7/maths/class07_maths2_ch02_workbook.pdf',
+      badgeLabel: 'Workbook Available'
+    };
+  }
+
   if (id === 'c9-m2-ch13' || id.includes('iemh205') || (num === 13 && (title.includes('two variables') || title.includes('दो चर')))) {
     return {
       available: true,
@@ -264,8 +351,8 @@ export function checkChapterWorksheetAvailability(chapter: Chapter): WorksheetSt
     return {
       available: true,
       type: 'interleaved-workbook',
-      title: '72-Page In-Situ Interleaved Workbook',
-      url: '/class11_accountancy_ch17_workbook.pdf',
+      title: '24-Page Practical Workbook (One-Sided Q1-Q5)',
+      url: '/class-11/accountancy/class11_accountancy_ch17_workbook.pdf',
       badgeLabel: 'Worksheet Available'
     };
   }
