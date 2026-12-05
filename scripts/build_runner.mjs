@@ -10,6 +10,7 @@ async function runBuild() {
   await build({
     configFile: false,
     root: process.cwd(),
+    publicDir: false,
     cacheDir: path.join(os.tmpdir(), 'ncert-vite-cache'),
     plugins: [react()],
     build: {

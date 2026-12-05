@@ -65,7 +65,6 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
   const isAccountancy3 = (isAccountancy && chapter.chapterNumber === 3) || chapter.id.includes('keac103');
   const isAccountancy4 = (isAccountancy && chapter.chapterNumber === 4) || chapter.id.includes('keac104');
   const isAccountancy5 = (isAccountancy && chapter.chapterNumber === 5) || chapter.id.includes('keac105') || filename.includes('keac105') || rawPdfUrl.includes('keac105') || chapter.title.toLowerCase().includes('reconciliation');
-  const isAccountancy6 = (isAccountancy && chapter.chapterNumber === 6) || chapter.id.includes('keac106') || filename.includes('keac106') || rawPdfUrl.includes('keac106') || filename.includes('Rectification') || chapter.title.toLowerCase().includes('rectification') || chapter.title.toLowerCase().includes('trial balance');
   const isScience10Ch1 = (isScience && chapter.chapterNumber === 1 && (titleUpper.includes('10') || titleUpper.includes('X'))) || chapter.id.includes('jesc101');
   const isScience10Ch5 = (isScience && chapter.chapterNumber === 5 && (titleUpper.includes('10') || titleUpper.includes('X'))) || chapter.id.includes('jesc105');
   const isScience10Ch9 = (isScience && chapter.chapterNumber === 9 && (titleUpper.includes('10') || titleUpper.includes('X'))) || chapter.id.includes('jesc109');
@@ -153,7 +152,8 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
   const driveMapped = getDriveMappedPdf(filename);
 
   const [viewerEngine, setViewerEngine] = useState<'DOCS' | 'DIRECT' | 'DRIVE'>(() => {
-    // If available on Drive, default to DRIVE preview (instant 100% reliable embed)
+    // Prefer local PDF in-app DIRECT reader when available; fall back to DRIVE for external URLs
+    if (rawPdfUrl.startsWith('/')) return 'DIRECT';
     if (driveMapped) return 'DRIVE';
     return 'DIRECT';
   });
@@ -1190,37 +1190,6 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
               </span>
               <span style={{ background: '#059669', color: '#ffffff', padding: '3px 10px', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: '4px', flexShrink: 0 }}>
                 Launch Studio <ArrowRight size={12} />
-              </span>
-            </div>
-          ) : isAccountancy6 ? (
-            <div
-              style={{
-                position: 'absolute',
-                bottom: '16px',
-                left: '50%',
-                transform: 'translateX(-50%)',
-                zIndex: 300,
-                background: 'linear-gradient(135deg, #0c1328 0%, #070e1e 100%)',
-                border: '1.5px solid #10b981',
-                borderRadius: '9999px',
-                padding: '8px 18px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '12px',
-                boxShadow: '0 8px 32px rgba(16, 185, 129, 0.45)',
-                cursor: 'pointer',
-                maxWidth: '92%'
-              }}
-              onClick={() => {
-                window.location.href = '/lesson-rectification-of-errors-notes.html';
-              }}
-            >
-              <Sparkles size={16} color="#34d399" />
-              <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.84rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                ⚖️ Ch 6 / 16: Trial Balance &amp; Rectification of Errors Easy Notes (Bilingual)
-              </span>
-              <span style={{ background: '#059669', color: '#ffffff', padding: '3px 10px', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: '4px', flexShrink: 0 }}>
-                Open Notes &amp; Quiz <ArrowRight size={12} />
               </span>
             </div>
           ) : isEvs5Ch1 ? (
@@ -3522,33 +3491,6 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
                   }}
                 >
                   <span>📝 English Grammar: 30 Easy MCQs Practice (Bilingual)</span>
-                </a>
-              </div>
-            )}
-
-            {isAccountancy6 && (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                <a
-                  href="/lesson-rectification-of-errors-notes.html"
-                  className="btn"
-                  style={{
-                    width: '100%',
-                    background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, rgba(6, 182, 212, 0.22) 100%)',
-                    border: '1.5px solid #10b981',
-                    color: '#34d399',
-                    borderRadius: '12px',
-                    padding: '14px 18px',
-                    fontWeight: 800,
-                    fontSize: '0.92rem',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: '8px',
-                    textDecoration: 'none',
-                    boxShadow: '0 4px 18px rgba(16, 185, 129, 0.22)'
-                  }}
-                >
-                  <span>📖 Ch 6 / 16: Trial Balance &amp; Rectification of Errors Master Notes &amp; 15 MCQs (Bilingual / द्विभाषी)</span>
                 </a>
               </div>
             )}

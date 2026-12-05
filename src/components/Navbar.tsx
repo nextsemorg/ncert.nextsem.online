@@ -125,26 +125,26 @@ export const Navbar: React.FC<NavbarProps> = ({
           >
             <div
               style={{
-                width: '40px',
-                height: '40px',
+                width: '42px',
+                height: '42px',
                 borderRadius: '12px',
-                background: isDarkMode ? 'linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%)' : '#ffffff',
-                border: isDarkMode ? '1.5px solid rgba(99, 102, 241, 0.5)' : '1.5px solid rgba(79, 70, 229, 0.35)',
+                background: '#060C18',
+                border: '1.5px solid rgba(0, 200, 117, 0.55)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 overflow: 'hidden',
-                boxShadow: isDarkMode ? '0 0 16px rgba(99, 102, 241, 0.35)' : '0 2px 10px rgba(79, 70, 229, 0.15)',
+                boxShadow: isDarkMode ? '0 0 16px rgba(0, 200, 117, 0.25)' : '0 2px 10px rgba(0, 200, 117, 0.18)',
                 flexShrink: 0
               }}
             >
               <img
-                src={isDarkMode ? "/ncert-logo-dark.png" : "/ncert-logo-light.png"}
+                src="/ncert-ns-nextsem.gif"
                 alt="NCERT by NextSem Logo"
                 style={{
                   width: '100%',
                   height: '100%',
-                  objectFit: 'contain'
+                  objectFit: 'cover'
                 }}
               />
             </div>

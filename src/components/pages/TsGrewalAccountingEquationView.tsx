@@ -1460,6 +1460,30 @@ export const TsGrewalAccountingEquationView: React.FC<TsGrewalAccountingEquation
                           <span>Q1–Q5 Solutions</span>
                         </button>
                       )}
+                      {ch.title.toLowerCase().includes('rectification') && (
+                        <a
+                          href="/class-11/accountancy/class11_accountancy_ch17_workbook.pdf"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          style={{
+                            background: '#059669',
+                            color: '#ffffff',
+                            border: 'none',
+                            padding: '6px 12px',
+                            borderRadius: '8px',
+                            fontSize: '0.75rem',
+                            fontWeight: 800,
+                            textDecoration: 'none',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '4px'
+                          }}
+                        >
+                          <FileText size={13} />
+                          <span>Worksheet PDF</span>
+                        </a>
+                      )}
                       {isExpanded ? <ChevronUp size={20} color="#3b82f6" /> : <ChevronDown size={20} color="var(--text-muted)" />}
                     </div>
                   </div>
