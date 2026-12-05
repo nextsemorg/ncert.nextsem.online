@@ -65,7 +65,7 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
     if (subjId === 'c12-cs') {
       return '/book-covers/cs-textbook.png';
     }
-    if (subjId === 'c12-history') {
+    if (subjId === 'c12-history' || subjId === 'c12-history-hindi') {
       return '/book-covers/class12-history.jpg';
     }
     if (subjId === 'c7-hindi') {
@@ -226,15 +226,47 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
           bookCode: 'part-1',
           coverBg: 'linear-gradient(135deg, #4f46e5 0%, #1e1b4b 100%)',
           textColor: '#ffffff',
-          tag: 'Part I • NCERT keac1=0-7 (Ch 1–7)'
+          tag: 'Part I • English • NCERT keac1=0-7 (Ch 1–7)'
+        },
+        {
+          id: 'khac1',
+          title: `LEKHASHASTRA - I (लेखाशास्त्र - I) (XI)`,
+          bookCode: 'khac1',
+          coverBg: 'linear-gradient(135deg, #0f766e 0%, #134e4a 100%)',
+          textColor: '#ffffff',
+          tag: 'Part I • Hindi • NCERT khac1=0-7'
         },
         {
           id: 'part-2',
-          title: `FINANCIAL ACCOUNTING - II (XI)`,
+          title: `ACCOUNTANCY - II (FINANCIAL ACCOUNTING - II) (XI)`,
           bookCode: 'part-2',
           coverBg: 'linear-gradient(135deg, #0284c7 0%, #082f49 100%)',
           textColor: '#ffffff',
-          tag: 'Part II • NCERT keac2=0-4 (Ch 8–11)'
+          tag: 'Part II • English • NCERT keac2=0-4 (Ch 8–11)'
+        },
+        {
+          id: 'khac2',
+          title: `LEKHASHASTRA - II (लेखाशास्त्र - II) (XI)`,
+          bookCode: 'khac2',
+          coverBg: 'linear-gradient(135deg, #0369a1 0%, #0c4a6e 100%)',
+          textColor: '#ffffff',
+          tag: 'Part II • Hindi • NCERT khac2=0-4'
+        },
+        {
+          id: 'kuac1',
+          title: `KHATADARI - I (URDU) (XI)`,
+          bookCode: 'kuac1',
+          coverBg: 'linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)',
+          textColor: '#ffffff',
+          tag: 'Part I • Urdu • NCERT kuac1=0-7'
+        },
+        {
+          id: 'kuac2',
+          title: `KHATADARI - II (URDU) (XI)`,
+          bookCode: 'kuac2',
+          coverBg: 'linear-gradient(135deg, #6d28d9 0%, #2e1065 100%)',
+          textColor: '#ffffff',
+          tag: 'Part II • Urdu • NCERT kuac2=0-4'
         },
         {
           id: 'ts-grewal',
@@ -284,7 +316,7 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
           bookCode: 'part-1',
           coverBg: 'linear-gradient(135deg, #b45309 0%, #78350f 100%)',
           textColor: '#ffffff',
-          tag: 'Part I • NCERT lehs1 / lhhs1 (Themes 1–4)'
+          tag: 'Part I • NCERT lehs1 (Themes 1–4)'
         },
         {
           id: 'part-2',
@@ -292,7 +324,7 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
           bookCode: 'part-2',
           coverBg: 'linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)',
           textColor: '#ffffff',
-          tag: 'Part II • NCERT lehs2 / lhhs2 (Themes 5–8)'
+          tag: 'Part II • NCERT lehs2 (Themes 5–8)'
         },
         {
           id: 'part-3',
@@ -300,7 +332,35 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
           bookCode: 'part-3',
           coverBg: 'linear-gradient(135deg, #059669 0%, #064e3b 100%)',
           textColor: '#ffffff',
-          tag: 'Part III • NCERT lehs3 / lhhs3 (Themes 9–12)'
+          tag: 'Part III • NCERT lehs3 (Themes 9–12)'
+        }
+      ];
+    }
+    if (subjId === 'c12-history-hindi') {
+      return [
+        {
+          id: 'part-1',
+          title: `BHARATIYA ITIHAS KE KUCHH VISHAY-I (XII)`,
+          bookCode: 'part-1',
+          coverBg: 'linear-gradient(135deg, #b45309 0%, #78350f 100%)',
+          textColor: '#ffffff',
+          tag: 'भाग 1 • NCERT lhhs1 (अध्याय 1–4)'
+        },
+        {
+          id: 'part-2',
+          title: `BHARATIYA ITIHAS KE KUCHH VISHAY-II (XII)`,
+          bookCode: 'part-2',
+          coverBg: 'linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)',
+          textColor: '#ffffff',
+          tag: 'भाग 2 • NCERT lhhs2 (अध्याय 5–8)'
+        },
+        {
+          id: 'part-3',
+          title: `BHARATIYA ITIHAS KE KUCHH VISHAY-III (XII)`,
+          bookCode: 'part-3',
+          coverBg: 'linear-gradient(135deg, #059669 0%, #064e3b 100%)',
+          textColor: '#ffffff',
+          tag: 'भाग 3 • NCERT lhhs3 (अध्याय 9–12)'
         }
       ];
     }
@@ -1130,6 +1190,14 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
       else window.location.href = '/hindi-class9-grammar-complete-mastery.html';
       return;
     }
+    if (book.bookCode === 'khac1' || book.bookCode === 'kuac1') {
+      window.open(`https://ncert.nic.in/textbook.php?${book.bookCode}=0-7`, '_blank', 'noopener,noreferrer');
+      return;
+    }
+    if (book.bookCode === 'khac2' || book.bookCode === 'kuac2') {
+      window.open(`https://ncert.nic.in/textbook.php?${book.bookCode}=0-4`, '_blank', 'noopener,noreferrer');
+      return;
+    }
     onSelectBookPart(book.id, book.title, book.bookCode);
   };
 
@@ -1777,9 +1845,33 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
       )}
 
       {/* Quick Direct Cloud Drive PDF Access Card */}
-      <div style={{ marginTop: '2rem', textAlign: 'center' }}>
+      <div style={{ marginTop: '2rem', textAlign: 'center', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px' }}>
+        {subject.id === 'c11-accountancy' && (
+          <a
+            href="https://drive.google.com/drive/folders/1J9zx0nNy4L1vXI_6dmJNSvjwBvEzoBAG"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '8px',
+              background: 'rgba(16, 185, 129, 0.12)',
+              border: '1px solid rgba(16, 185, 129, 0.35)',
+              color: '#059669',
+              padding: '10px 20px',
+              borderRadius: '9999px',
+              fontWeight: 800,
+              fontSize: '0.84rem',
+              textDecoration: 'none',
+              transition: 'all 0.2s ease'
+            }}
+          >
+            <FolderOpen size={16} />
+            <span>Class 11 Accountancy PDFs (Google Drive) ↗</span>
+          </a>
+        )}
         <a
-          href={SHARED_NCERT_DRIVE_FOLDER_URL}
+          href={subject.id.startsWith('c11-') ? 'https://drive.google.com/drive/folders/1vW0d0K-0j1b3O6pqMmWleUqbXKQXrPXv' : SHARED_NCERT_DRIVE_FOLDER_URL}
           target="_blank"
           rel="noopener noreferrer"
           style={{
@@ -1806,7 +1898,7 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
           }}
         >
           <FolderOpen size={16} />
-          <span>Access All NCERT Books on Google Drive ↗</span>
+          <span>{subject.id.startsWith('c11-') ? 'Access Class 11 Google Drive Folder ↗' : 'Access All NCERT Books on Google Drive ↗'}</span>
         </a>
       </div>
 

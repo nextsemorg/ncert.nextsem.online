@@ -161,8 +161,8 @@ export function checkSubjectWorksheetAvailability(subject: Subject, classNum: nu
       return {
         available: true,
         type: 'interleaved-workbook',
-        title: 'Class 9 Maths Ch 13 76p In-Situ Interleaved Workbook',
-        url: '/class9_maths_ch13_workbook.pdf',
+        title: 'Class 9 Maths Ch 13 Complete A4 Workbook (Two Variables, One Line)',
+        url: 'https://drive.google.com/file/d/1ml8eXZwbURVHwDEFx3sNe6CEve6sdKiu/view',
         badgeLabel: 'Worksheet Available'
       };
     }
@@ -177,17 +177,8 @@ export function checkSubjectWorksheetAvailability(subject: Subject, classNum: nu
     }
   }
 
-  // Class 11 Accountancy, Economics & History
+  // Class 11 Economics & History (Accountancy worksheets are matched per-chapter below)
   if (classNum === 11) {
-    if (subjId.includes('acc') || subjName.includes('accountancy')) {
-      return {
-        available: true,
-        type: 'interleaved-workbook',
-        title: 'Class 11 Accountancy TS Grewal Ch 17 Workbook (Q1-Q5 Solved)',
-        url: '/class-11/accountancy/class11_accountancy_ch17_workbook.pdf',
-        badgeLabel: 'Worksheet Available'
-      };
-    }
     if (subjId.includes('eco') || subjName.includes('economic') || subjName.includes('statistic')) {
       return {
         available: true,
@@ -331,18 +322,48 @@ export function checkChapterWorksheetAvailability(chapter: Chapter): WorksheetSt
     return {
       available: true,
       type: 'interleaved-workbook',
-      title: '76-Page In-Situ Interleaved Workbook (Text + Space)',
-      url: '/class9_maths_ch13_workbook.pdf',
+      title: 'Class 9 Maths Ch 13 Complete A4 Workbook (All 38p Solved + 5 Qs Each)',
+      url: 'https://drive.google.com/file/d/1ml8eXZwbURVHwDEFx3sNe6CEve6sdKiu/view',
       badgeLabel: 'Worksheet Available'
     };
   }
 
-  if (id === 'c12-hist-ch9' || id.includes('lehs301') || (num === 9 && (title.includes('colonialism') || title.includes('उपनिवेशवाद')))) {
+  if (id === 'c12-hist-ch10' || id === 'c12-hist-hi-ch10' || id.includes('lhhs302') || id.includes('lehs302') || (num === 10 && (title.includes('rebels') || title.includes('1857') || title.includes('विद्रोही और राज')))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 12 History Ch 10 (1857 Revolt) Spiral Workbook',
+      url: 'https://drive.google.com/file/d/1VjjvLVltgbmV-WD3MQ7jzO6S3H9tx0k3/view',
+      badgeLabel: 'Worksheet Available'
+    };
+  }
+
+  if (id === 'c12-hist-ch9' || id === 'c12-hist-hi-ch9' || id.includes('lehs301') || id.includes('lhhs301') || (num === 9 && (title.includes('colonialism') || title.includes('उपनिवेशवाद')))) {
     return {
       available: true,
       type: 'interleaved-workbook',
       title: '62-Page In-Situ Interleaved Workbook',
       url: '/class12_history_ch1_part4_workbook.pdf',
+      badgeLabel: 'Worksheet Available'
+    };
+  }
+
+  if (id === 'c11-acc-ch1' || id.includes('keac101') || (num === 1 && title.includes('introduction to accounting'))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 11 Accountancy Ch 1 Spiral Workbook (Cover + P.1–8)',
+      url: 'https://drive.google.com/file/d/1q7rd6auDuS9Tdxwa6bqvntCo_u3mcjj4/view',
+      badgeLabel: 'Worksheet Available'
+    };
+  }
+
+  if (id === 'c11-acc-ch2' || id.includes('keac102') || (num === 2 && title.includes('theory base of accounting'))) {
+    return {
+      available: true,
+      type: 'interleaved-workbook',
+      title: 'Class 11 Accountancy Ch 2 Spiral Workbook (Cover + P.1–8)',
+      url: 'https://drive.google.com/file/d/1SyUyQv0eQwbwo3IMYVPn-0E4oWeOwC9-/view',
       badgeLabel: 'Worksheet Available'
     };
   }

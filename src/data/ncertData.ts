@@ -995,7 +995,7 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'Introduction to Accounting & Basic Terms',
             nepHighlights: 'Understanding Accounting concepts, qualitative characteristics & financial terminology.',
             summaryTextbook: 'Covers definition of accounting, objectives, accounting process, branch types (Financial, Cost, Management), and key terms like Assets, Liabilities, Capital, Revenues, and Expenses.',
-            officialPdfUrl: '/pdf/keac101.pdf',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/keac101.pdf',
             officialBookCode: 'keac1',
             exerciseSolutions: [
               {
@@ -1079,7 +1079,7 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'Theory Base of Accounting & Concepts',
             nepHighlights: 'GAAP, Going Concern, Accrual Basis, Matching Principle & Accounting Standards.',
             summaryTextbook: 'Discusses Generally Accepted Accounting Principles (GAAP), Business Entity, Money Measurement, Going Concern, Accounting Period, Historical Cost, Dual Aspect, Matching Principle, and Ind AS.',
-            officialPdfUrl: '/pdf/keac102.pdf',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/keac102.pdf',
             officialBookCode: 'keac1',
             exerciseSolutions: [
               {
@@ -1161,7 +1161,7 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'Recording of Transactions - I (Accounting Equation & Rules of Dr/Cr)',
             nepHighlights: 'T.S. Grewal 2026-27 Solutions: Transaction analysis using Accounting Equation, Balance Sheet preparation & Rules of Debit/Credit.',
             summaryTextbook: 'Focuses on analyzing business transactions, effect on Assets, Liabilities, and Capital, and application of Rules of Debit and Credit (Personal, Real, Nominal & Modern asset/liability approach). Features full step-by-step solutions for T.S. Grewal (2026-2027 Edition).',
-            officialPdfUrl: '/pdf/keac103.pdf',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/keac103.pdf',
             officialBookCode: 'keac1',
             exerciseSolutions: [
               {
@@ -1245,7 +1245,7 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'Recording of Transactions - II (Journal, Ledger & Special Purpose Books)',
             nepHighlights: 'Journalizing transactions, posting to T-accounts (Ledger), Cash Book, and balancing accounts.',
             summaryTextbook: 'Covers format of Journal, journalizing entries (trade discount vs cash discount, bad debts, GST entries), posting to Ledger accounts, Cash Book (Single & Double column), Subsidiary Books, and balancing ledger accounts.',
-            officialPdfUrl: '/pdf/keac104.pdf',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/keac104.pdf',
             officialBookCode: 'keac1',
             exerciseSolutions: [
               {
@@ -1334,7 +1334,7 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'Bank Reconciliation Statement (BRS)',
             nepHighlights: 'Causes of difference between Cash Book and Passbook balance; BRS preparation.',
             summaryTextbook: 'Covers reasons for discrepancy between Cash Book bank balance and Bank Passbook balance (timing differences & errors), and preparation of BRS starting from Cash Book/Passbook balances or overdrafts.',
-            officialPdfUrl: '/pdf/keac105.pdf',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/keac105.pdf',
             officialBookCode: 'keac1',
             exerciseSolutions: [
               {
@@ -1419,7 +1419,7 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'Trial Balance & Rectification of Errors',
             nepHighlights: 'Preparation of Trial Balance, Types of Errors (Omission, Commission, Principle, Compensating), and Suspense Account.',
             summaryTextbook: 'Explains objectives and preparation of Trial Balance, errors disclosed vs not disclosed by Trial Balance, and two-sided / one-sided error rectification entries before and after preparing Suspense Account.',
-            officialPdfUrl: '/pdf/keac106.pdf',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/keac106.pdf',
             officialBookCode: 'keac1',
             exerciseSolutions: [
               {
@@ -1503,7 +1503,7 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             title: 'Depreciation, Provisions and Reserves',
             nepHighlights: 'Straight Line Method (SLM), Written Down Value Method (WDV), Provision for Depreciation, and Reserves.',
             summaryTextbook: 'Covers concept and causes of depreciation, SLM vs WDV methods of calculation, Asset Account and Provision for Depreciation Account preparation, and Revenue Reserves vs Capital Reserves.',
-            officialPdfUrl: '/pdf/keac107.pdf',
+            officialPdfUrl: '/pdf/Class 11/11th Financial Accounting-I/keac107.pdf',
             officialBookCode: 'keac1',
             exerciseSolutions: [
               {
@@ -6195,21 +6195,21 @@ export const CLASSES_DATA: ClassStageInfo[] = [
       },
       {
         id: 'c12-history',
-        name: 'History (भारतीय इतिहास के कुछ विषय)',
+        name: 'History — Themes in Indian History (English Medium)',
         iconName: 'Landmark',
         color: '#d97706',
-        description: 'Themes in Indian History Parts I, II & III (भारतीय इतिहास के कुछ विषय भाग 1, 2 व 3): Harappa, Early States, Kinship, Thinkers & Stupas, Travellers, Bhakti-Sufi, Vijayanagara, Peasants & Mughals, Colonialism, 1857 Revolt, Mahatma Gandhi, Partition & Framing Constitution.',
+        description: 'Themes in Indian History Parts I, II & III (NCERT English Medium): Harappa, Early States, Kinship, Thinkers & Stupas, Travellers, Bhakti-Sufi, Vijayanagara, Peasants & Mughals, Colonialism, 1857 Revolt, Mahatma Gandhi & Framing Constitution.',
         totalChapters: 12,
         coverImageUrl: '/book-covers/class12-history.jpg',
         chapters: [
           {
             id: 'c12-hist-ch1',
             chapterNumber: 1,
-            title: 'ईंटें, मनके तथा अस्थियाँ — हड़प्पा सभ्यता (Bricks, Beads and Bones — The Harappan Civilisation)',
+            title: 'Bricks, Beads and Bones — The Harappan Civilisation',
             officialBookCode: 'lehs1',
             officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-I/lehs101.pdf',
-            nepHighlights: 'सिंधु घाटी सभ्यता, मुहरें, नगर नियोजन, मोहनजोदड़ो का दुर्ग व निचला शहर, विशाल स्नानागार, मनके निर्माण व चन्हुदड़ो, मुहरबंदियाँ, बाट व माप, लिपि, सामाजिक विषमताएं व सभ्यता का अंत।',
-            summaryTextbook: 'हड़प्पा अथवा सिंधु घाटी सभ्यता की पुरातात्विक खोज, नगर योजना, जल निकास प्रणाली, शिल्प उत्पादन, सामाजिक एवं आर्थिक जीवन, व्यापारिक संबंध और सभ्यता के पतन के पुरातात्विक साक्ष्यों का समग्र विश्लेषण।',
+            nepHighlights: 'Indus Valley Civilisation, seals, town planning, Mohenjodaro Citadel & Lower Town, Great Bath, bead-making at Chanhudaro, weights, script, social differences & end of civilisation.',
+            summaryTextbook: 'Archaeological discovery of the Harappan Civilisation, urban planning, drainage systems, craft production, trade networks, social-economic life and evidence of decline.',
             exerciseSolutions: [],
             competencyQuestions: [],
             quiz: []
@@ -6217,11 +6217,11 @@ export const CLASSES_DATA: ClassStageInfo[] = [
           {
             id: 'c12-hist-ch2',
             chapterNumber: 2,
-            title: 'राजा, किसान और नगर — आरंभिक राज्य और अर्थव्यवस्थाएं (Kings, Farmers and Towns)',
+            title: 'Kings, Farmers and Towns — Early States and Economies',
             officialBookCode: 'lehs1',
             officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-I/lehs102.pdf',
-            nepHighlights: 'सोलह महाजनपद, मगध का उत्कर्ष, मौर्य साम्राज्य (चंद्रगुप्त, अशोक के अभिलेख व धम्म), कुषाण व गुप्त कालीन राजा, अग्रहार अनुदान, जेम्स प्रिंसेप द्वारा ब्राह्मी व खरोष्ठी लिपि का पढ़ना।',
-            summaryTextbook: 'ईसा पूर्व छठी शताब्दी से छठी शताब्दी ईस्वी तक राजनीतिक और आर्थिक इतिहास। 16 महाजनपदों, मौर्य साम्राज्य के प्रशासन, भूमिदान, व्यापारिक श्रेणियों और अभिलेखीय साक्ष्यों की सीमाओं का अध्ययन।',
+            nepHighlights: 'Sixteen Mahajanapadas, rise of Magadha, Mauryan Empire (Chandragupta, Ashokan inscriptions & Dhamma), Kushanas & Guptas, Agrahara land grants, James Prinsep deciphering Brahmi & Kharosthi.',
+            summaryTextbook: 'Political and economic history from c. 600 BCE to 600 CE covering Mahajanapadas, Mauryan administration, land grants, trade guilds and limitations of inscriptional evidence.',
             exerciseSolutions: [],
             competencyQuestions: [],
             quiz: []
@@ -6229,11 +6229,11 @@ export const CLASSES_DATA: ClassStageInfo[] = [
           {
             id: 'c12-hist-ch3',
             chapterNumber: 3,
-            title: 'बंधुत्व, जाति तथा वर्ग — आरंभिक समाज (Kinship, Caste and Class — Early Societies)',
+            title: 'Kinship, Caste and Class — Early Societies',
             officialBookCode: 'lehs1',
             officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-I/lehs103.pdf',
-            nepHighlights: 'महाभारत का समालोचनात्मक संस्करण (वी.एस. सुखथाणकर), पितृवंशिकता, विवाह के नियम व 8 प्रकार, गोत्र प्रणाली, वर्ण व्यवस्था, जाति और सामाजिक गतिशीलता, एकलव्य व मातंग जातक, स्त्रीधन व संपत्ति अधिकार।',
-            summaryTextbook: 'महाभारत के वृहद विश्लेषण द्वारा प्राचीन भारतीय समाज में परिवार, विवाह, जाति, वर्ण, सामाजिक विषमताएं, महिलाओं की स्थिति और शक्ति के स्रोतों का गहन ऐतिहासिक मूल्यांकन।',
+            nepHighlights: 'Critical Edition of Mahabharata (V.S. Sukthankar), patriliny, rules & 8 types of marriage, gotra system, varna & jati, social mobility, Ekalavya & Matanga Jataka, stridhana & property rights.',
+            summaryTextbook: 'Analysis of the Mahabharata to understand family, marriage, caste, varna inequalities, women’s status and access to resources in early Indian society.',
             exerciseSolutions: [],
             competencyQuestions: [],
             quiz: []
@@ -6241,11 +6241,11 @@ export const CLASSES_DATA: ClassStageInfo[] = [
           {
             id: 'c12-hist-ch4',
             chapterNumber: 4,
-            title: 'विचारक, विश्वास और इमारतें — सांस्कृतिक विकास (Thinkers, Beliefs and Buildings)',
+            title: 'Thinkers, Beliefs and Buildings — Cultural Developments',
             officialBookCode: 'lehs1',
             officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-I/lehs104.pdf',
-            nepHighlights: 'सांची का स्तूप और शाहजहाँ बेगम का संरक्षण, यज्ञ व दार्शनिक वाद-विवाद, महावीर स्वामी व जैन धर्म के सिद्धांत, गौतम बुद्ध की शिक्षाएं व बौद्ध संघ, हीनयान-महायान, अमरावती व सांची स्तूप की तुलना, आरंभिक मंदिर।',
-            summaryTextbook: 'ईसा पूर्व प्रथम सहस्राब्दी में विश्व और भारत में बौद्धिक व धार्मिक क्रांति। वैदिक परंपराएं, जैन धर्म के त्रिरत्न, बौद्ध धर्म का प्रसार, स्तूप वास्तुकला और मूर्तिकला के प्रतीकों का विस्तृत अध्ययन।',
+            nepHighlights: 'Sanchi Stupa & Begums of Bhopal, sacrificial traditions, Mahavira & Jainism, Gautama Buddha & Sangha, Hinayana-Mahayana, Amaravati vs Sanchi Stupa, early temples.',
+            summaryTextbook: 'Intellectual and religious developments in the first millennium BCE: Vedic traditions, Jainism, spread of Buddhism, stupa architecture and sculptural symbolism.',
             exerciseSolutions: [],
             competencyQuestions: [],
             quiz: []
@@ -6253,7 +6253,246 @@ export const CLASSES_DATA: ClassStageInfo[] = [
           {
             id: 'c12-hist-ch5',
             chapterNumber: 5,
-            title: 'यात्रियों के नज़रिए — समाज के बारे में उनकी समझ (Through the Eyes of Travellers)',
+            title: 'Through the Eyes of Travellers — Perceptions of Society',
+            officialBookCode: 'lehs2',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-II/lehs201.pdf',
+            nepHighlights: 'Al-Biruni and Kitab-ul-Hind (Sanskrit knowledge, caste system), Ibn Battuta and Rihla (paan, coconut, postal system, Delhi), Francois Bernier and Travels in the Mughal Empire (crown ownership of land).',
+            summaryTextbook: 'Accounts of foreign travellers from the 10th to 17th centuries illuminating Indian society, trade, cities, communication systems, sati and Mughal administration.',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-ch6',
+            chapterNumber: 6,
+            title: 'Bhakti-Sufi Traditions — Changes in Religious Beliefs and Devotional Texts',
+            officialBookCode: 'lehs2',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-II/lehs202.pdf',
+            nepHighlights: 'Alvars & Nayanars (Nalayira Divyaprabandham), Virashaiva/Lingayat movement (Basavanna), Chola temples, Chishti Sufis (Khwaja Muinuddin Chishti, khanqah, ziyarat, qawwali), Kabir, Guru Nanak & Mirabai.',
+            summaryTextbook: 'Evolution of Bhakti and Sufi traditions (8th–18th century): saguna and nirguna devotion, anti-caste reform, vernacular literature and religious synthesis.',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-ch7',
+            chapterNumber: 7,
+            title: 'An Imperial Capital: Vijayanagara',
+            officialBookCode: 'lehs2',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-II/lehs203.pdf',
+            nepHighlights: 'Founded by Harihara & Bukka (1336), discovery of Hampi (Colin Mackenzie), Krishnadeva Raya, Mahanavami Dibba, Virupaksha & Vitthala temples, gopurams, Lotus Mahal, Kamalapuram tank, Amara-nayaka system, Battle of Talikota (1565).',
+            summaryTextbook: 'Political structure, fortifications, sacred and royal centres, water architecture and decline of the Vijayanagara Empire (14th–16th century).',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-ch8',
+            chapterNumber: 8,
+            title: 'Peasants, Zamindars and the State — Agrarian Society and the Mughal Empire',
+            officialBookCode: 'lehs2',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-II/lehs204.pdf',
+            nepHighlights: 'Ain-i Akbari (Abu’l Fazl), khud-kashta & pahi-kashta peasants, Mughal land revenue (zabt, nasaq, kankut), irrigation (rahat), panchayats & muqaddams, zamindars, forest dwellers.',
+            summaryTextbook: 'Agrarian relations in 16th–17th century Mughal India, village communities, role of women, forest tribes and critical study of the Ain-i Akbari.',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-ch9',
+            chapterNumber: 9,
+            title: 'Colonialism and the Countryside — Exploring Official Archives',
+            officialBookCode: 'lehs3',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs301.pdf',
+            nepHighlights: 'Permanent Settlement in Bengal (1793), rise of jotedars, Paharias vs Santhals (hoe and plough), Damin-i-Koh, Ryotwari in Bombay Deccan, 1875 Supa revolt and Deccan Riots Commission Report (1878).',
+            summaryTextbook: 'Impact of East India Company rule on rural society, focusing on Bengal zamindars, Santhal rebellion, the 1875 Deccan peasants revolt in Supa and biases of official colonial archives.',
+            exerciseSolutions: [
+              {
+                id: 'c12-hist-ch9-q1',
+                questionNo: 'Textbook Q5 (Deccan Ryots)',
+                questionText: 'What explains the anger of the Deccan ryots against the moneylenders?',
+                difficulty: 'Medium',
+                type: 'Exercise',
+                givenData: '1875 peasant revolt in Bombay Deccan against exploitation by sahukars/moneylenders.',
+                formula: 'High revenue demand + End of cotton boom (1865) + Refusal of credit + Manipulation of debt bonds & Limitation Law (1859).',
+                stepByStepSolution: [
+                  '1. High Revenue & Depression: Under the Ryotwari system, revenue demand was up to 50%. Even during the 1830s depression and famines, British collectors refused remissions, forcing ryots into moneylenders’ debt traps.',
+                  '2. End of Cotton Boom (1865): During the American Civil War (1861–65), moneylenders gave liberal credit. Once the war ended, Britain stopped buying Indian cotton and moneylenders abruptly refused further loans.',
+                  '3. Manipulation of Accounts & Bonds: Moneylenders took thumb impressions from illiterate peasants on blank papers, inflated interest above principal, and misused the 1859 three-year Limitation Law to force new bonds every 3 years.',
+                  '4. Social Boycott & Revolt: When sahukars refused even basic credit to pay revenue or buy food, peasants in Supa (May 1875) revolted and burnt bahi-khatas and debt bonds.'
+                ],
+                finalAnswer: 'Sudden credit refusal, exorbitant interest, and manipulation of debt bonds and accounts drove the Deccan ryots to revolt against moneylenders.',
+                keyTakeaway: 'Ruthless moneylending practices combined with rigid colonial revenue and legal systems pushed peasants to targeted rebellion.',
+                nepCompetencyNote: 'Historical analysis of colonial economic exploitation and agrarian unrest.'
+              },
+              {
+                id: 'c12-hist-ch9-q2',
+                questionNo: 'Textbook Q9 (Official Sources)',
+                questionText: 'What are the problems of using official sources in writing about peasant history?',
+                difficulty: 'Hard',
+                type: 'Exercise',
+                givenData: 'Deccan Riots Commission Report (1878) and limitations of colonial archives.',
+                formula: 'Official Bias + Exoneration of the State + Selective Evidence + Need for cross-checking non-official sources.',
+                stepByStepSolution: [
+                  '1. Official Perspective: Colonial reports reflect rulers’ anxieties and administrative priorities rather than peasants’ lived experiences.',
+                  '2. Exonerating the Government: The Deccan Riots Commission concluded that government revenue demand was NOT the cause of riots and blamed only moneylenders.',
+                  '3. Selective Evidence: Commissions recorded testimonies and statistics that supported official policy.',
+                  '4. Cross-Verification Needed: Historians must cross-check official reports with newspapers, diaries, court records, and oral accounts.'
+                ],
+                finalAnswer: 'Official sources carry state bias and defend colonial policy; historians must corroborate them with independent non-official sources.',
+                keyTakeaway: 'Critical historiography is essential when interpreting colonial archives.',
+                nepCompetencyNote: 'Evaluating reliability and bias of historical sources.'
+              }
+            ],
+            competencyQuestions: [
+              {
+                id: 'c12-hist-ch9-cq1',
+                questionNo: 'CBSE Competency Case Study — Deccan Riots 1875',
+                questionText: 'On 16 May 1875, the District Magistrate of Poona wrote: "On arrival at Supa I learnt of the disturbance... Account books, bonds, and grain were burnt in the streets." Explain why account books (bahi-khatas) were the primary target of the rebels.',
+                difficulty: 'Medium',
+                type: 'Competency',
+                givenData: 'Source 7: District Magistrate Report, Supa, 16 May 1875.',
+                formula: 'Bahi-khatas & Debt Bonds were the legal instruments of peasant bondage in colonial courts.',
+                stepByStepSolution: [
+                  '1. Symbol of Legal Bondage: In British courts, signed debt bonds were the sole legal proof used to auction peasants’ land, cattle, and property.',
+                  '2. Destroying Legal Evidence: Peasants knew that once bahi-khatas and bonds were burnt, moneylenders could not prove debt claims in court.',
+                  '3. Restoring Moral Justice: Burning documents was a targeted protest against a legal system that enabled unlimited exploitation.'
+                ],
+                finalAnswer: 'Account books and bonds were the legal basis for debt enforcement and land dispossession; burning them freed peasants from legal bondage.',
+                keyTakeaway: 'The Deccan revolt was a targeted attack on legal instruments of exploitation rather than random violence.',
+                nepCompetencyNote: 'Source-based historical analysis of peasant resistance.'
+              }
+            ],
+            quiz: [
+              {
+                id: 'c12-hist-ch9-qz1',
+                question: 'From which village did the 1875 Deccan peasant revolt begin?',
+                options: ['Supa (Poona)', 'Baramati', 'Nashik', 'Satara'],
+                correctIndex: 0,
+                explanation: 'On 12 May 1875, ryots in Supa (Poona district) began burning moneylenders’ account books and debt bonds.'
+              },
+              {
+                id: 'c12-hist-ch9-qz2',
+                question: 'In which year was the Deccan Riots Commission Report presented to the British Parliament?',
+                options: ['1875', '1878', '1885', '1857'],
+                correctIndex: 1,
+                explanation: 'The Deccan Riots Commission Report was presented to the British Parliament in 1878.'
+              },
+              {
+                id: 'c12-hist-ch9-qz3',
+                question: 'Whom did the Deccan Riots Commission blame as the primary cause of the 1875 riots?',
+                options: ['British land revenue policy', 'Moneylenders (sahukars)', 'Local police', 'Drought and famine'],
+                correctIndex: 1,
+                explanation: 'The Commission exonerated government revenue demand and blamed moneylenders.'
+              },
+              {
+                id: 'c12-hist-ch9-qz4',
+                question: 'Which 1859 law limited the validity of loan bonds to 3 years?',
+                options: ['Deccan Agriculturists Relief Act', 'Limitation Law (3 years)', 'Sunset Law', 'Ryot Protection Act'],
+                correctIndex: 1,
+                explanation: 'The Limitation Law of 1859 made loan bonds valid for 3 years, which moneylenders exploited by forcing new bonds every 3 years.'
+              }
+            ]
+          },
+          {
+            id: 'c12-hist-ch10',
+            chapterNumber: 10,
+            title: 'Rebels and the Raj — The Revolt of 1857 and Its Representations',
+            officialBookCode: 'lehs3',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs302.pdf',
+            nepHighlights: 'Mutiny in Meerut (10 May 1857), greased cartridges, Bahadur Shah Zafar, Nana Sahib, Rani Lakshmi Bai, Kunwar Singh, Maulvi Ahmadullah Shah, annexation of Awadh (1856, Wajid Ali Shah), rebel proclamations, British repression & art (In Memoriam, Relief of Lucknow).',
+            summaryTextbook: 'Causes, spread, rebel vision, leadership, popular participation in Awadh and visual/textual representations of the 1857 Revolt.',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-ch11',
+            chapterNumber: 11,
+            title: 'Mahatma Gandhi and the Nationalist Movement — Civil Disobedience and Beyond',
+            officialBookCode: 'lehs3',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs303.pdf',
+            nepHighlights: 'Return from South Africa (1915), Champaran, Kheda, Ahmedabad mill strike, Rowlatt Act & Jallianwala Bagh (1919), Non-Cooperation & Khilafat, Chauri Chaura, Dandi March & Salt Satyagraha (1930), Round Table Conferences, Quit India (1942), Independence & Partition.',
+            summaryTextbook: 'Transformation of the Indian national movement into a mass struggle under Mahatma Gandhi, Satyagraha, major movements and historical sources.',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-ch12',
+            chapterNumber: 12,
+            title: 'Framing the Constitution — The Beginning of a New Era',
+            officialBookCode: 'lehs3',
+            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs304.pdf',
+            nepHighlights: 'Constituent Assembly (1946), Objectives Resolution (Jawaharlal Nehru), Dr. B.R. Ambedkar & Drafting Committee, B.N. Rau & S.N. Mukherjee, Centre vs States powers, debates on separate electorates, national language debate (R.V. Dhulekar & Hindustani).',
+            summaryTextbook: 'Making of the Indian Constitution (1946–1949) and Constituent Assembly debates on rights, federalism, minority safeguards and national language.',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          }
+        ]
+      },
+      {
+        id: 'c12-history-hindi',
+        name: 'History — भारतीय इतिहास के कुछ विषय (Hindi Medium)',
+        iconName: 'Landmark',
+        color: '#b45309',
+        description: 'भारतीय इतिहास के कुछ विषय भाग 1, 2 व 3 (NCERT Hindi Medium): हड़प्पा सभ्यता, आरंभिक राज्य, बंधुत्व-जाति-वर्ग, विचारक-विश्वास-इमारतें, यात्रियों के नज़रिए, भक्ति-सूफ़ी, विजयनगर, किसान-ज़मींदार-राज्य, उपनिवेशवाद-देहात, 1857 विद्रोह, महात्मा गाँधी व संविधान निर्माण।',
+        totalChapters: 12,
+        coverImageUrl: '/book-covers/class12-history.jpg',
+        chapters: [
+          {
+            id: 'c12-hist-hi-ch1',
+            chapterNumber: 1,
+            title: 'ईंटें, मनके तथा अस्थियाँ — हड़प्पा सभ्यता',
+            officialBookCode: 'lhhs1',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-I/lhhs101.pdf',
+            nepHighlights: 'सिंधु घाटी सभ्यता, मुहरें, नगर नियोजन, मोहनजोदड़ो का दुर्ग व निचला शहर, विशाल स्नानागार, मनके निर्माण व चन्हुदड़ो, मुहरबंदियाँ, बाट व माप, लिपि, सामाजिक विषमताएं व सभ्यता का अंत।',
+            summaryTextbook: 'हड़प्पा अथवा सिंधु घाटी सभ्यता की पुरातात्विक खोज, नगर योजना, जल निकास प्रणाली, शिल्प उत्पादन, सामाजिक एवं आर्थिक जीवन, व्यापारिक संबंध और सभ्यता के पतन के पुरातात्विक साक्ष्यों का समग्र विश्लेषण।',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-hi-ch2',
+            chapterNumber: 2,
+            title: 'राजा, किसान और नगर — आरंभिक राज्य और अर्थव्यवस्थाएं',
+            officialBookCode: 'lhhs1',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-I/lhhs102.pdf',
+            nepHighlights: 'सोलह महाजनपद, मगध का उत्कर्ष, मौर्य साम्राज्य (चंद्रगुप्त, अशोक के अभिलेख व धम्म), कुषाण व गुप्त कालीन राजा, अग्रहार अनुदान, जेम्स प्रिंसेप द्वारा ब्राह्मी व खरोष्ठी लिपि का पढ़ना।',
+            summaryTextbook: 'ईसा पूर्व छठी शताब्दी से छठी शताब्दी ईस्वी तक राजनीतिक और आर्थिक इतिहास। 16 महाजनपदों, मौर्य साम्राज्य के प्रशासन, भूमिदान, व्यापारिक श्रेणियों और अभिलेखीय साक्ष्यों की सीमाओं का अध्ययन।',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-hi-ch3',
+            chapterNumber: 3,
+            title: 'बंधुत्व, जाति तथा वर्ग — आरंभिक समाज',
+            officialBookCode: 'lhhs1',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-I/lhhs103.pdf',
+            nepHighlights: 'महाभारत का समालोचनात्मक संस्करण (वी.एस. सुखथाणकर), पितृवंशिकता, विवाह के नियम व 8 प्रकार, गोत्र प्रणाली, वर्ण व्यवस्था, जाति और सामाजिक गतिशीलता, एकलव्य व मातंग जातक, स्त्रीधन व संपत्ति अधिकार।',
+            summaryTextbook: 'महाभारत के वृहद विश्लेषण द्वारा प्राचीन भारतीय समाज में परिवार, विवाह, जाति, वर्ण, सामाजिक विषमताएं, महिलाओं की स्थिति और शक्ति के स्रोतों का गहन ऐतिहासिक मूल्यांकन।',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-hi-ch4',
+            chapterNumber: 4,
+            title: 'विचारक, विश्वास और इमारतें — सांस्कृतिक विकास',
+            officialBookCode: 'lhhs1',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-I/lhhs104.pdf',
+            nepHighlights: 'सांची का स्तूप और शाहजहाँ बेगम का संरक्षण, यज्ञ व दार्शनिक वाद-विवाद, महावीर स्वामी व जैन धर्म के सिद्धांत, गौतम बुद्ध की शिक्षाएं व बौद्ध संघ, हीनयान-महायान, अमरावती व सांची स्तूप की तुलना, आरंभिक मंदिर।',
+            summaryTextbook: 'ईसा पूर्व प्रथम सहस्राब्दी में विश्व और भारत में बौद्धिक व धार्मिक क्रांति। वैदिक परंपराएं, जैन धर्म के त्रिरत्न, बौद्ध धर्म का प्रसार, स्तूप वास्तुकला और मूर्तिकला के प्रतीकों का विस्तृत अध्ययन।',
+            exerciseSolutions: [],
+            competencyQuestions: [],
+            quiz: []
+          },
+          {
+            id: 'c12-hist-hi-ch5',
+            chapterNumber: 5,
+            title: 'यात्रियों के नज़रिए — समाज के बारे में उनकी समझ',
             officialBookCode: 'lhhs2',
             officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-II/lhhs201.pdf',
             nepHighlights: 'अल-बिरूनी और किताब-उल-हिंद (संस्कृत ज्ञान, जाति व्यवस्था), इब्न बतूता और रिहला (पान, नारियल, डाक व्यवस्था, दिल्ली नगर), फ़्राँस्वा बर्नियर और ट्रेवल्स इन द मुग़ल एम्पायर (भू-स्वामित्व की तुलना, कारखाना व्यवस्था)।',
@@ -6263,9 +6502,9 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             quiz: []
           },
           {
-            id: 'c12-hist-ch6',
+            id: 'c12-hist-hi-ch6',
             chapterNumber: 6,
-            title: 'भक्ति-सूफ़ी परंपराएँ — धार्मिक विश्वासों में बदलाव और श्रद्धा ग्रंथ (Bhakti-Sufi Traditions)',
+            title: 'भक्ति-सूफ़ी परंपराएँ — धार्मिक विश्वासों में बदलाव और श्रद्धा ग्रंथ',
             officialBookCode: 'lhhs2',
             officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-II/lhhs202.pdf',
             nepHighlights: 'अलवार व नयनार संत (नलदिरव्यप्रबंधम), लिंगायत/वीरशैव आंदोलन (बसवन्ना), कर्नाटक व तमिलनाडु के मंदिर, चिश्ती सूफ़ी सिलसिला (ख्वाजा मुईनुद्दीन चिश्ती, खानकाह, ज़ियारत, कव्वाली), कबीर, गुरु नानक और मीराबाई के पद।',
@@ -6275,9 +6514,9 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             quiz: []
           },
           {
-            id: 'c12-hist-ch7',
+            id: 'c12-hist-hi-ch7',
             chapterNumber: 7,
-            title: 'एक साम्राज्य की राजधानी: विजयनगर (An Imperial Capital: Vijayanagara)',
+            title: 'एक साम्राज्य की राजधानी: विजयनगर',
             officialBookCode: 'lhhs2',
             officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-II/lhhs203.pdf',
             nepHighlights: 'हरिहर व बुक्का द्वारा स्थापना (1336), हम्पी की खोज (कर्नल कॉलिन मैकेंज़ी), कृष्णदेव राय का शासनकाल, महानवमी डिब्बा, विरुपक्ष व विट्ठल मंदिर, गोपुरम, कमल महल, जल संपदा (कमलपुरम जलाशय, हीरिया नहर), अमर-नायक प्रणाली, तालीकोटा का युद्ध (1565)।',
@@ -6287,9 +6526,9 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             quiz: []
           },
           {
-            id: 'c12-hist-ch8',
+            id: 'c12-hist-hi-ch8',
             chapterNumber: 8,
-            title: 'किसान, ज़मींदार और राज्य — कृषि समाज और मुग़ल साम्राज्य (Peasants, Zamindars and the State)',
+            title: 'किसान, ज़मींदार और राज्य — कृषि समाज और मुग़ल साम्राज्य',
             officialBookCode: 'lhhs2',
             officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-II/lhhs204.pdf',
             nepHighlights: 'आइन-ए-अकबरी (अबुल फज़ल), खुद-काश्त व पाहि-काश्त किसान, मुग़ल भू-राजस्व प्रणाली (जब्त, नस्क, कंकूत), सिंचाई के साधन (रहट), पंचायत और ग्राम मुखिया (मुकद्दम), ज़मींदारों के अधिकार व खिदमत, जंगलवासी और वनवासी।',
@@ -6299,18 +6538,18 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             quiz: []
           },
           {
-            id: 'c12-hist-ch9',
+            id: 'c12-hist-hi-ch9',
             chapterNumber: 9,
-            title: 'उपनिवेशवाद और देहात — सरकारी अभिलेखों का अध्ययन (Colonialism and the Countryside)',
-            officialBookCode: 'lehs3',
-            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs301.pdf',
+            title: 'उपनिवेशवाद और देहात — सरकारी अभिलेखों का अध्ययन',
+            officialBookCode: 'lhhs3',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-III/lhhs301.pdf',
             nepHighlights: 'बंगाल में इस्तमरारी (स्थायी) बंदोबस्त (1793), जोतदारों का उदय, पहाड़िया बनाम संथाल (कुदाल और हल की लड़ाई), दामिन-इ-कोह, बंबई दक्कन में रैयतवाड़ी व्यवस्था, सूपा में 1875 का विद्रोह और दक्कन दंगा आयोग रिपोर्ट (1878)।',
-            summaryTextbook: 'ईस्ट इंडिया कंपनी के औपनिवेशिक शासन का ग्रामीण समाज पर प्रभाव। भाग 4 विशेष रूप से बंबई दक्कन के 1875 के किसान विद्रोह, सूपा में बही-खातों को जलाए जाने और 1878 में ब्रिटिश संसद में पेश दक्कन दंगा आयोग रिपोर्ट व आधिकारिक स्रोतों के पूर्वाग्रहों का गहन विश्लेषण करता है।',
+            summaryTextbook: 'ईस्ट इंडिया कंपनी के औपनिवेशिक शासन का ग्रामीण समाज पर प्रभाव। बंबई दक्कन के 1875 के किसान विद्रोह, सूपा में बही-खातों को जलाए जाने और 1878 में ब्रिटिश संसद में पेश दक्कन दंगा आयोग रिपोर्ट व आधिकारिक स्रोतों के पूर्वाग्रहों का गहन विश्लेषण।',
             exerciseSolutions: [
               {
-                id: 'c12-hist-ch9-q1',
-                questionNo: 'पाठ्यपुस्तक प्रश्न 5 (Deccan Ryots)',
-                questionText: 'दक्कन के रैयतों का साहूकारों के प्रति क्रोध के क्या कारण थे? (What explains the anger of the Deccan ryots against the moneylenders?)',
+                id: 'c12-hist-hi-ch9-q1',
+                questionNo: 'पाठ्यपुस्तक प्रश्न 5 (दक्कन के रैयत)',
+                questionText: 'दक्कन के रैयतों का साहूकारों के प्रति क्रोध के क्या कारण थे?',
                 difficulty: 'Medium',
                 type: 'Exercise',
                 givenData: 'बंबई दक्कन में 1875 का कृषक विद्रोह और साहूकारों के शोषण के विरुद्ध किसानों का आक्रोश।',
@@ -6326,9 +6565,9 @@ export const CLASSES_DATA: ClassStageInfo[] = [
                 nepCompetencyNote: 'औपनिवेशिक शोषणकारी अर्थतंत्र और कृषक असंतोष का ऐतिहासिक विश्लेषण।'
               },
               {
-                id: 'c12-hist-ch9-q2',
-                questionNo: 'पाठ्यपुस्तक प्रश्न 9 (Official Sources)',
-                questionText: 'किसानों के इतिहास को लिखने में सरकारी स्रोतों (जैसे दक्कन दंगा आयोग रिपोर्ट) के उपयोग में क्या समस्याएं आती हैं? (What are the problems of using official sources in writing about peasant history?)',
+                id: 'c12-hist-hi-ch9-q2',
+                questionNo: 'पाठ्यपुस्तक प्रश्न 9 (सरकारी स्रोत)',
+                questionText: 'किसानों के इतिहास को लिखने में सरकारी स्रोतों (जैसे दक्कन दंगा आयोग रिपोर्ट) के उपयोग में क्या समस्याएं आती हैं?',
                 difficulty: 'Hard',
                 type: 'Exercise',
                 givenData: 'दक्कन दंगा आयोग रिपोर्ट (1878) और औपनिवेशिक अभिलेखागार की सीमाएं।',
@@ -6336,25 +6575,25 @@ export const CLASSES_DATA: ClassStageInfo[] = [
                 stepByStepSolution: [
                   '1. सरकारी दृष्टिकोण का प्रतिनिधित्व: सरकारी रिपोर्टें शासकों के दृष्टिकोण और उनकी प्रशासनिक प्राथमिकताओं को दर्शाती हैं, न कि पीड़ित किसानों के वास्तविक दर्द को।',
                   '2. सरकार को निर्दोष ठहराने की प्रवृत्ति: दक्कन दंगा आयोग को जांचने को कहा गया था कि क्या सरकारी लगान दंगे का कारण था? आयोग ने निष्कर्ष दिया कि सरकारी मांग बिल्कुल जायज थी और सारा दोष केवल साहूकारों का था। औपनिवेशिक सरकार कभी अपनी गलती नहीं मानती थी।',
-                  '3. चयनात्मक साक्ष्य (Selective Evidence): आयोग केवल उन्हीं साक्ष्यों और बयानों को रिकॉर्ड में रखता था जो सरकारी नीतियों के अनुकूल होते थे।',
+                  '3. चयनात्मक साक्ष्य: आयोग केवल उन्हीं साक्ष्यों और बयानों को रिकॉर्ड में रखता था जो सरकारी नीतियों के अनुकूल होते थे।',
                   '4. इतिहासकारों के लिए आवश्यक सावधानी: सरकारी रिपोर्टों को सीधे सच मानने के बजाय इतिहासकारों को इनका मिलान समाचार पत्रों, निजी पत्रों, अदालती मुकदमों तथा मौखिक साक्ष्यों से करना अनिवार्य है।'
                 ],
                 finalAnswer: 'सरकारी स्रोत पक्षपाती होते हैं और सरकार की नीतियों का बचाव करते हैं; अतः उनका उपयोग अन्य गैर-सरकारी स्रोतों के साथ मिलान करके ही किया जाना चाहिए।',
-                keyTakeaway: 'इतिहास लेखन में आधिकारिक अभिलेखों की आलोचनात्मक जांच (Critical Historiography) अत्यंत आवश्यक है।',
+                keyTakeaway: 'इतिहास लेखन में आधिकारिक अभिलेखों की आलोचनात्मक जांच अत्यंत आवश्यक है।',
                 nepCompetencyNote: 'ऐतिहासिक स्रोतों की विश्वसनीयता और पूर्वाग्रहों का समालोचनात्मक मूल्यांकन।'
               }
             ],
             competencyQuestions: [
               {
-                id: 'c12-hist-ch9-cq1',
-                questionNo: 'CBSE Competency Case Study — Deccan Riots 1875',
+                id: 'c12-hist-hi-ch9-cq1',
+                questionNo: 'CBSE Competency Case Study — दक्कन विद्रोह 1875',
                 questionText: '16 मई 1875 को पूना के जिला मजिस्ट्रेट ने पुलिस आयुक्त को लिखा: "सूपा पहुंचने पर मुझे अशांति का पता चला। एक साहूकार का घर जला दिया गया; एक दर्जन से अधिक घरों में जबरन घुसकर सामान लूट लिया गया। बही-खाते, ऋण-पत्र और अनाज सड़कों पर जला दिए गए।" इस संदर्भ में व्याख्या कीजिए कि विद्रोहियों का मुख्य निशाना साहूकारों के बही-खाते ही क्यों थे?',
                 difficulty: 'Medium',
                 type: 'Competency',
                 givenData: 'स्रोत 7: सूपा की घटना (District Magistrate Report, Supa, 16 May 1875).',
-                formula: 'बही-खाते और ऋण-पत्र (Bahi Khatas & Debt Bonds) औपनिवेशिक कानूनी व्यवस्था में किसानों की कानूनी गुलामी और शोषण के भौतिक प्रतीक थे।',
+                formula: 'बही-खाते और ऋण-पत्र औपनिवेशिक कानूनी व्यवस्था में किसानों की कानूनी गुलामी और शोषण के भौतिक प्रतीक थे।',
                 stepByStepSolution: [
-                  '1. कानूनी दासता का प्रतीक: औपनिवेशिक अदालतों में ऋण-पत्र (Bonds) ही एकमात्र कानूनी सबूत होते थे जिसके आधार पर अदालतें साहूकार के पक्ष में फैसला देकर किसान की जमीन, बैल और संपत्ति कुर्क करवा देती थीं।',
+                  '1. कानूनी दासता का प्रतीक: औपनिवेशिक अदालतों में ऋण-पत्र ही एकमात्र कानूनी सबूत होते थे जिसके आधार पर अदालतें साहूकार के पक्ष में फैसला देकर किसान की जमीन, बैल और संपत्ति कुर्क करवा देती थीं।',
                   '2. सबूतों का विनाश: अनपढ़ किसानों को यह भली-भांति ज्ञात था कि यदि बही-खाते और ऋण-पत्र ही जलकर राख हो जाएंगे, तो साहूकार अदालतों में उनके खिलाफ कर्ज का कोई कानूनी दावा साबित नहीं कर पाएंगे।',
                   '3. नैतिक न्याय की पुनर्स्थापना: किसानों की पारंपरिक व्यवस्था में ब्याज मूलधन से अधिक नहीं हो सकता था, परंतु ब्रिटिश कानूनों ने साहूकारों को असीमित शोषण की खुली छूट दे दी थी। बही-खातों को जलाना उस शोषणकारी व्यवस्था को समाप्त करने का प्रतीक था।'
                 ],
@@ -6365,41 +6604,41 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             ],
             quiz: [
               {
-                id: 'c12-hist-ch9-qz1',
+                id: 'c12-hist-hi-ch9-qz1',
                 question: 'दक्कन में 1875 के किसान विद्रोह की शुरुआत किस गांव से हुई थी?',
-                options: ['सूपा (Supa, Poona)', 'बारामती (Baramati)', 'नासिक (Nashik)', 'सतारा (Satara)'],
+                options: ['सूपा (पूना)', 'बारामती', 'नासिक', 'सतारा'],
                 correctIndex: 0,
                 explanation: '12 मई 1875 को पूना जिले के बड़े मंडी गांव सूपा से किसानों ने साहूकारों के बही-खाते जलाने के साथ विद्रोह आरंभ किया।'
               },
               {
-                id: 'c12-hist-ch9-qz2',
-                question: 'दक्कन दंगा आयोग (Deccan Riots Commission) की रिपोर्ट ब्रिटिश संसद में किस वर्ष पेश की गई थी?',
+                id: 'c12-hist-hi-ch9-qz2',
+                question: 'दक्कन दंगा आयोग की रिपोर्ट ब्रिटिश संसद में किस वर्ष पेश की गई थी?',
                 options: ['1875', '1878', '1885', '1857'],
                 correctIndex: 1,
                 explanation: 'दक्कन दंगा आयोग द्वारा संकलित जांच रिपोर्ट को 1878 में ब्रिटिश संसद के समक्ष प्रस्तुत किया गया था।'
               },
               {
-                id: 'c12-hist-ch9-qz3',
+                id: 'c12-hist-hi-ch9-qz3',
                 question: 'दक्कन दंगा आयोग ने अपनी आधिकारिक रिपोर्ट में किसानों के विद्रोह का मुख्य दोषी किसे ठहराया?',
                 options: ['ब्रिटिश भू-राजस्व नीतियों को', 'साहूकारों और सूदखोरों को', 'स्थानीय पुलिस प्रशासन को', 'मौसम और सूखे को'],
                 correctIndex: 1,
                 explanation: 'आयोग ने सरकार की राजस्व मांग को दोषमुक्त बताते हुए सारा दोष साहूकारों के लालच और अनुचित कार्यप्रणाली पर मढ़ दिया।'
               },
               {
-                id: 'c12-hist-ch9-qz4',
+                id: 'c12-hist-hi-ch9-qz4',
                 question: 'साहूकारों द्वारा ऋण-पत्रों के दुरुपयोग को रोकने के लिए ब्रिटिश सरकार ने 1859 में कौन सा कानून बनाया था?',
-                options: ['दक्कन कृषक अधिनियम', 'परिसीमा कानून (Limitation Law - 3 वर्ष)', 'सूर्यास्त कानून', 'रैयत सुरक्षा कानून'],
+                options: ['दक्कन कृषक अधिनियम', 'परिसीमा कानून (3 वर्ष)', 'सूर्यास्त कानून', 'रैयत सुरक्षा कानून'],
                 correctIndex: 1,
-                explanation: '1859 में पारित परिसीमा कानून (Limitation Law) के तहत ऋण-पत्र केवल 3 वर्षों के लिए वैध थे, जिसका साहूकारों ने हर 3 साल में नया बांड बनवाकर दुरुपयोग किया।'
+                explanation: '1859 में पारित परिसीमा कानून के तहत ऋण-पत्र केवल 3 वर्षों के लिए वैध थे, जिसका साहूकारों ने हर 3 साल में नया बांड बनवाकर दुरुपयोग किया।'
               }
             ]
           },
           {
-            id: 'c12-hist-ch10',
+            id: 'c12-hist-hi-ch10',
             chapterNumber: 10,
-            title: 'विद्रोही और राज — 1857 का आंदोलन और उसके व्याख्यान (Rebels and the Raj — 1857 Revolt)',
-            officialBookCode: 'lehs3',
-            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs302.pdf',
+            title: 'विद्रोही और राज — 1857 का आंदोलन और उसके व्याख्यान',
+            officialBookCode: 'lhhs3',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-III/lhhs302.pdf',
             nepHighlights: 'मेरठ छावनी से क्रांति का आरंभ (10 मई 1857), चर्बी वाले कारतूस, बहादुर शाह ज़फ़र, नाना साहेब, रानी लक्ष्मीबाई, कुँवर सिंह, मौलवी अहमदुल्ला शाह, अवध का अधिग्रहण (1856, वाजिद अली शाह), विद्रोहियों की घोषणाएं, ब्रिटिश दमन और चित्रकला (इन मेमोरियम, रिलीफ ऑफ लखनऊ)।',
             summaryTextbook: '1857 के प्रथम स्वतंत्रता संग्राम के कारण, प्रसार, विद्रोही दृष्टिकोण, नेतृत्व, विभिन्न सामाजिक वर्गों की भागीदारी और विद्रोह के बाद भारत में ब्रिटिश नीतियों में आए युगांतकारी परिवर्तनों का व्यापक विश्लेषण।',
             exerciseSolutions: [],
@@ -6407,11 +6646,11 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             quiz: []
           },
           {
-            id: 'c12-hist-ch11',
+            id: 'c12-hist-hi-ch11',
             chapterNumber: 11,
-            title: 'महात्मा गाँधी और राष्ट्रीय आंदोलन — सविनय अवज्ञा और उससे आगे (Mahatma Gandhi and the Nationalist Movement)',
-            officialBookCode: 'lehs3',
-            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs303.pdf',
+            title: 'महात्मा गाँधी और राष्ट्रीय आंदोलन — सविनय अवज्ञा और उससे आगे',
+            officialBookCode: 'lhhs3',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-III/lhhs303.pdf',
             nepHighlights: 'दक्षिण अफ्रीका से वापसी (1915), चंपारण, खेड़ा, अहमदाबाद मिल मजदूर, रॉलेट एक्ट व जलियांवाला बाग (1919), असहयोग आंदोलन व खिलाफत, चौरी-चौरा, दांडी मार्च व नमक सत्याग्रह (1930), गोलमेज सम्मेलन, भारत छोड़ो आंदोलन (1942), प्रत्यक्ष कार्यवाही दिवस, स्वतंत्रता और विभाजन।',
             summaryTextbook: 'महात्मा गाँधी के नेतृत्व में भारतीय राष्ट्रीय आंदोलन का जन-आंदोलन में रूपांतरण। सत्याग्रह की तकनीकें, अहिंसा का दर्शन, विभिन्न जनांदोलन और निजी पत्रों, भाषणों व आत्मकथाओं से इतिहास निर्माण की पद्धतियाँ।',
             exerciseSolutions: [],
@@ -6419,11 +6658,11 @@ export const CLASSES_DATA: ClassStageInfo[] = [
             quiz: []
           },
           {
-            id: 'c12-hist-ch12',
+            id: 'c12-hist-hi-ch12',
             chapterNumber: 12,
-            title: 'संविधान का निर्माण — एक नए युग की शुरुआत (Framing the Constitution)',
-            officialBookCode: 'lehs3',
-            officialPdfUrl: '/pdf/Class 12/12th Themes in Indian History-III/lehs304.pdf',
+            title: 'संविधान का निर्माण — एक नए युग की शुरुआत',
+            officialBookCode: 'lhhs3',
+            officialPdfUrl: '/pdf/Class 12/12th Bharatiya Itihas ke kuchh Vishay-III/lhhs304.pdf',
             nepHighlights: 'संविधान सभा का गठन (1946), उद्देश्य प्रस्ताव (जवाहरलाल नेहरू), डॉ. बी.आर. अंबेडकर व प्रारूप समिति, बी.एन. राव व एस.एन. मुखर्जी, केंद्र बनाम राज्य की शक्तियां (संघ सूची, राज्य सूची, समवर्ती सूची), पृथक निर्वाचिका पर बहस, राष्ट्रभाषा पर विवाद (आर.वी. धुलेकर) और हिंदुस्तानी की भूमिका।',
             summaryTextbook: 'स्वतंत्र भारत के संविधान निर्माण की ऐतिहासिक यात्रा (1946-1949)। संविधान सभा में अधिकारों, संघवाद, अल्पसंख्यक सुरक्षा और राष्ट्रभाषा पर हुए जीवंत ऐतिहासिक वाद-विवादों का विश्लेषण।',
             exerciseSolutions: [],
