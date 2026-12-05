@@ -6,7 +6,8 @@ import {
 import type { Chapter } from '../data/ncertData';
 import { checkChapterWorksheetAvailability } from '../utils/worksheetRegistry';
 import {
-  SHARED_NCERT_DRIVE_FOLDER_URL
+  SHARED_NCERT_DRIVE_FOLDER_URL,
+  getDriveMappedPdf
 } from '../utils/googleDriveHelper';
 
 
