@@ -184,9 +184,13 @@ export function getOfficialNcertPdfUrl(ch: Chapter, bookTitle?: string): string 
 
   if (ch.officialPdfUrl) {
     if (ch.officialPdfUrl.startsWith('http')) return ch.officialPdfUrl;
+    const fileName = ch.officialPdfUrl.split('/').pop() || '';
+    const driveEntry = getDriveMappedPdf(fileName) || (ch.officialBookCode ? getDriveMappedPdf(`${ch.officialBookCode}${String(ch.chapterNumber).padStart(2, '0')}`) : null);
+    if (driveEntry) {
+      return driveEntry.downloadUrl;
+    }
     const isLocalHost = typeof window !== 'undefined' && /^(localhost|127\.0\.0\.1|192\.168\.)/.test(window.location.hostname);
     if (!isLocalHost && ch.officialPdfUrl.startsWith('/pdf/')) {
-      const fileName = ch.officialPdfUrl.split('/').pop();
       if (fileName && /^[a-z0-9]+\.pdf$/i.test(fileName)) {
         return `https://ncert.nic.in/textbook/pdf/${fileName}`;
       }
@@ -1131,7 +1135,7 @@ export const BookChaptersView: React.FC<BookChaptersViewProps> = ({
 
                   {/* 3. Print / Save (Laser Print / Offline Save) */}
                   <a
-                    href={getChapterWorksheetOrPaperUrl(ch, bookTitle) || ch.officialPdfUrl || '#'}
+                    href={getChapterWorksheetOrPaperUrl(ch, bookTitle) || getOfficialNcertPdfUrl(ch, bookTitle) || '#'}
                     target="_blank"
                     rel="noopener noreferrer"
                     download

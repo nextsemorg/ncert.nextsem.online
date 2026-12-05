@@ -149,14 +149,28 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
   const [viewMode, setViewMode] = useState<'EMBED' | 'HUB'>('EMBED');
 
   // Check if file is available in Google Drive first
-  const driveMapped = getDriveMappedPdf(filename);
+  const driveMapped =
+    getDriveMappedPdf(filename) ||
+    (chapter.officialBookCode
+      ? getDriveMappedPdf(`${chapter.officialBookCode}${String(chapter.chapterNumber).padStart(2, '0')}`)
+      : null);
 
   const [viewerEngine, setViewerEngine] = useState<'DOCS' | 'DIRECT' | 'DRIVE'>(() => {
-    // Prefer local PDF in-app DIRECT reader when available; fall back to DRIVE for external URLs
+    // Always prefer Google Drive inside our in-app PDF reader when mapped or Drive URL
+    if (driveMapped || rawPdfUrl.includes('drive.google.com')) return 'DRIVE';
     if (rawPdfUrl.startsWith('/')) return 'DIRECT';
-    if (driveMapped) return 'DRIVE';
-    return 'DIRECT';
+    return 'DRIVE';
   });
+
+  useEffect(() => {
+    if (driveMapped || rawPdfUrl.includes('drive.google.com')) {
+      setViewerEngine('DRIVE');
+    } else if (rawPdfUrl.startsWith('/')) {
+      setViewerEngine('DIRECT');
+    } else {
+      setViewerEngine('DRIVE');
+    }
+  }, [chapter.id, driveMapped, rawPdfUrl]);
 
   const driveEmbedUrl = driveMapped ? driveMapped.previewUrl : getDrivePreviewUrl(rawPdfUrl);
   const driveDownloadUrl = driveMapped ? driveMapped.downloadUrl : getDriveDownloadUrl(rawPdfUrl);
