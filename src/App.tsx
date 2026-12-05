@@ -165,7 +165,12 @@ function getInitialStateFromUrl() {
           }
 
           if (!initialChapter) {
-            initialViewMode = 'BOOK_CHAPTERS';
+            if ((matchedSubject.id === 'c12-history' || matchedSubject.id === 'c12-history-hindi') && !requestedPart && !bookParam) {
+              initialViewMode = 'SUBJECT_BOOKS';
+            } else {
+              if (requestedPart) initialBookPartId = `part-${requestedPart}`;
+              initialViewMode = 'BOOK_CHAPTERS';
+            }
           }
         } else {
           initialViewMode = parsedClassNum === 11 ? 'CLASS_11_HUB' : parsedClassNum === 9 ? 'CLASS_9_HUB' : 'CLASS_SUBJECTS';
@@ -188,7 +193,7 @@ function getInitialStateFromUrl() {
       initialViewMode = 'CLASS_9_HUB';
       initialClass = 9;
       initialSubject = null;
-    } else if (normalizedPath === '/class9/maths-part2' || normalizedPath === '/class9/maths2' || (classParam === '9' && (subjectParam === 'c9-maths-part2' || subjectParam === 'maths-part2' || subjectParam === 'maths2' || (subjectParam === 'c9-maths' && bookParam === 'part-2')))) {
+    } else if (normalizedPath === '/class9/maths/part2' || normalizedPath === '/class9/math/part2' || normalizedPath === '/class9/maths-part2' || normalizedPath === '/class9/maths2' || (classParam === '9' && (subjectParam === 'c9-maths-part2' || subjectParam === 'maths-part2' || subjectParam === 'maths2' || (subjectParam === 'c9-maths' && bookParam === 'part-2')))) {
     initialClass = 9;
     const c9Info = classesData.find(c => c.classNumber === 9);
     initialSubject = c9Info?.subjects.find((s: Subject) => s.id === 'c9-maths-part2') || c9Info?.subjects.find((s: Subject) => s.id === 'c9-maths') || null;
@@ -932,8 +937,10 @@ export function App() {
     } else if (viewMode === 'BOOK_CHAPTERS') {
       crumbs.push({ label: `Class ${selectedClass}`, onClick: () => navigateTo({ viewMode: 'CLASS_SUBJECTS', selectedClass }) });
       if (selectedSubject) {
-        if (selectedClass <= 5) {
-          crumbs.push({ label: selectedSubject.name });
+        const normLbl = (s: string) => s.toLowerCase().replace(/[\s–—-]+/g, ' ').trim();
+        const sameTitle = !selectedBookTitle || normLbl(selectedSubject.name) === normLbl(selectedBookTitle);
+        if (selectedClass <= 5 || sameTitle) {
+          crumbs.push({ label: selectedBookTitle || selectedSubject.name });
         } else {
           crumbs.push({ label: selectedSubject.name, onClick: () => navigateTo({ viewMode: 'SUBJECT_BOOKS', selectedSubject }) });
           crumbs.push({ label: selectedBookTitle || 'Chapters' });
@@ -944,14 +951,16 @@ export function App() {
     } else if (viewMode === 'PDF_READER') {
       crumbs.push({ label: `Class ${selectedClass}`, onClick: () => navigateTo({ viewMode: 'CLASS_SUBJECTS', selectedClass }) });
       if (selectedSubject) {
-        if (selectedClass <= 5) {
+        const normLbl = (s: string) => s.toLowerCase().replace(/[\s–—-]+/g, ' ').trim();
+        const sameTitle = !selectedBookTitle || normLbl(selectedSubject.name) === normLbl(selectedBookTitle);
+        if (selectedClass <= 5 || sameTitle) {
           crumbs.push({
-            label: selectedSubject.name,
+            label: selectedBookTitle || selectedSubject.name,
             onClick: () => navigateTo({
               viewMode: 'BOOK_CHAPTERS',
               selectedSubject,
-              selectedBookPartId: 'part-1',
-              selectedBookTitle: selectedSubject.name
+              selectedBookPartId: selectedBookPartId || 'part-1',
+              selectedBookTitle: selectedBookTitle || selectedSubject.name
             })
           });
         } else {
@@ -1331,6 +1340,14 @@ export function App() {
                     subjects={currentClassInfo.subjects}
                     selectedSubject={selectedSubject}
                     onSelectSubject={(subj) => {
+                      if (subj.id === 'c12-history' || subj.id === 'c12-history-hindi') {
+                        navigateTo({
+                          viewMode: 'SUBJECT_BOOKS',
+                          selectedSubject: subj,
+                          selectedBookTitle: subj.name
+                        });
+                        return;
+                      }
                       // Always navigate directly to Chapter List (BOOK_CHAPTERS) for a direct, seamless experience
                       navigateTo({
                         viewMode: 'BOOK_CHAPTERS',
@@ -1378,7 +1395,7 @@ export function App() {
                   if (selectedBookPartId === 'part-2') return ch.officialBookCode === 'levt1' || ch.id.includes('vistas');
                   if (selectedBookPartId === 'part-3') return ch.officialBookCode === 'lekl1' || ch.id.includes('kaleidoscope');
                 }
-                if (selectedSubject.id === 'c12-history') {
+                if (selectedSubject.id === 'c12-history' || selectedSubject.id === 'c12-history-hindi') {
                   if (selectedBookPartId === 'part-1') return ch.officialBookCode === 'lehs1' || ch.officialBookCode === 'lhhs1' || ch.chapterNumber <= 4;
                   if (selectedBookPartId === 'part-2') return ch.officialBookCode === 'lehs2' || ch.officialBookCode === 'lhhs2' || (ch.chapterNumber >= 5 && ch.chapterNumber <= 8);
                   if (selectedBookPartId === 'part-3') return ch.officialBookCode === 'lehs3' || ch.officialBookCode === 'lhhs3' || ch.chapterNumber >= 9;
@@ -1412,6 +1429,7 @@ export function App() {
                   return true;
                 }
                 if (selectedBookPartId === 'part-1') {
+                  if (ch.officialBookCode === 'tsg11' || ch.id.includes('-tsg')) return false;
                   if (ch.officialBookCode) return ch.officialBookCode.endsWith('1');
                   return selectedSubject.id.includes('p') ? ch.chapterNumber <= 8 : ch.chapterNumber <= 6;
                 }
