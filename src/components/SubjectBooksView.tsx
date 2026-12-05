@@ -29,7 +29,7 @@ export const SubjectBooksView: React.FC<SubjectBooksViewProps> = ({
   const isBookmarked = isSubjectBookmarked ? isSubjectBookmarked(subject.id) : false;
   const [viewMode, setViewMode] = useState<ViewMode>(() => {
     const saved = localStorage.getItem('nextsem_books_view_mode') as ViewMode | null;
-    return saved === 'list' || saved === 'tiles' || saved === 'large' ? saved : 'tiles';
+    return saved === 'list' || saved === 'tiles' || saved === 'large' ? saved : 'list';
   });
 
   const handleSetViewMode = (mode: ViewMode) => {
