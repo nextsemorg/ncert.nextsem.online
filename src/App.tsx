@@ -149,10 +149,14 @@ function getInitialStateFromUrl() {
           initialSubject = matchedSubject;
           initialBookTitle = `${matchedSubject.name} (Class ${parsedClassNum})`;
 
-          // If path has chapter segment: /classN/:subjectSlug(/partP)?/chX
+          if (requestedPart) {
+            initialBookPartId = `part-${requestedPart}`;
+          }
+
+          // If path has chapter segment: /classN/:subjectSlug(/partP)?/chapter-X
           const chSegment = requestedPart ? seg3 : seg2;
           if (chSegment) {
-            const chMatch = chSegment.match(/^ch-?(\d+)/i);
+            const chMatch = chSegment.match(/^(?:chapter|ch)-?(\d+)/i);
             const chNum = chMatch ? Number(chMatch[1]) : Number(chapterParam);
             if (chNum) {
               const matchedCh = matchedSubject.chapters.find(ch => ch.chapterNumber === chNum)
@@ -596,12 +600,17 @@ export function App() {
   useEffect(() => {
     // 1. Permanent Hierarchical Semantic URLs (/classN, /classN/subject, /classN/subject/ch-X-slug)
     if (viewMode === 'PDF_READER' && selectedSubject && selectedChapter && selectedClass) {
-      const permUrl = buildPermanentUrl(selectedClass, selectedSubject, selectedChapter);
+      const permUrl = buildPermanentUrl(selectedClass, selectedSubject, selectedChapter, selectedBookPartId);
       window.history.replaceState(null, '', permUrl);
       return;
     }
     if ((viewMode === 'BOOK_CHAPTERS' || viewMode === 'SUBJECT_BOOKS') && selectedSubject && selectedClass) {
-      const permUrl = buildPermanentUrl(selectedClass, selectedSubject);
+      const permUrl = buildPermanentUrl(
+        selectedClass,
+        selectedSubject,
+        null,
+        viewMode === 'BOOK_CHAPTERS' ? selectedBookPartId : null
+      );
       window.history.replaceState(null, '', permUrl);
       return;
     }
