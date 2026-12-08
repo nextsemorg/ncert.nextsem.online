@@ -1,0 +1,7 @@
+node_modules
+dist
+public/pdf
+downloads_missing_books
+.firebase
+.git
+*.pdf

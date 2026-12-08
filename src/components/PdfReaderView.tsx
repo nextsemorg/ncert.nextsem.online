@@ -175,8 +175,9 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
 
   const resolvedDriveId =
     chapter.googleDriveFileId ||
-    driveMapped?.fileId ||
-    (rawPdfUrl.match(/\/d\/([A-Za-z0-9_-]+)/)?.[1] ?? null);
+    driveMapped?.previewUrl?.match(/\/d\/([A-Za-z0-9_-]+)/)?.[1] ||
+    rawPdfUrl.match(/\/d\/([A-Za-z0-9_-]+)/)?.[1] ||
+    null;
 
   const driveEmbedUrl = resolvedDriveId
     ? `https://drive.google.com/file/d/${resolvedDriveId}/preview`
@@ -189,9 +190,9 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
   const inAppCanvasPdfUrl = blobUrl
     ? blobUrl
     : resolvedDriveId
-    ? `https://ncert-alpha.vercel.app/api/pdf?id=${resolvedDriveId}`
+    ? `https://ncertnextsemonline-nextsemorg.vercel.app/api/pdf?id=${resolvedDriveId}`
     : rawPdfUrl.startsWith('https://ncert.nic.in/')
-    ? `https://ncert-alpha.vercel.app/api/pdf?url=${encodeURIComponent(rawPdfUrl)}`
+    ? `https://ncertnextsemonline-nextsemorg.vercel.app/api/pdf?url=${encodeURIComponent(rawPdfUrl)}`
     : rawPdfUrl;
 
   const currentEmbedSrc = blobUrl

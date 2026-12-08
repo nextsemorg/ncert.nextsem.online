@@ -64,7 +64,7 @@ const PdfPageCanvas: React.FC<PageCanvasProps> = ({ pdfDoc, pageNumber, scale, o
         canvas.style.height = `${Math.floor(viewport.height)}px`;
 
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        await page.render({ canvasContext: ctx, viewport }).promise;
+        await page.render({ canvasContext: ctx, canvas, viewport }).promise;
         if (!cancelled) setRenderedKey(key);
       } catch {
         // Ignore cancelled render task
@@ -138,7 +138,7 @@ export const InAppPdfCanvasReader: React.FC<InAppPdfCanvasReaderProps> = ({
         });
         const doc = await activeTask.promise;
         if (cancelled) {
-          doc.destroy();
+          doc.cleanup();
           return;
         }
         setPdfDoc(doc);
