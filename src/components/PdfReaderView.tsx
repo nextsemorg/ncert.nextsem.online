@@ -190,9 +190,9 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
   const inAppCanvasPdfUrl = blobUrl
     ? blobUrl
     : resolvedDriveId
-    ? `https://ncertnextsemonline-nextsemorg.vercel.app/api/pdf?id=${resolvedDriveId}`
+    ? `https://ncertnextsemonline.vercel.app/api/pdf?id=${resolvedDriveId}`
     : rawPdfUrl.startsWith('https://ncert.nic.in/')
-    ? `https://ncertnextsemonline-nextsemorg.vercel.app/api/pdf?url=${encodeURIComponent(rawPdfUrl)}`
+    ? `https://ncertnextsemonline.vercel.app/api/pdf?url=${encodeURIComponent(rawPdfUrl)}`
     : rawPdfUrl;
 
   const currentEmbedSrc = blobUrl
