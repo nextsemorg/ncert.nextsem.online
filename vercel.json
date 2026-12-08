@@ -124,7 +124,7 @@
       "destination": "/ts-grewal-class11.html"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
   ],

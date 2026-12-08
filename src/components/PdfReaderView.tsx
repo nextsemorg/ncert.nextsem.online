@@ -4,6 +4,7 @@ import type { Chapter, QuestionSolution } from '../data/ncertData';
 import { getPdfBlobFromDB } from '../utils/pdfStorage';
 import { getOfficialNcertPdfUrl } from './BookChaptersView';
 import { getDrivePreviewUrl, getDriveDownloadUrl, SHARED_NCERT_DRIVE_FOLDER_URL, getDriveMappedPdf } from '../utils/googleDriveHelper';
+import { InAppPdfCanvasReader } from './InAppPdfCanvasReader';
 
 interface PdfReaderViewProps {
   chapter: Chapter;
@@ -172,9 +173,26 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
     }
   }, [chapter.id, driveMapped, rawPdfUrl]);
 
-  const driveEmbedUrl = driveMapped ? driveMapped.previewUrl : getDrivePreviewUrl(rawPdfUrl);
-  const driveDownloadUrl = driveMapped ? driveMapped.downloadUrl : getDriveDownloadUrl(rawPdfUrl);
+  const resolvedDriveId =
+    chapter.googleDriveFileId ||
+    driveMapped?.fileId ||
+    (rawPdfUrl.match(/\/d\/([A-Za-z0-9_-]+)/)?.[1] ?? null);
+
+  const driveEmbedUrl = resolvedDriveId
+    ? `https://drive.google.com/file/d/${resolvedDriveId}/preview`
+    : getDrivePreviewUrl(rawPdfUrl);
+  const driveDownloadUrl = resolvedDriveId
+    ? `https://drive.google.com/uc?export=download&id=${resolvedDriveId}`
+    : getDriveDownloadUrl(rawPdfUrl);
   const activePdfSrc = blobUrl || (driveMapped ? driveMapped.previewUrl : rawPdfUrl);
+
+  const inAppCanvasPdfUrl = blobUrl
+    ? blobUrl
+    : resolvedDriveId
+    ? `https://ncert-alpha.vercel.app/api/pdf?id=${resolvedDriveId}`
+    : rawPdfUrl.startsWith('https://ncert.nic.in/')
+    ? `https://ncert-alpha.vercel.app/api/pdf?url=${encodeURIComponent(rawPdfUrl)}`
+    : rawPdfUrl;
 
   const currentEmbedSrc = blobUrl
     ? blobUrl
@@ -417,16 +435,10 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
       {/* Main Reader View */}
       {viewMode === 'EMBED' ? (
         <div style={{ flex: 1, position: 'relative', width: '100%', height: '100%', background: 'var(--bg-primary)' }}>
-          <iframe
-            src={currentEmbedSrc}
+          <InAppPdfCanvasReader
+            pdfUrl={inAppCanvasPdfUrl}
+            fallbackIframeUrl={currentEmbedSrc}
             title={`Unit ${chapter.chapterNumber} - ${chapter.title}`}
-            style={{
-              width: '100%',
-              height: '100%',
-              border: 'none',
-              background: 'var(--bg-primary)'
-            }}
-            allow="autoplay"
           />
 
           {/* Interactive Test Suite Dock under PDF Frame in EMBED mode */}
@@ -1948,68 +1960,6 @@ export const PdfReaderView: React.FC<PdfReaderViewProps> = ({
               </span>
               <span style={{ background: '#06b6d4', color: '#060c18', padding: '3px 10px', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: '4px', flexShrink: 0 }}>
                 Start Quiz <ArrowRight size={12} />
-              </span>
-            </div>
-          ) : isPhysics1 ? (
-            <div
-              style={{
-                position: 'absolute',
-                bottom: '16px',
-                left: '50%',
-                transform: 'translateX(-50%)',
-                zIndex: 300,
-                background: 'linear-gradient(135deg, #0c1328 0%, #070e1e 100%)',
-                border: '1.5px solid #0284c7',
-                borderRadius: '9999px',
-                padding: '8px 18px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '12px',
-                boxShadow: '0 8px 32px rgba(2, 132, 199, 0.45)',
-                cursor: 'pointer',
-                maxWidth: '92%'
-              }}
-              onClick={() => {
-                window.location.href = '/physics-class12-ch1-all-derivations-studio.html?class=12&subject=c12-physics&book=part-1';
-              }}
-            >
-              <Sparkles size={16} color="#38bdf8" />
-              <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.84rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                ⚡ Ch 1: All 14 Derivations Master Studio
-              </span>
-              <span style={{ background: '#0284c7', color: '#ffffff', padding: '3px 10px', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: '4px', flexShrink: 0 }}>
-                Open Derivations <ArrowRight size={12} />
-              </span>
-            </div>
-          ) : isPhysics2 ? (
-            <div
-              style={{
-                position: 'absolute',
-                bottom: '16px',
-                left: '50%',
-                transform: 'translateX(-50%)',
-                zIndex: 300,
-                background: 'linear-gradient(135deg, #0c1328 0%, #070e1e 100%)',
-                border: '1.5px solid #06b6d4',
-                borderRadius: '9999px',
-                padding: '8px 18px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '12px',
-                boxShadow: '0 8px 32px rgba(6, 182, 212, 0.45)',
-                cursor: 'pointer',
-                maxWidth: '92%'
-              }}
-              onClick={() => {
-                window.location.href = '/physics-class12-ch2-all-derivations-studio.html?class=12&subject=c12-physics&book=part-1';
-              }}
-            >
-              <Sparkles size={16} color="#06b6d4" />
-              <span style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.84rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                ⚡ Ch 2: All 18 Derivations Master Studio
-              </span>
-              <span style={{ background: '#0284c7', color: '#ffffff', padding: '3px 10px', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 900, display: 'inline-flex', alignItems: 'center', gap: '4px', flexShrink: 0 }}>
-                Open Derivations <ArrowRight size={12} />
               </span>
             </div>
           ) : null}

@@ -30,9 +30,30 @@ const CLASS_PALETTES: Record<number, { bg: string; border: string; text: string;
   12: { bg: 'linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%)', border: '#4f46e5', text: '#ffffff', glow: 'rgba(79, 70, 229, 0.4)', label: 'Class 12' },
 };
 
+function getOfficialNcertCoverUrl(classNum: number, subjectName: string): string | null {
+  const s = subjectName.toLowerCase();
+  const byClass: Record<number, Array<[RegExp, string]>> = {
+    1: [[/english|mridang/, 'aemr1'], [/math|joyful/, 'aejm1'], [/hindi|sarangi/, 'ahsr1'], [/urdu|shahnai/, 'aush1']],
+    2: [[/english|mridang/, 'bemr1'], [/math|joyful/, 'bejm1'], [/hindi|sarangi/, 'bhsr1'], [/urdu|shahnai/, 'bush1']],
+    3: [[/english|santoor/, 'cesa1'], [/math|mela/, 'cemm1'], [/hindi|veena/, 'chve1'], [/world|wondrous|evs/, 'ceev1'], [/art/, 'ceap1'], [/physical/, 'ceky1'], [/urdu/, 'curi1']],
+    4: [[/english|santoor/, 'desa1'], [/math|mela/, 'demm1'], [/hindi|veena/, 'dhve1'], [/world|wondrous|evs/, 'deev1'], [/art/, 'deap1'], [/physical/, 'deky1'], [/urdu/, 'duri1']],
+    5: [[/english|santoor/, 'eesa1'], [/math|mela/, 'eemm1'], [/hindi|veena/, 'ehve1'], [/world|wondrous|looking|evs/, 'eeev1'], [/art/, 'eeap1'], [/physical/, 'eeky1'], [/urdu/, 'euri1']],
+    6: [[/english|poorvi/, 'fepr1'], [/math|ganita/, 'fegp1'], [/hindi|malhar/, 'fhml1'], [/science|curiosity/, 'fecu1'], [/social|exploring/, 'fees1'], [/sanskrit/, 'fsdk1'], [/art/, 'feap1'], [/physical/, 'feky1'], [/vocation/, 'fevs1'], [/urdu/, 'furi1']],
+    7: [[/english|poorvi/, 'gepr1'], [/math|ganita/, 'gegp1'], [/hindi|malhar/, 'ghml1'], [/science|vigyan|curiosity/, 'gecu1'], [/social/, 'gees1'], [/sanskrit/, 'gsdk1'], [/art/, 'geap1'], [/physical/, 'geky1'], [/vocation/, 'gevs1'], [/urdu/, 'gukh1']],
+    8: [[/english|honeydew/, 'hehd1'], [/math|ganita/, 'hegp1'], [/hindi|vasant/, 'hhvs1'], [/science|vigyan/, 'hesc1'], [/social/, 'hees1'], [/sanskrit/, 'hsrk1'], [/art/, 'heap1'], [/physical/, 'heky1'], [/vocation/, 'hevs1'], [/urdu/, 'huap1']],
+    9: [[/english/, 'iebe1'], [/math/, 'iemh1'], [/hindi/, 'ihks1'], [/science/, 'iesc1'], [/social/, 'iess1'], [/sanskrit/, 'issm1'], [/physical/, 'iehp1']],
+    10: [[/english/, 'jeff1'], [/math/, 'jemh1'], [/hindi/, 'jhks1'], [/vigyan/, 'jhsc1'], [/science/, 'jesc1'], [/social/, 'jess1'], [/sanskrit/, 'jssm1'], [/physical/, 'jehp1']],
+    11: [[/account/, 'keac1'], [/history/, 'kehs1'], [/econom/, 'keec1'], [/math/, 'kemh1'], [/physic/, 'keph1'], [/chemist/, 'kech1'], [/bio(?!tech)/, 'kebo1'], [/business/, 'kebs1'], [/computer/, 'kecs1'], [/english/, 'kehb1'], [/politic/, 'keps1'], [/geograph/, 'kegy1'], [/sanskrit/, 'kssk1'], [/hindi/, 'khar1'], [/psycholog/, 'kepy1'], [/sociolog/, 'kesy1'], [/home/, 'kehs1'], [/informatic/, 'keip1'], [/physical/, 'kehp1'], [/biotech/, 'kebt1'], [/fine art/, 'kefa1']],
+    12: [[/account/, 'leac1'], [/history.*hindi|भारतीय/, 'lhhs1'], [/history/, 'lehs1'], [/econom/, 'leec1'], [/math/, 'lemh1'], [/physic/, 'leph1'], [/chemist/, 'lech1'], [/bio(?!tech)/, 'lebo1'], [/business/, 'lebs1'], [/computer/, 'lecs1'], [/english/, 'lefl1'], [/politic/, 'leps1'], [/geograph/, 'legy1'], [/sanskrit/, 'lssk1'], [/hindi/, 'lhar1'], [/psycholog/, 'lepy1'], [/sociolog/, 'lesy1'], [/home/, 'lehs1'], [/informatic/, 'leip1'], [/biotech/, 'lebt1'], [/fine art/, 'lefa1']]
+  };
+  const rules = byClass[classNum] || [];
+  const hit = rules.find(([rx]) => rx.test(s));
+  return hit ? `https://ncert.nic.in/textbook/pdf/${hit[1]}cc.jpg` : null;
+}
+
 export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
   classesData,
-  initialClass = 10,
+  initialClass = 0,
   onSelectSubjectBooks,
 }) => {
   const [selectedClassNum, setSelectedClassNum] = useState<number>(initialClass);
@@ -44,7 +65,8 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
 
   // Current selected class object
   const currentClassData = useMemo(() => {
-    return availableClasses.find(c => c.classNumber === selectedClassNum) || availableClasses[0];
+    if (!selectedClassNum) return null;
+    return availableClasses.find(c => c.classNumber === selectedClassNum) || null;
   }, [availableClasses, selectedClassNum]);
 
   // Displayed subjects for current class
@@ -134,7 +156,7 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
             padding: '2px 10px',
             borderRadius: '999px'
           }}>
-            Class {selectedClassNum} Selected
+            {selectedClassNum > 0 ? `Class ${selectedClassNum} Selected` : 'Select a Class'}
           </span>
         </div>
 
@@ -198,12 +220,27 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
           padding: '0 4px'
         }}>
           <span style={{ fontSize: '11px', fontWeight: 900, color: '#00d084', letterSpacing: '1px', textTransform: 'uppercase' }}>
-            STEP 2 • CHOOSE SUBJECT (CLASS {selectedClassNum})
+            {selectedClassNum > 0 ? `STEP 2 • CHOOSE SUBJECT (CLASS ${selectedClassNum})` : 'STEP 2 • SELECT A CLASS ABOVE FIRST'}
           </span>
           <span style={{ fontSize: '11px', color: '#94a3b8', fontWeight: 700 }}>
-            {displayedSubjects.length} Subjects Available
+            {selectedClassNum > 0 ? `${displayedSubjects.length} Subjects Available` : 'Classes 1 to 12'}
           </span>
         </div>
+
+        {selectedClassNum === 0 && (
+          <div style={{
+            padding: '22px 16px',
+            borderRadius: '18px',
+            background: 'rgba(255, 255, 255, 0.03)',
+            border: '1.5px dashed rgba(255, 255, 255, 0.14)',
+            textAlign: 'center',
+            color: '#94a3b8',
+            fontSize: '13px',
+            fontWeight: 700
+          }}>
+            👆 Tap any Grade (1 to 12) above to view its NCERT Subjects &amp; Books.
+          </div>
+        )}
 
         {/* Big Cute Subject Cards - One Tap Opens Chapters List Directly */}
         <div style={{
@@ -212,10 +249,15 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
           gap: '10px'
         }}>
           {displayedSubjects.map((sub) => {
+            const hasAnyPdf = (sub.chapters || []).some((ch) =>
+              Boolean(ch.officialPdfUrl || ch.googleDriveFileId || ch.googleDriveUrl)
+            );
             return (
               <div
                 key={sub.id}
-                onClick={() => onSelectSubjectBooks?.(selectedClassNum, sub)}
+                onClick={() => {
+                  if (hasAnyPdf) onSelectSubjectBooks?.(selectedClassNum, sub);
+                }}
                 style={{
                   minHeight: '74px',
                   borderRadius: '18px',
@@ -226,11 +268,14 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
                   alignItems: 'center',
                   justifyContent: 'space-between',
                   gap: '14px',
-                  cursor: 'pointer',
+                  cursor: hasAnyPdf ? 'pointer' : 'not-allowed',
+                  opacity: hasAnyPdf ? 1 : 0.45,
+                  filter: hasAnyPdf ? 'none' : 'grayscale(1)',
                   boxShadow: '0 4px 16px rgba(0, 0, 0, 0.3)',
                   transition: 'all 0.18s ease'
                 }}
                 onMouseEnter={(e) => {
+                  if (!hasAnyPdf) return;
                   e.currentTarget.style.borderColor = '#00d084';
                   e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
@@ -242,9 +287,9 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
                 <div style={{ display: 'flex', alignItems: 'center', gap: '14px', flex: 1, minWidth: 0 }}>
                   {/* Cute Square Cover Thumbnail */}
                   <div style={{
-                    width: '48px',
-                    height: '48px',
-                    borderRadius: '12px',
+                    width: '44px',
+                    height: '56px',
+                    borderRadius: '10px',
                     overflow: 'hidden',
                     backgroundColor: '#1f293d',
                     border: '1px solid rgba(255, 255, 255, 0.1)',
@@ -253,9 +298,9 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
                     alignItems: 'center',
                     justifyContent: 'center'
                   }}>
-                    {sub.coverImageUrl ? (
+                    {(sub.coverImageUrl || getOfficialNcertCoverUrl(selectedClassNum, sub.name)) ? (
                       <img
-                        src={sub.coverImageUrl}
+                        src={sub.coverImageUrl || getOfficialNcertCoverUrl(selectedClassNum, sub.name) || ''}
                         alt={sub.name}
                         style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                         onError={(e) => {
@@ -288,28 +333,45 @@ export const NcertStitchPortalView: React.FC<NcertStitchPortalViewProps> = ({
                       textOverflow: 'ellipsis',
                       maxWidth: '320px'
                     }}>
-                      {sub.chapters.length} Chapters • In-Situ Workbooks &amp; Solutions
+                      {hasAnyPdf
+                        ? `${sub.chapters.length} Chapters • NCERT Textbook PDFs & Solutions`
+                        : 'PDF Coming Soon • Not yet uploaded'}
                     </div>
                   </div>
                 </div>
 
                 {/* Cute Forward Pill Button */}
-                <div style={{
-                  padding: '8px 14px',
-                  borderRadius: '12px',
-                  background: 'rgba(0, 208, 132, 0.12)',
-                  border: '1px solid rgba(0, 208, 132, 0.3)',
-                  color: '#00d084',
-                  fontSize: '12px',
-                  fontWeight: 900,
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '4px',
-                  flexShrink: 0
-                }}>
-                  <span>Chapters</span>
-                  <ChevronRight size={15} />
-                </div>
+                {hasAnyPdf ? (
+                  <div style={{
+                    padding: '8px 14px',
+                    borderRadius: '12px',
+                    background: 'rgba(0, 208, 132, 0.12)',
+                    border: '1px solid rgba(0, 208, 132, 0.3)',
+                    color: '#00d084',
+                    fontSize: '12px',
+                    fontWeight: 900,
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '4px',
+                    flexShrink: 0
+                  }}>
+                    <span>Chapters</span>
+                    <ChevronRight size={15} />
+                  </div>
+                ) : (
+                  <div style={{
+                    padding: '7px 12px',
+                    borderRadius: '12px',
+                    background: 'rgba(148, 163, 184, 0.08)',
+                    border: '1px solid rgba(148, 163, 184, 0.2)',
+                    color: '#94a3b8',
+                    fontSize: '11px',
+                    fontWeight: 800,
+                    flexShrink: 0
+                  }}>
+                    Coming Soon
+                  </div>
+                )}
               </div>
             );
           })}

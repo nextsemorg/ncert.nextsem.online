@@ -514,7 +514,7 @@ export function App() {
   };
 
   // Navigation & Selection State
-  const [selectedClass, setSelectedClass] = useState<number>(initialState.initialClass || 10);
+  const [selectedClass, setSelectedClass] = useState<number>(initialState.initialClass || 0);
   const [hasUserSelectedClass, setHasUserSelectedClass] = useState<boolean>(initialState.initialClass !== null);
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(initialState.initialSubject);
   const [selectedBookPartId, setSelectedBookPartId] = useState<string>(initialState.initialBookPartId);
@@ -1205,7 +1205,7 @@ export function App() {
             {viewMode === 'DASHBOARD' && (
               <NcertStitchPortalView 
                 classesData={activeClassesData}
-                initialClass={selectedClass || 12}
+                initialClass={selectedClass || 0}
                 onOpenPdfReader={(ch, subj, bTitle) => {
                   navigateTo({
                     viewMode: 'PDF_READER',
